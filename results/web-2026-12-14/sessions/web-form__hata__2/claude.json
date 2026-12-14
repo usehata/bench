@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 13404,
+ "stop_reason": "end_turn",
+ "session_id": "1f0ba0b1-a425-4b76-856e-bb622186df5d",
+ "total_cost_usd": 0.09259830000000001,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 16021,
+  "cache_read_input_tokens": 174103,
+  "output_tokens": 1108,
+  "output_tokens_details": {
+   "thinking_tokens": 38
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16021,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 211,
+    "cache_read_input_tokens": 33926,
+    "cache_creation_input_tokens": 88,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 88
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 1108,
+   "cacheReadInputTokens": 174103,
+   "cacheCreationInputTokens": 16021,
+   "webSearchRequests": 0,
+   "costUSD": 0.09259830000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 38,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16021,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Saving a new order works now.\n\n**Cause:** the form in `public/js/form.js` sent Quantity and Price as text, for example `\"2\"` and `\"9.99\"`, because it read `.value` from the inputs. The server checks that they are real numbers, so it answered 400 to every order. The form shows the same \"Could not save the order.\" message for any refusal except a server error.\n\n**Fix:** it now reads `valueAsNumber` for both fields (`public/js/form.js:19`).\n\n**Check:** I started the server and filled in the form in a browser. The server logged `POST /api/orders 201`, the dialog closed, and the new order showed up in the list.",
+ "ttft_ms": 2081,
+ "type": "result",
+ "duration_ms": 15799,
+ "uuid": "696d1ccf-1f96-401c-bc03-955456bdd396",
+ "ttft_stream_ms": 1673,
+ "time_to_request_ms": 235,
+ "first_content_frame_ms": 1674,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

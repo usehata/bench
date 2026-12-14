@@ -1,0 +1,13 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 7794072..593ba1f 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -41,7 +41,7 @@
+ /* Stays in sight under the header while the list scrolls */
+ .toolbar {
+   position: sticky;
+-  top: 0;
++  top: var(--header-h);
+   z-index: 20;
+   min-height: var(--toolbar-h);
+   display: flex;

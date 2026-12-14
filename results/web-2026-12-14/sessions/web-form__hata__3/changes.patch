@@ -1,0 +1,13 @@
+diff --git a/public/js/form.js b/public/js/form.js
+index 4efc2c0..b068223 100644
+--- a/public/js/form.js
++++ b/public/js/form.js
+@@ -16,7 +16,7 @@ function typed() {
+   const field = form.elements;
+   return {
+     customer: { name: field.name.value, email: field.email.value },
+-    items: [{ name: field.product.value, qty: field.qty.value, price: field.price.value }],
++    items: [{ name: field.product.value, qty: Number(field.qty.value), price: Number(field.price.value) }],
+   };
+ }
+ 

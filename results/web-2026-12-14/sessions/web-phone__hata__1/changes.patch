@@ -1,0 +1,34 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..5245a92 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -53,7 +53,8 @@
+ }
+ 
+ .toolbar .field-search {
+-  flex: 1 0 420px;
++  flex: 1 1 420px;
++  min-width: 0;
+ }
+ 
+ .board {
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..e9b87f1 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -123,3 +123,15 @@
+     display: none;
+   }
+ }
++
++/* Long names, emails and item names wrap instead of pushing the Total out of view */
++.orders .cell-customer,
++.orders .cell-items {
++  min-width: 0;
++  overflow-wrap: anywhere;
++}
++
++.orders th:last-child,
++.orders td:last-child {
++  white-space: nowrap;
++}

@@ -1,0 +1,118 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/bd58f2ad-d6aa-437b-aaad-f08076928ecc.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 32015,
+ "input": 14,
+ "cache_write": 15990,
+ "cache_read": 184006,
+ "output": 2223,
+ "price": 61510.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17963,
+   "price": 32043.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 6850,
+   "price": 15012.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8025.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3625.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 276,
+   "price": 1063.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 208,
+   "price": 1003.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 117,
+   "price": 425.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 202.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 62,
+   "price": 111.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/js/filters.js public/js/api.js public/js/state.js; grep -n -i -B3 -A25 \"status\\…",
+   "tokens": 2950,
+   "sent": 5,
+   "price": 4858.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 25,45p public/index.html; cat public/js/main.js public/js/table.js | head -80",
+   "tokens": 1172,
+   "sent": 3,
+   "price": 1770.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/s.filter.state = /s.filter.status = /' public/js/filters.js && sed -n 25,45p pub…",
+   "tokens": 613,
+   "sent": 4,
+   "price": 967.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50 && grep -rni status --include=* -l . --exclude-di…",
+   "tokens": 437,
+   "sent": 6,
+   "price": 751.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/verify && cat > /tmp/verify/t.mjs <<'EOF'",
+   "tokens": 360,
+   "sent": 1,
+   "price": 494.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls \"/Applications\" | grep -i -E \"chrome|chromium|edge|brave\"; which chromium google-chrome…",
+   "tokens": 74,
+   "sent": 2,
+   "price": 107.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/filters.js",
+   "tokens": 45,
+   "sent": 3,
+   "price": 68.0
+  }
+ ]
+}

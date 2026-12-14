@@ -1,0 +1,132 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/8191f44f-5bb3-47b8-85ed-fe2cf6389f7f.jsonl",
+ "requests": 10,
+ "compactions": 0,
+ "context": 32002,
+ "input": 20,
+ "cache_write": 15977,
+ "cache_read": 274763,
+ "output": 3096,
+ "price": 74930.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18036,
+   "price": 38749.0
+  },
+  {
+   "what": "Bash",
+   "calls": 8,
+   "tokens": 5730,
+   "price": 16081.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4720,
+   "price": 10142.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4365.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 593,
+   "price": 3177.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 340,
+   "price": 1372.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 184,
+   "price": 690.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 196.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 73,
+   "price": 158.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/css/layout.css && cat public/index.html",
+   "tokens": 2200,
+   "sent": 8,
+   "price": 4402.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat public/css/theme.css public/css/base.css | head -80; grep -n \"header-h\\|toolbar-h\" -r …",
+   "tokens": 796,
+   "sent": 7,
+   "price": 1534.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rn -i \"sticky\\|position\\|overflow\" --include=*.css …",
+   "tokens": 587,
+   "sent": 9,
+   "price": 1218.0
+  },
+  {
+   "what": "Bash",
+   "about": "node -v; cd /tmp/chk && cat > t.mjs <<'EOF'",
+   "tokens": 255,
+   "sent": 3,
+   "price": 416.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '' 's/--toolbar-h: 64px/--toolbar-h: 83px/' public/css/theme.css && (PORT=4311 node…",
+   "tokens": 159,
+   "sent": 1,
+   "price": 236.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4311 node server.js >/tmp/srv.log 2>&1 &) ; sleep 1; mkdir -p /tmp/chk && cd /tmp/ch…",
+   "tokens": 133,
+   "sent": 4,
+   "price": 227.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '/^\\.toolbar {/,/^}/ s/top: 0;/top: var(--header-h);/' public/css/layout.css && git…",
+   "tokens": 114,
+   "sent": 6,
+   "price": 211.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/layout.css",
+   "tokens": 86,
+   "sent": 5,
+   "price": 153.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/--toolbar-h: 64px/--toolbar-h: 83px/' public/css/theme.css && cd /tmp/chk && nod…",
+   "tokens": 49,
+   "sent": 2,
+   "price": 76.0
+  }
+ ]
+}

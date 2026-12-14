@@ -1,0 +1,105 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/4e104740-cea6-497e-a784-8a8bff783efb.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 34499,
+ "input": 14,
+ "cache_write": 18474,
+ "cache_read": 193665,
+ "output": 2463,
+ "price": 68644.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18039,
+   "price": 33116.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 8816,
+   "price": 19459.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4720,
+   "price": 8666.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3730.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 399,
+   "price": 1704.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 331,
+   "price": 1663.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 167.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 138.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js public/js/table.js public/js/main.js; …",
+   "tokens": 5412,
+   "sent": 5,
+   "price": 9172.0
+  },
+  {
+   "what": "Bash",
+   "about": "rm -rf /tmp/nwt && cp -r /Users/USER/.cache/hata-bench/copy /tmp/nwt && cd /tmp/nw…",
+   "tokens": 590,
+   "sent": 2,
+   "price": 876.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/nwt && cat > public/js/probe.js <<'E'",
+   "tokens": 614,
+   "sent": 1,
+   "price": 868.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 388,
+   "sent": 6,
+   "price": 686.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"customer\" public/js/*.js | grep -v \"^public/js/table.js\"; grep -n \"who\\|sub\" publ…",
+   "tokens": 290,
+   "sent": 4,
+   "price": 472.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 77,
+   "sent": 3,
+   "price": 120.0
+  }
+ ]
+}

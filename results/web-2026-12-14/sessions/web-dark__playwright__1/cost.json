@@ -1,0 +1,189 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/61bdffaa-3611-4ede-9c8e-c042b6999281.jsonl",
+ "requests": 10,
+ "compactions": 0,
+ "context": 37145,
+ "input": 22,
+ "cache_write": 21120,
+ "cache_read": 297601,
+ "output": 2786,
+ "price": 85952.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18107,
+   "price": 42846.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 5659,
+   "price": 14617.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 10645.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4808.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "calls": 1,
+   "tokens": 2116,
+   "price": 3647.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "calls": 1,
+   "tokens": 648,
+   "price": 2188.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 397,
+   "price": 1906.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 233,
+   "price": 1401.0
+  },
+  {
+   "what": "Edit",
+   "calls": 2,
+   "tokens": 290,
+   "price": 1315.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 235,
+   "price": 818.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 311,
+   "price": 736.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "calls": 2,
+   "tokens": 301,
+   "price": 679.0
+  },
+  {
+   "what": "playwright · browser_emulate_media",
+   "calls": 1,
+   "tokens": 69,
+   "price": 174.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 169.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/theme.css css/base.css css…",
+   "tokens": 4454,
+   "sent": 8,
+   "price": 9813.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "about": "css",
+   "tokens": 2112,
+   "sent": 2,
+   "price": 3619.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -E 'css|html|js')",
+   "tokens": 552,
+   "sent": 9,
+   "price": 1263.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "about": "() => {",
+   "tokens": 385,
+   "sent": 2,
+   "price": 661.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "about": "http://localhost:4399",
+   "tokens": 176,
+   "sent": 3,
+   "price": 316.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__playwright__browser_emulate_media,mcp__playwright__browser_navigate,mcp__playw…",
+   "tokens": 152,
+   "sent": 6,
+   "price": 310.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "about": "http://localhost:4399",
+   "tokens": 95,
+   "sent": 4,
+   "price": 179.0
+  },
+  {
+   "what": "playwright · browser_emulate_media",
+   "about": "dark",
+   "tokens": 58,
+   "sent": 4,
+   "price": 109.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/theme.css",
+   "tokens": 51,
+   "sent": 4,
+   "price": 97.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/base.css",
+   "tokens": 51,
+   "sent": 4,
+   "price": 96.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -rnE \"#[0-9a-fA-F]{3,6}\\b|rgb|hsl|color:|background|opacity\" css/form.css css/table.c…",
+   "tokens": 40,
+   "sent": 7,
+   "price": 86.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/color: #5f5c53;/color: var(--muted);/' css/base.css && sed -i 's/    --row-chose…",
+   "tokens": 34,
+   "sent": 6,
+   "price": 70.0
+  }
+ ]
+}

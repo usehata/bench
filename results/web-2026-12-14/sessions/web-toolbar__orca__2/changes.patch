@@ -1,0 +1,26 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 7794072..593ba1f 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -41,7 +41,7 @@
+ /* Stays in sight under the header while the list scrolls */
+ .toolbar {
+   position: sticky;
+-  top: 0;
++  top: var(--header-h);
+   z-index: 20;
+   min-height: var(--toolbar-h);
+   display: flex;
+diff --git a/public/css/theme.css b/public/css/theme.css
+index f02bf48..c7428fb 100644
+--- a/public/css/theme.css
++++ b/public/css/theme.css
+@@ -12,7 +12,7 @@
+   --on-accent: #ffffff;
+   --danger: #b3261e;
+   --header-h: 56px;
+-  --toolbar-h: 64px;
++  --toolbar-h: 83px;
+ }
+ 
+ @media (prefers-color-scheme: dark) {

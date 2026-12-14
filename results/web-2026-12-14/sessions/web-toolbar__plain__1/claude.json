@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 23833,
+ "stop_reason": "end_turn",
+ "session_id": "8d0c7155-53e6-4b78-8d1a-1c4373d825e7",
+ "total_cost_usd": 0.1238109,
+ "usage": {
+  "input_tokens": 22,
+  "cache_creation_input_tokens": 15781,
+  "cache_read_input_tokens": 303929,
+  "output_tokens": 3025,
+  "output_tokens_details": {
+   "thinking_tokens": 446
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15781,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 300,
+    "cache_read_input_tokens": 31601,
+    "cache_creation_input_tokens": 203,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 203
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 3025,
+   "cacheReadInputTokens": 303929,
+   "cacheCreationInputTokens": 15781,
+   "webSearchRequests": 0,
+   "costUSD": 0.1238109,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 446,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15781,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 12,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The search box and New order button now stay in sight right under the header when you scroll the list.\n\n**Cause:** `.toolbar` was sticky with `top: 0`, the same as the header. The header sits on top of it (higher `z-index`), so the toolbar slid up and hid behind the header.\n\n**Fix:** In `public/css/layout.css`, the toolbar now uses `top: var(--header-h)`, so it sticks just below the header.\n\n**Check:** I ran the app and scrolled the page in headless Chrome, at the top, partway down and at the very bottom (about 844px, the end of the page). At every position the search box and New order button stayed at the same spot, just below the header, and a hit test at the button's position returned the button itself, so nothing covers it.\n\nI only tested at desktop width (1200px) and didn't check the narrow-screen layout, where the toolbar wraps and gets taller. I've shut down the test server and browser.",
+ "ttft_ms": 1229,
+ "type": "result",
+ "duration_ms": 40501,
+ "uuid": "7633c4ad-5d51-4d4f-a182-05415cfaffa1",
+ "ttft_stream_ms": 662,
+ "time_to_request_ms": 177,
+ "first_content_frame_ms": 662,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

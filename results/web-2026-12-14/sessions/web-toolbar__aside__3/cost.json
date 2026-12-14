@@ -1,0 +1,132 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/d083eb58-3f28-4045-ac37-06efbc0b3ecb.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 31965,
+ "input": 18,
+ "cache_write": 15940,
+ "cache_read": 244637,
+ "output": 2872,
+ "price": 70722.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17965,
+   "price": 36538.0
+  },
+  {
+   "what": "Bash",
+   "calls": 8,
+   "tokens": 5956,
+   "price": 15350.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9150.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4133.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 607,
+   "price": 3206.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 310,
+   "price": 1248.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 171,
+   "price": 718.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 230.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 73,
+   "price": 150.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/layout.css; cat index.html",
+   "tokens": 2251,
+   "sent": 7,
+   "price": 4252.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && cat theme.css base.css; grep -…",
+   "tokens": 888,
+   "sent": 6,
+   "price": 1613.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rn -i \"sticky\\|position\\|overflow\" --include=*.css …",
+   "tokens": 527,
+   "sent": 8,
+   "price": 1034.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 1,40p table.css; cat ../js/main.js | head -40",
+   "tokens": 577,
+   "sent": 4,
+   "price": 964.0
+  },
+  {
+   "what": "Bash",
+   "about": "git diff",
+   "tokens": 180,
+   "sent": 1,
+   "price": 261.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '/^\\.toolbar {/,/}/ s/top: 0;/top: var(--header-h);/' layout.css && git diff --stat…",
+   "tokens": 123,
+   "sent": 5,
+   "price": 214.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && node -v && (PORT=4310 node server.js >/tm…",
+   "tokens": 71,
+   "sent": 3,
+   "price": 113.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/layout.css",
+   "tokens": 52,
+   "sent": 4,
+   "price": 87.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/--toolbar-h: 64px/--toolbar-h: 83px/' public/css/theme.css && node /tmp/check.mj…",
+   "tokens": 49,
+   "sent": 2,
+   "price": 75.0
+  }
+ ]
+}

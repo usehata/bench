@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/0a075079-2bdd-43bc-b1d8-5b4679f3e640.jsonl",
+ "requests": 11,
+ "compactions": 0,
+ "context": 41300,
+ "input": 22,
+ "cache_write": 25275,
+ "cache_read": 354602,
+ "output": 5133,
+ "price": 111697.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17978,
+   "price": 43829.0
+  },
+  {
+   "what": "Bash",
+   "calls": 10,
+   "tokens": 12332,
+   "price": 35635.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 10968.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 1640,
+   "price": 9746.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4954.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 2088,
+   "price": 4294.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 403,
+   "price": 1798.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 276.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 196.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/css/*.css public/index.html public/js/table.js public/js/format.js; cat data.js…",
+   "tokens": 6893,
+   "sent": 9,
+   "price": 15686.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/390.png",
+   "tokens": 1039,
+   "sent": 6,
+   "price": 2111.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/900.png",
+   "tokens": 1039,
+   "sent": 6,
+   "price": 2111.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 443,
+   "sent": 8,
+   "price": 973.0
+  },
+  {
+   "what": "Bash",
+   "about": "rm public/m.html && pkill -f \"node server.js\"; git status --short; git diff",
+   "tokens": 535,
+   "sent": 1,
+   "price": 870.0
+  },
+  {
+   "what": "Bash",
+   "about": "git ls-files && cat README.md",
+   "tokens": 353,
+   "sent": 10,
+   "price": 833.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 488,
+   "sent": 2,
+   "price": 833.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/shots && cat > /tmp/shots/m.html <<'E'",
+   "tokens": 390,
+   "sent": 5,
+   "price": 762.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > public/m.html <<'E'",
+   "tokens": 388,
+   "sent": 3,
+   "price": 694.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed \"s#http://localhost:4310/'#/'#\" /tmp/shots/m.html > public/m.html && \"/Applications/Go…",
+   "tokens": 365,
+   "sent": 4,
+   "price": 682.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4310 node server.js >/tmp/srv.log 2>&1 &) ; sleep 1; C=\"/Applications/Google Chrome.…",
+   "tokens": 120,
+   "sent": 7,
+   "price": 254.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > /tmp/shots/m.html <<'E'",
+   "tokens": 15,
+   "sent": 7,
+   "price": 33.0
+  }
+ ]
+}

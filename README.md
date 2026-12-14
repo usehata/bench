@@ -5,6 +5,27 @@ take, on its own and with a tool added to it: [Hata](https://usehata.com), Playw
 Every number of a report can be traced to the session it comes from, and anyone with a Mac and a Claude
 subscription can run it again.
 
+## Results
+
+### Web tasks, 14 December 2026
+
+Six bugs of a small web app, each fixed three times by Claude Code alone and with each tool: 90 sessions,
+every one of them passed its check. Against Claude Code alone, with a 95% interval:
+
+| Way | Done | Cost | Time | Requests |
+|---|---|---|---|---|
+| Claude Code alone | 18 of 18 | $0.71 | 191 s | 49 |
+| with Playwright MCP | 18 of 18 | +9% (+3% … +17%) | −22% (−32% … −10%) | 57 |
+| with Orca | 18 of 18 | +7% (−0% … +16%) | +12% (−8% … +36%) | 54 |
+| with Aside | 18 of 18 | +3% (−4% … +12%) | −5% (−19% … +10%) | 51 |
+| with Hata | 18 of 18 | **−20% (−25% … −15%)** | **−47% (−54% … −40%)** | 34 |
+
+[The full report](results/web-2026-12-14/REPORT.md) · [every session, readable](results/web-2026-12-14/SESSIONS.md) · [what was run](results/web-2026-12-14/README.md)
+
+Every session is kept whole: its transcript, the changes it made, what the check said, its cost. Each has a
+page that shows the task, every step and every answer of a tool, so a number can be checked by reading the
+work behind it.
+
 ## What is compared
 
 | Way | What the session has |
@@ -66,7 +87,10 @@ Every run is a folder of `results/`:
         check.txt                     what the check said
         cost.json                     the session priced part by part
 
-The home folder, the account name and e-mail addresses are replaced in everything that is kept.
+The home folder, the account name and e-mail addresses are replaced in everything that is kept. Before a run
+is published, `publish.py` also takes out the ids of the Anthropic account the sessions ran under and any
+list of the Mac's own applications a session printed, and makes the readable page of every session and
+`SESSIONS.md`: nothing else in the sessions is changed.
 
 ## Running it
 

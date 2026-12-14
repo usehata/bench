@@ -1,0 +1,125 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/15dcbb71-924f-498b-8eee-93d0504edf11.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 31308,
+ "input": 18,
+ "cache_write": 15283,
+ "cache_read": 243414,
+ "output": 2566,
+ "price": 67755.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18035,
+   "price": 36067.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 5400,
+   "price": 14643.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4720,
+   "price": 9440.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4064.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 316,
+   "price": 1631.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 262,
+   "price": 985.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 150,
+   "price": 596.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 182.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 73,
+   "price": 147.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/layout.css; cat index.html…",
+   "tokens": 2384,
+   "sent": 7,
+   "price": 4428.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat css/theme.css; grep -n \"header-h\\|toolbar-h\" -r . ; sed -n 1,30p css/base.css",
+   "tokens": 648,
+   "sent": 6,
+   "price": 1158.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50 && grep -rn \"sticky\\|position\\|overflow\" --includ…",
+   "tokens": 587,
+   "sent": 8,
+   "price": 1132.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && (PORT=4310 node server.js >/tmp/srv.log 2…",
+   "tokens": 200,
+   "sent": 2,
+   "price": 301.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls /Applications | grep -i -E \"chrome|chromium|firefox|edge|brave|arc\"; which chromium goo…",
+   "tokens": 71,
+   "sent": 3,
+   "price": 112.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && sed -i '/^\\.toolbar {/,/^}/ s/  top: 0;/ …",
+   "tokens": 65,
+   "sent": 5,
+   "price": 112.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/layout.css",
+   "tokens": 52,
+   "sent": 4,
+   "price": 85.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"remote-debugging-port=9333\"; pkill -f \"node server.js\"; rm -rf /tmp/chprof; cd /…",
+   "tokens": 12,
+   "sent": 1,
+   "price": 17.0
+  }
+ ]
+}

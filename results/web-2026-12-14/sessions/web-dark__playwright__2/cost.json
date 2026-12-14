@@ -1,0 +1,169 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/73d42402-5569-4826-81bf-22d594f7b206.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 38227,
+ "input": 18,
+ "cache_write": 22202,
+ "cache_read": 240436,
+ "output": 2202,
+ "price": 79476.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18106,
+   "price": 38398.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 7424,
+   "price": 16157.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9541.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4309.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "calls": 1,
+   "tokens": 2215,
+   "price": 3674.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "calls": 1,
+   "tokens": 750,
+   "price": 2390.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 401,
+   "price": 1771.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 194,
+   "price": 1093.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 235,
+   "price": 769.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 311,
+   "price": 660.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "calls": 1,
+   "tokens": 191,
+   "price": 392.0
+  },
+  {
+   "what": "playwright · browser_emulate_media",
+   "calls": 1,
+   "tokens": 69,
+   "price": 168.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 151.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/*.css index.html js/table.…",
+   "tokens": 6317,
+   "sent": 6,
+   "price": 12405.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "about": "css",
+   "tokens": 2210,
+   "sent": 2,
+   "price": 3646.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -E 'css|html|js')",
+   "tokens": 552,
+   "sent": 7,
+   "price": 1129.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "about": "() => {",
+   "tokens": 457,
+   "sent": 2,
+   "price": 754.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "about": "http://localhost:4310",
+   "tokens": 176,
+   "sent": 3,
+   "price": 304.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__playwright__browser_emulate_media,mcp__playwright__browser_navigate,mcp__playw…",
+   "tokens": 152,
+   "sent": 5,
+   "price": 287.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat .playwright-mcp/console-*.log | head -3; pkill -f \"node server.js\"; git status --short",
+   "tokens": 92,
+   "sent": 1,
+   "price": 145.0
+  },
+  {
+   "what": "playwright · browser_emulate_media",
+   "about": "dark",
+   "tokens": 58,
+   "sent": 4,
+   "price": 105.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && sed -i '' 's/    --row-chosen:…",
+   "tokens": 52,
+   "sent": 5,
+   "price": 99.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && (PORT=4310 node server.js > /tmp/nw.log 2…",
+   "tokens": 1,
+   "sent": 4,
+   "price": 3.0
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/62ffc9b2-afbf-44a0-8210-6575ae5ffe1f.jsonl",
+ "requests": 10,
+ "compactions": 0,
+ "context": 40497,
+ "input": 20,
+ "cache_write": 24472,
+ "cache_read": 316829,
+ "output": 4523,
+ "price": 103262.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17975,
+   "price": 42084.0
+  },
+  {
+   "what": "Bash",
+   "calls": 9,
+   "tokens": 9593,
+   "price": 27520.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 10533.0
+  },
+  {
+   "what": "Read",
+   "calls": 3,
+   "tokens": 4398,
+   "price": 8426.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 1381,
+   "price": 8221.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4757.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 314,
+   "price": 1267.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 265.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 188.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/*.css index.html js/table.…",
+   "tokens": 6380,
+   "sent": 8,
+   "price": 13908.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/p.png",
+   "tokens": 1729,
+   "sent": 2,
+   "price": 2932.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/1440x900.png",
+   "tokens": 1322,
+   "sent": 6,
+   "price": 2669.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/390x900.png",
+   "tokens": 1322,
+   "sent": 6,
+   "price": 2669.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -v -E 'png|jpg|ico')",
+   "tokens": 563,
+   "sent": 9,
+   "price": 1273.0
+  },
+  {
+   "what": "Bash",
+   "about": "rm -rf /tmp/probe; cd /Users/USER/.cache/hata-bench/copy && git diff",
+   "tokens": 407,
+   "sent": 1,
+   "price": 658.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && python3 - <<'E'",
+   "tokens": 127,
+   "sent": 7,
+   "price": 267.0
+  },
+  {
+   "what": "Bash",
+   "about": "cp server.js data.js /tmp/probe/ && rm -rf /tmp/probe/public && cp -r public /tmp/probe/pu…",
+   "tokens": 144,
+   "sent": 3,
+   "price": 256.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/shots; head -30 probe.js; ls ~/.cache/hata-bench 2>/dev/null | head",
+   "tokens": 93,
+   "sent": 5,
+   "price": 181.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && (node server.js >/tmp/srv.log 2>&1 &) ; s…",
+   "tokens": 30,
+   "sent": 6,
+   "price": 61.0
+  },
+  {
+   "what": "Bash",
+   "about": "C=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"; cd /tmp/probe && sed -i …",
+   "tokens": 18,
+   "sent": 2,
+   "price": 32.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 1,
+   "sent": 4,
+   "price": 2.0
+  }
+ ]
+}

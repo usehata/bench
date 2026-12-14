@@ -1,0 +1,54 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..c21b89d 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -53,7 +53,8 @@
+ }
+ 
+ .toolbar .field-search {
+-  flex: 1 0 420px;
++  flex: 1 1 220px;
++  min-width: 0;
+ }
+ 
+ .board {
+@@ -69,7 +70,7 @@
+   background: var(--surface);
+   border: 1px solid var(--line);
+   border-radius: 8px;
+-  overflow: hidden;
++  overflow-x: auto;
+ }
+ 
+ .details {
+@@ -117,3 +118,14 @@
+     margin: 0 12px 16px;
+   }
+ }
++
++/* Too narrow for the list and the details side by side: details go under the list */
++@media (max-width: 860px) {
++  .board {
++    grid-template-columns: minmax(0, 1fr);
++  }
++
++  .details {
++    position: static;
++  }
++}
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..542615d 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -34,6 +34,11 @@
+   text-align: right;
+ }
+ 
++.orders .cell-customer,
++.orders .cell-items {
++  overflow-wrap: anywhere;
++}
++
+ .orders tbody tr {
+   cursor: pointer;
+ }

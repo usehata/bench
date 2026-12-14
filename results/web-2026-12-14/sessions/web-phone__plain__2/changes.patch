@@ -1,0 +1,58 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..593ba1f 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -53,7 +53,8 @@
+ }
+ 
+ .toolbar .field-search {
+-  flex: 1 0 420px;
++  flex: 1 1 200px;
++  min-width: 0;
+ }
+ 
+ .board {
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..bfb8732 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -9,6 +9,7 @@
+   padding: 10px 12px;
+   text-align: left;
+   vertical-align: top;
++  overflow-wrap: anywhere;
+   border-bottom: 1px solid var(--line);
+ }
+ 
+@@ -22,6 +23,8 @@
+ 
+ .orders th:first-child {
+   width: 76px;
++  white-space: nowrap;
++  overflow-wrap: normal;
+ }
+ 
+ .orders th:nth-child(4) {
+@@ -32,6 +35,8 @@
+ .orders td:last-child {
+   width: 104px;
+   text-align: right;
++  overflow-wrap: normal;
++  white-space: nowrap;
+ }
+ 
+ .orders tbody tr {
+@@ -122,4 +127,13 @@
+   .orders .cell-items {
+     display: none;
+   }
++
++  .orders th,
++  .orders td {
++    padding: 10px 8px;
++  }
++
++  .orders .cell-customer {
++    width: 45%;
++  }
+ }

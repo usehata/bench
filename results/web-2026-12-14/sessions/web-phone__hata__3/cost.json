@@ -1,0 +1,103 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/25e18e84-a5c7-457d-ac18-de3daf1d939c.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 34928,
+ "input": 8,
+ "cache_write": 16933,
+ "cache_read": 107946,
+ "output": 1388,
+ "price": 51609.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19525,
+   "price": 27648.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 5956,
+   "price": 9058.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6371.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2877.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2374.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 662,
+   "price": 1551.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 201,
+   "price": 866.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 201,
+   "price": 621.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 129.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 114.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/layout.css css/table.css c…",
+   "tokens": 4970,
+   "sent": 2,
+   "price": 6426.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -E 'css|html|js$')",
+   "tokens": 553,
+   "sent": 3,
+   "price": 749.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4310",
+   "tokens": 423,
+   "sent": 1,
+   "price": 521.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && python3 - <<'E'",
+   "tokens": 1,
+   "sent": 1,
+   "price": 1.0
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 34368,
+ "stop_reason": "end_turn",
+ "session_id": "d257e14f-2393-48ba-9e3a-5a97a77ce9db",
+ "total_cost_usd": 0.1756624,
+ "usage": {
+  "input_tokens": 22,
+  "cache_creation_input_tokens": 23328,
+  "cache_read_input_tokens": 349864,
+  "output_tokens": 4732,
+  "output_tokens_details": {
+   "thinking_tokens": 930
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 23328,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 501,
+    "cache_read_input_tokens": 38622,
+    "cache_creation_input_tokens": 729,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 729
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 4732,
+   "cacheReadInputTokens": 349864,
+   "cacheCreationInputTokens": 23328,
+   "webSearchRequests": 0,
+   "costUSD": 0.1756624,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 930,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 23328,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 13,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Both problems are fixed. The Total column now shows in full, and the page no longer scrolls sideways on a phone.\n\n- **Cause of the cut-off Total:** order #1005 has a very long customer email and product name that can't wrap. They stretched the table past its box, and the list clips whatever overflows.\n- **Cause of the sideways scroll:** the search box on the toolbar had a minimum width of 420 px, which is wider than a 390 px phone.\n- **Table fix** (`public/css/table.css`): the table now has a fixed layout and long text wraps inside its cell, so the Total column keeps its width and the long values wrap instead of widening the table.\n- **Toolbar fix** (`public/css/layout.css`): on screens 720 px wide or narrower, the search box takes the full row width instead of 420 px.\n\nI checked it in headless Chrome at 320, 390, 721, 900, 1280 and 1920 px wide. At every width the page has no horizontal overflow, and every row's Total cell sits inside the list with nothing clipped. At 390 px, #1005's Total is inside the list box (273–377 against a right edge of 378).\n\nMy own 390 px screenshot didn't render at phone width, so it wasn't usable. I relied on the measurements instead and didn't look at a true phone-width render. I also didn't check the order-details panel for #1005 on a phone. It already had text wrapping before my change.\n\nI stopped the test server and removed the temporary test page. Only the two CSS files are changed, and nothing is committed.",
+ "ttft_ms": 1208,
+ "type": "result",
+ "duration_ms": 42291,
+ "uuid": "28220f9c-f2e6-41b2-98f9-b4f4d4155183",
+ "ttft_stream_ms": 857,
+ "time_to_request_ms": 274,
+ "first_content_frame_ms": 857,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

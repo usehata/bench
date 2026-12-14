@@ -1,0 +1,91 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/0b519f60-0af7-4840-8c1f-9cb54cf2eba6.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 31056,
+ "input": 10,
+ "cache_write": 15031,
+ "cache_read": 125697,
+ "output": 1369,
+ "price": 49487.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17937,
+   "price": 27114.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 6230,
+   "price": 10701.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6801.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3072.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 303,
+   "price": 1075.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 131,
+   "price": 473.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 138.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 113.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js public/js/table.js public/js/main.js; …",
+   "tokens": 4441,
+   "sent": 3,
+   "price": 6155.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"customer\" public/js/*.js | grep -v \"^public/js/form.js\"; cat public/js/state.js",
+   "tokens": 673,
+   "sent": 2,
+   "price": 891.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 388,
+   "sent": 4,
+   "price": 563.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 43,
+   "sent": 1,
+   "price": 54.0
+  }
+ ]
+}

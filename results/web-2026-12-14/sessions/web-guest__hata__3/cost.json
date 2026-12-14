@@ -1,0 +1,111 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/26bedcad-6b9f-453c-9611-6082bd7b4be2.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 34564,
+ "input": 12,
+ "cache_write": 16569,
+ "cache_read": 175294,
+ "output": 1088,
+ "price": 56119.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19514,
+   "price": 31101.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 6095,
+   "price": 10015.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7170.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3238.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2671.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 318,
+   "price": 964.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 196,
+   "price": 694.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 145.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 120.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js; head -40 data.js",
+   "tokens": 4665,
+   "sent": 4,
+   "price": 6841.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"customer\" public/js/*.js | grep -v details.js; cat public/js/state.js",
+   "tokens": 650,
+   "sent": 3,
+   "price": 912.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 352,
+   "sent": 5,
+   "price": 539.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4311",
+   "tokens": 150,
+   "sent": 2,
+   "price": 201.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 58,
+   "sent": 2,
+   "price": 78.0
+  },
+  {
+   "what": "Bash",
+   "about": "kill $(cat /tmp/pid)",
+   "tokens": 15,
+   "sent": 1,
+   "price": 20.0
+  }
+ ]
+}

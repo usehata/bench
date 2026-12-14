@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/cab21788-83c0-456a-a730-a3b13e1b0e16.jsonl",
+ "requests": 12,
+ "compactions": 0,
+ "context": 43909,
+ "input": 24,
+ "cache_write": 27884,
+ "cache_read": 396803,
+ "output": 4574,
+ "price": 118342.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18048,
+   "price": 46559.0
+  },
+  {
+   "what": "Bash",
+   "calls": 10,
+   "tokens": 8455,
+   "price": 27100.0
+  },
+  {
+   "what": "Read",
+   "calls": 8,
+   "tokens": 9602,
+   "price": 18920.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4720,
+   "price": 12178.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 1033,
+   "price": 6480.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5242.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 324,
+   "price": 1420.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 235.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 208.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/layout.css css/table.css c…",
+   "tokens": 5278,
+   "sent": 10,
+   "price": 12738.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/1440.png",
+   "tokens": 1346,
+   "sent": 8,
+   "price": 3024.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/390.png",
+   "tokens": 1346,
+   "sent": 8,
+   "price": 3024.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/390.png",
+   "tokens": 1263,
+   "sent": 3,
+   "price": 2313.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/1440.png",
+   "tokens": 1263,
+   "sent": 3,
+   "price": 2313.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/390.png",
+   "tokens": 1312,
+   "sent": 2,
+   "price": 2293.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/1440.png",
+   "tokens": 1312,
+   "sent": 2,
+   "price": 2293.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/390.png",
+   "tokens": 857,
+   "sent": 5,
+   "price": 1712.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/390.png",
+   "tokens": 857,
+   "sent": 4,
+   "price": 1641.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -v png)",
+   "tokens": 639,
+   "sent": 11,
+   "price": 1595.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && python3 - <<'E'",
+   "tokens": 403,
+   "sent": 9,
+   "price": 941.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/t && cat > /tmp/t/m.mjs <<'E'",
+   "tokens": 141,
+   "sent": 6,
+   "price": 293.0
+  }
+ ]
+}

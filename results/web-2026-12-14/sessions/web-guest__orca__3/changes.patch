@@ -1,0 +1,22 @@
+diff --git a/public/js/details.js b/public/js/details.js
+index 50beaf7..957556b 100644
+--- a/public/js/details.js
++++ b/public/js/details.js
+@@ -15,13 +15,16 @@ function draw() {
+     return;
+   }
+   const customer = order.customer;
++  const who = customer
++    ? `<strong>${escape(customer.name)}</strong><span class="sub">${escape(customer.email)}</span>`
++    : "<strong><em>Guest</em></strong>";
+   const lines = order.items
+     .map((item) => `<li><span class="item-name">${escape(item.name)}</span><span class="num">${item.qty} × ${money(item.price)}</span></li>`)
+     .join("");
+   const moves = NEXT[order.status].map((status) => `<button class="button" type="button" data-status="${status}">Mark ${status}</button>`).join("");
+   panel.innerHTML = `
+     <h2 id="details-title">Order #${order.id}</h2>
+-    <p class="who"><strong>${escape(customer.name)}</strong><span class="sub">${escape(customer.email)}</span></p>
++    <p class="who">${who}</p>
+     <p class="meta">${date(order.created)} · <span class="badge badge-${order.status}">${statusName(order.status)}</span></p>
+     <ul class="items">${lines}</ul>
+     <p class="total"><span>Total</span><strong>${money(total(order))}</strong></p>

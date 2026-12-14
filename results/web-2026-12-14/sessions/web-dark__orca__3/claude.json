@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 30944,
+ "stop_reason": "end_turn",
+ "session_id": "c2ec7637-aa7a-4576-903b-33bfa2c65638",
+ "total_cost_usd": 0.1359979,
+ "usage": {
+  "input_tokens": 20,
+  "cache_creation_input_tokens": 19097,
+  "cache_read_input_tokens": 281699,
+  "output_tokens": 3140,
+  "output_tokens_details": {
+   "thinking_tokens": 284
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 19097,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 436,
+    "cache_read_input_tokens": 33191,
+    "cache_creation_input_tokens": 1929,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1929
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 3140,
+   "cacheReadInputTokens": 281699,
+   "cacheCreationInputTokens": 19097,
+   "webSearchRequests": 0,
+   "costUSD": 0.1359979,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 284,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 19097,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 13,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The order list now reads well in dark mode, and light mode is unchanged.\n\nThere were two causes:\n- **Striped rows:** `--row-alt` had no dark value in `public/css/theme.css`, so every other row stayed pale beige under light text. I added a dark value, `#292927`.\n- **Email lines:** `.sub` (the email lines under customer names, also used in the details panel) had a hardcoded `#5f5c53` in `public/css/base.css`. That is dark grey on a dark background. It now uses `var(--muted)`, which keeps the same colour in light mode.\n\nI checked it two ways:\n- **Contrast:** I computed contrast ratios for the dark text, muted, accent and danger colours against the plain, striped and selected row backgrounds. All are 5.7:1 or higher, and the main text is above 11:1.\n- **Render:** I screenshotted the page in headless Chrome. Chrome wouldn't switch to dark through its flags, so I forced the dark rules on in a throwaway copy in `/tmp`. In that screenshot the order numbers, names, emails, items, status badges and totals are all legible. A screenshot of the real files in light mode looks as before, but I only did that one at the top of the page. I didn't click a row to look at the details panel, or at the new-order form.\n\nI didn't commit anything.",
+ "ttft_ms": 2147,
+ "type": "result",
+ "duration_ms": 37802,
+ "uuid": "b4825411-3666-472e-af2e-7dbf13e4e9f8",
+ "ttft_stream_ms": 1640,
+ "time_to_request_ms": 323,
+ "first_content_frame_ms": 1640,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

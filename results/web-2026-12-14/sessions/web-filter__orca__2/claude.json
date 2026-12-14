@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 35670,
+ "stop_reason": "end_turn",
+ "session_id": "8abe905c-0086-4d98-8f9b-953ce03a84b2",
+ "total_cost_usd": 0.1469415,
+ "usage": {
+  "input_tokens": 22,
+  "cache_creation_input_tokens": 19100,
+  "cache_read_input_tokens": 323975,
+  "output_tokens": 3810,
+  "output_tokens_details": {
+   "thinking_tokens": 662
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 19100,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 347,
+    "cache_read_input_tokens": 34478,
+    "cache_creation_input_tokens": 645,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 645
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 3810,
+   "cacheReadInputTokens": 323975,
+   "cacheCreationInputTokens": 19100,
+   "webSearchRequests": 0,
+   "costUSD": 0.1469415,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 662,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 19100,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 12,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The Status filter works now. Choosing Shipped shows only the three shipped orders (1008, 1004, 1001).\n\n**Cause:** the dropdown handler in `public/js/filters.js` saved your choice as `filter.state`. The list code in `public/js/state.js` reads `filter.status`, so the choice was never used and every order stayed visible.\n\n**Fix:** a one-word change in `public/js/filters.js`, so the handler now sets `s.filter.status`.\n\n**How I checked:** I ran the real app and used headless Chrome to change the dropdown, then read the table rows after each change:\n- **All:** 18 orders.\n- **Shipped:** 3 orders, all Shipped.\n- **Pending:** 7 orders, all Pending.\n- **Cancelled:** 2 orders, all Cancelled.\n- **Back to All:** all 18 orders again.\n\nI didn't test the filter together with the search box. The test files were in `/tmp`, so nothing was added to the repo, and I've stopped the servers I started. I haven't committed anything.",
+ "ttft_ms": 2049,
+ "type": "result",
+ "duration_ms": 44131,
+ "uuid": "76101110-6788-47de-8d63-1d42c7760b1e",
+ "ttft_stream_ms": 1492,
+ "time_to_request_ms": 192,
+ "first_content_frame_ms": 1492,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

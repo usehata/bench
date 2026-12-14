@@ -1,0 +1,35 @@
+{
+ "started": "2026-12-14 14:04:50 +0200",
+ "command": "bench/run.py --model claude-sonnet-5-5 --binary /Users/USER/CodeProjects/matsur-code/build/Hata.app/Contents/MacOS/hata --socket /Users/USER/.cache/hata-bench/web-profile/tools.sock --tasks bench/tasks-web.json --ways plain,playwright,orca,aside,hata --runs 3 --into /Users/USER/.cache/hata-bench/results/web-fair-2026-12-14",
+ "model": "claude-sonnet-5-5",
+ "claude_code": "2.1.346 (Claude Code)",
+ "hata_commit": "3593b7b09c457bcd6d9d24476319782bdf02b6de",
+ "hata_uncommitted": [],
+ "hata_binary_sha256": "2973a6ddde99ea4590db21837511c60aa9a7f9f9df8a305a551482c474a23b76",
+ "playwright_mcp": "@playwright/mcp@0.0.87",
+ "aside_cli": "2.26.1210.2014",
+ "orca_cli": "1.4.308",
+ "node": "v22.22.2",
+ "python": "3.10.8",
+ "macos": "27.0.1",
+ "machine": "Apple M2 Pro",
+ "tasks_file": "tasks-web.json",
+ "tasks_sha256": "dcc7f00b76fa7337585994ee70d57ed1a14966842e0ac84cb577483904e1fb07",
+ "tasks": [
+  "web-guest",
+  "web-form",
+  "web-filter",
+  "web-phone",
+  "web-toolbar",
+  "web-dark"
+ ],
+ "ways": [
+  "plain",
+  "playwright",
+  "orca",
+  "aside",
+  "hata"
+ ],
+ "runs": 3,
+ "price_unit": "one fresh input token; a cache write costs 1.25 (kept 5 minutes) or 2 (an hour), a cache read 0.1, an output token 5"
+}

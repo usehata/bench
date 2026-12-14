@@ -1,0 +1,124 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/017aa3f4-3de1-4353-81c2-f01a06b69dc0.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 32610,
+ "input": 14,
+ "cache_write": 14615,
+ "cache_read": 198471,
+ "output": 1905,
+ "price": 58616.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19515,
+   "price": 33398.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7699.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 3333,
+   "price": 6775.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3477.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2869.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 712,
+   "price": 2283.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 298,
+   "price": 1075.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 163,
+   "price": 762.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 156.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 122.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/theme.css css/table.css; g…",
+   "tokens": 1523,
+   "sent": 5,
+   "price": 2406.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"#[0-9a-fA-F]\\{3,8\\}\\|rgb\\|hsl\\|opacity\\|color:\" css/base.css css/layout.css css/f…",
+   "tokens": 604,
+   "sent": 4,
+   "price": 914.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rn \"prefers-color-scheme\\|dark\" --include=*.css --i…",
+   "tokens": 444,
+   "sent": 6,
+   "price": 732.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4311",
+   "tokens": 318,
+   "sent": 2,
+   "price": 440.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '' 's/color: #5f5c53;/color: var(--muted);/' css/base.css && sed -i '' 's|    --row…",
+   "tokens": 133,
+   "sent": 2,
+   "price": 184.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 28,42p css/base.css",
+   "tokens": 86,
+   "sent": 3,
+   "price": 125.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"PORT=4311\" ; lsof -ti :4311 | xargs kill; cd /Users/USER/.cache/hata-ben…",
+   "tokens": 52,
+   "sent": 1,
+   "price": 69.0
+  }
+ ]
+}

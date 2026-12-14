@@ -1,0 +1,104 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/0b24cf32-f8f6-4277-8235-8f8ff86a503a.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 33044,
+ "input": 10,
+ "cache_write": 15049,
+ "cache_read": 140624,
+ "output": 980,
+ "price": 49070.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19514,
+   "price": 28562.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6585.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 3609,
+   "price": 5719.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2974.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2453.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 967,
+   "price": 1958.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 175,
+   "price": 595.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 133.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 62,
+   "price": 91.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rni status --include=*.js --include=*.html --includ…",
+   "tokens": 2552,
+   "sent": 4,
+   "price": 3580.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat public/js/filters.js && sed -n 25,42p public/index.html && cat public/js/state.js",
+   "tokens": 753,
+   "sent": 3,
+   "price": 1011.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4399",
+   "tokens": 731,
+   "sent": 2,
+   "price": 936.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '' 's/s.filter.state = /s.filter.status = /' public/js/filters.js && (PORT=4399 nod…",
+   "tokens": 55,
+   "sent": 2,
+   "price": 70.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; cd /Users/USER/.cache/hata-bench/copy && git status --s…",
+   "tokens": 11,
+   "sent": 1,
+   "price": 14.0
+  }
+ ]
+}

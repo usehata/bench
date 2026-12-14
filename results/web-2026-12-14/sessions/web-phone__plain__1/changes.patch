@@ -1,0 +1,87 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..90d5c05 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -104,16 +104,26 @@
+     padding: 10px 12px;
+   }
+ 
+-  .board {
+-    grid-template-columns: minmax(0, 1fr);
+-    padding: 12px;
++  .toolbar .field-search {
++    flex: 1 1 100%;
+   }
+ 
+-  .details {
+-    position: static;
++  .board {
++    padding: 12px;
+   }
+ 
+   .summary {
+     margin: 0 12px 16px;
+   }
+ }
++
++/* Not enough room for the list and the details side by side: stack them */
++@media (max-width: 860px) {
++  .board {
++    grid-template-columns: minmax(0, 1fr);
++  }
++
++  .details {
++    position: static;
++  }
++}
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..779e7ae 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -12,6 +12,10 @@
+   border-bottom: 1px solid var(--line);
+ }
+ 
++.orders td {
++  overflow-wrap: anywhere;
++}
++
+ .orders thead th {
+   color: var(--muted);
+   font-size: 0.82rem;
+@@ -31,9 +35,14 @@
+ .orders th:last-child,
+ .orders td:last-child {
+   width: 104px;
++  min-width: 90px;
+   text-align: right;
+ }
+ 
++.orders td.num {
++  overflow-wrap: normal;
++}
++
+ .orders tbody tr {
+   cursor: pointer;
+ }
+@@ -109,7 +118,20 @@
+   gap: 8px;
+ }
+ 
++/* The details panel sits beside the list here, so the list is narrow: drop Items */
++@media (max-width: 1100px) {
++  .orders .cell-items,
++  .orders th:nth-child(3) {
++    display: none;
++  }
++}
++
+ @media (max-width: 720px) {
++  .orders th,
++  .orders td {
++    padding: 10px 8px;
++  }
++
+   .orders thead {
+     display: none;
+   }

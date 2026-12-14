@@ -1,0 +1,110 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/a9ac7806-5c9d-4a96-ad50-ea7755d165e9.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 34915,
+ "input": 10,
+ "cache_write": 16920,
+ "cache_read": 142518,
+ "output": 1209,
+ "price": 54147.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19515,
+   "price": 29217.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 6515,
+   "price": 10263.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6735.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3042.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2510.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 335,
+   "price": 979.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 240,
+   "price": 838.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 71,
+   "price": 314.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 136.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 112.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js public/js/table.js; head -40 data.js",
+   "tokens": 5257,
+   "sent": 3,
+   "price": 7215.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 464,
+   "sent": 2,
+   "price": 608.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 352,
+   "sent": 4,
+   "price": 506.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4311",
+   "tokens": 162,
+   "sent": 2,
+   "price": 212.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; cd /Users/USER/.cache/hata-bench/copy && git status --s…",
+   "tokens": 11,
+   "sent": 1,
+   "price": 14.0
+  }
+ ]
+}

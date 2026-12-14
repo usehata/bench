@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 14792,
+ "stop_reason": "end_turn",
+ "session_id": "0436e83a-cb20-4b59-b843-a557bab3ee62",
+ "total_cost_usd": 0.1077049,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 17179,
+  "cache_read_input_tokens": 193509,
+  "output_tokens": 1961,
+  "output_tokens_details": {
+   "thinking_tokens": 206
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17179,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 334,
+    "cache_read_input_tokens": 32484,
+    "cache_creation_input_tokens": 718,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 718
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1961,
+   "cacheReadInputTokens": 193509,
+   "cacheCreationInputTokens": 17179,
+   "webSearchRequests": 0,
+   "costUSD": 0.1077049,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 206,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17179,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Guest orders (#1003 and #1008) can now be opened, and the panel shows the right order for them.\n\n**Cause:** those orders have no customer (`customer: null`), which is how the app records an order placed without an account. `public/js/details.js` read `customer.name` and `customer.email` without checking for that, so drawing the panel threw an error. The panel never re-rendered, so it kept showing the previous order. The list and the search box already handled guest orders, so only the details panel was affected.\n\n**Fix:** in `public/js/details.js`, the panel now shows \"Guest\" in place of the name and email when there is no customer.\n\n**Verification:** I loaded the real `state.js` and `details.js` with a stubbed `document` and selected each of the 18 seeded orders. Every one rendered its own \"Order #id\" heading, including both guest orders. I did not click through the page in a real browser.\n\nOne thing I noticed but left alone: the new-order form always sends a customer, so it can't create guest orders. That is why only the seeded ones were affected.",
+ "ttft_ms": 1174,
+ "type": "result",
+ "duration_ms": 16401,
+ "uuid": "1689d308-73ad-413a-bd2e-67409ce71d88",
+ "ttft_stream_ms": 880,
+ "time_to_request_ms": 275,
+ "first_content_frame_ms": 880,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

@@ -1,0 +1,143 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/a163533f-b01c-4684-9753-b913b1e0691c.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 32865,
+ "input": 18,
+ "cache_write": 16840,
+ "cache_read": 222010,
+ "output": 1506,
+ "price": 63429.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18104,
+   "price": 34315.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 5816,
+   "price": 11329.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8527.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3851.0
+  },
+  {
+   "what": "playwright · browser_run_code_unsafe",
+   "calls": 1,
+   "tokens": 652,
+   "price": 1901.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 220,
+   "price": 865.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 146,
+   "price": 743.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 168,
+   "price": 674.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 311,
+   "price": 590.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 176,
+   "price": 495.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 136.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/form.js public/js/api.js; head -30 data.js",
+   "tokens": 4425,
+   "sent": 6,
+   "price": 7767.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n -B2 -A25 'order-form' public/index.html",
+   "tokens": 463,
+   "sent": 5,
+   "price": 781.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md; git ls-files | head -50",
+   "tokens": 328,
+   "sent": 7,
+   "price": 599.0
+  },
+  {
+   "what": "playwright · browser_run_code_unsafe",
+   "about": "async (page) => {",
+   "tokens": 385,
+   "sent": 2,
+   "price": 569.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/qty: field.qty.value, price: field.price.value/qty: field.qty.valueAsNumber, pri…",
+   "tokens": 135,
+   "sent": 4,
+   "price": 218.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_run_code_unsafe,mcp__pla…",
+   "tokens": 113,
+   "sent": 3,
+   "price": 175.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat .playwright-mcp/console-*.log | head; tail -3 /tmp/s.log; pkill -f \"node server.js\"; g…",
+   "tokens": 116,
+   "sent": 1,
+   "price": 164.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/form.js",
+   "tokens": 50,
+   "sent": 3,
+   "price": 77.0
+  }
+ ]
+}

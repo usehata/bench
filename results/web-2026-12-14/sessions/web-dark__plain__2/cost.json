@@ -1,0 +1,152 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/00f7892f-8ad9-4b8a-a441-dca02cf788f8.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 32886,
+ "input": 18,
+ "cache_write": 16861,
+ "cache_read": 239954,
+ "output": 2694,
+ "price": 71205.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17937,
+   "price": 37285.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 4146,
+   "price": 10837.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9351.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 2937,
+   "price": 4521.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4224.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 409,
+   "price": 1769.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 335,
+   "price": 1691.0
+  },
+  {
+   "what": "Edit",
+   "calls": 2,
+   "tokens": 289,
+   "price": 1191.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 189.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 148.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/theme.css css/table.css cs…",
+   "tokens": 2615,
+   "sent": 7,
+   "price": 5048.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/dark2.png",
+   "tokens": 1536,
+   "sent": 1,
+   "price": 2281.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/dark.png",
+   "tokens": 1388,
+   "sent": 2,
+   "price": 2165.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 388,
+   "sent": 8,
+   "price": 779.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -nE \"#[0-9a-fA-F]{3,8}\\b|rgb|hsl|white|black|opacity\" css/*.css | grep -v theme.css",
+   "tokens": 120,
+   "sent": 6,
+   "price": 223.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/color: #5f5c53;/color: var(--muted);/' css/base.css && sed -i 's/    --surface: …",
+   "tokens": 88,
+   "sent": 5,
+   "price": 158.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && git diff --stat; ls node_modules 2>/dev/n…",
+   "tokens": 74,
+   "sent": 3,
+   "price": 122.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/theme.css",
+   "tokens": 51,
+   "sent": 4,
+   "price": 88.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/base.css",
+   "tokens": 51,
+   "sent": 4,
+   "price": 87.0
+  },
+  {
+   "what": "Bash",
+   "about": "rm -rf /tmp/dk && mkdir /tmp/dk && cp -r public data.js server.js /tmp/dk/ 2>/dev/null; cp…",
+   "tokens": 36,
+   "sent": 1,
+   "price": 55.0
+  },
+  {
+   "what": "Bash",
+   "about": "C=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+   "tokens": 9,
+   "sent": 2,
+   "price": 15.0
+  }
+ ]
+}

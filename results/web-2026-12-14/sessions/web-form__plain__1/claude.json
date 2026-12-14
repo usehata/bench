@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 12519,
+ "stop_reason": "end_turn",
+ "session_id": "61c3328a-762c-4c0b-a037-1d4ac8a7b080",
+ "total_cost_usd": 0.0940409,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 15249,
+  "cache_read_input_tokens": 186869,
+  "output_tokens": 1433,
+  "output_tokens_details": {
+   "thinking_tokens": 243
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15249,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 311,
+    "cache_read_input_tokens": 30887,
+    "cache_creation_input_tokens": 385,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 385
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1433,
+   "cacheReadInputTokens": 186869,
+   "cacheCreationInputTokens": 15249,
+   "webSearchRequests": 0,
+   "costUSD": 0.0940409,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 243,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15249,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Saving a new order should work now. I confirmed it against the API, but I haven't clicked through the form in a browser, since none is installed here.\n\n**Cause:** the form sent quantity and price as text, like `\"2\"` and `\"9.5\"`. The server only accepts real numbers for those. It refused every order with a 400, and the form turns any 400 into the generic \"Could not save the order.\"\n\n**Fix:** in `public/js/form.js`, the form now sends `field.qty.valueAsNumber` and `field.price.valueAsNumber`. Nothing changed on the server, which is right to reject text for numbers.\n\n**What I checked** (against a test server on another port, since stopped):\n- The old payload with text values gets a 400: `items[0].qty must be a whole number, got \"2\"`.\n- A payload with numbers gets a 201 and a new order (id 1019).\n\nThe server's request log prints the reason for every refusal, so it's the first place to look if this message shows up again.",
+ "ttft_ms": 941,
+ "type": "result",
+ "duration_ms": 15056,
+ "uuid": "45922abd-4d60-49cd-b10f-43499bfd4268",
+ "ttft_stream_ms": 741,
+ "time_to_request_ms": 222,
+ "first_content_frame_ms": 742,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

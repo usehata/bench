@@ -1,0 +1,25 @@
+diff --git a/public/css/base.css b/public/css/base.css
+index 234b227..581b023 100644
+--- a/public/css/base.css
++++ b/public/css/base.css
+@@ -31,7 +31,7 @@ a {
+ 
+ .sub {
+   display: block;
+-  color: #5f5c53;
++  color: var(--muted);
+   font-size: 0.87rem;
+ }
+ 
+diff --git a/public/css/theme.css b/public/css/theme.css
+index ccb94d6..fe7b2a6 100644
+--- a/public/css/theme.css
++++ b/public/css/theme.css
+@@ -19,6 +19,7 @@
+   :root {
+     --page: #151515;
+     --surface: #1f1f1e;
++    --row-alt: #292927;
+     --row-chosen: #1e2c4d;
+     --line: #3a3936;
+     --text: #ecebe6;

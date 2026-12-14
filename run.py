@@ -170,6 +170,8 @@ def scrubbed(text):
     """What is published must not name the one who ran it: the home folder and the account are replaced"""
     home = str(Path.home())
     text = text.replace(home, "/Users/USER").replace(home.replace("/", "-"), "-Users-USER")
+    # A command shortened for a summary may end inside the home folder's name: "/Users/na…"
+    text = re.sub(r"/Users/[^/\s\"]+(?=\u2026|\\u2026)", "/Users/USER", text)
     text = re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", lambda m: m.group(0) if m.group(0).endswith(("example.com", "example.org", ".example", "localhost", "anthropic.com", "x.com")) else "USER@EMAIL", text)
     return text.replace(Path.home().name, "USER")
 

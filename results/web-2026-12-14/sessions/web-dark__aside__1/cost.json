@@ -1,0 +1,132 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/846014ea-986e-4db2-be57-aff240c2e540.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 34925,
+ "input": 16,
+ "cache_write": 18900,
+ "cache_read": 225796,
+ "output": 2420,
+ "price": 72496.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17968,
+   "price": 35727.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 6417,
+   "price": 14775.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8945.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 3234,
+   "price": 5317.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4040.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 422,
+   "price": 2248.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 276,
+   "price": 1077.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 225.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 142.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/*.css; grep -n \"style\\|cla…",
+   "tokens": 3982,
+   "sent": 6,
+   "price": 7331.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/dark.png",
+   "tokens": 1630,
+   "sent": 4,
+   "price": 2762.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/dark2.png",
+   "tokens": 1586,
+   "sent": 2,
+   "price": 2454.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 788,
+   "sent": 5,
+   "price": 1394.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -E 'css|html|js$')",
+   "tokens": 553,
+   "sent": 7,
+   "price": 1059.0
+  },
+  {
+   "what": "Bash",
+   "about": "rm -rf /tmp/dk && cp -r /Users/USER/.cache/hata-bench/copy/public /tmp/dk && sed -…",
+   "tokens": 126,
+   "sent": 3,
+   "price": 204.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && (PORT=4310 node server.js >/tmp/s.log 2>&…",
+   "tokens": 52,
+   "sent": 4,
+   "price": 89.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"http.server 4311\"; rm -rf /tmp/dkapp && mkdir /tmp/dkapp && cd /Users/USER…",
+   "tokens": 38,
+   "sent": 2,
+   "price": 59.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; rm -rf /tmp/dkapp /tmp/dk; cd /Users/USER/.cache/hata-b…",
+   "tokens": 23,
+   "sent": 1,
+   "price": 34.0
+  }
+ ]
+}

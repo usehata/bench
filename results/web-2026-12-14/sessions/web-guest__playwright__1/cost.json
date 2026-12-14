@@ -1,0 +1,177 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/6b95f1c9-e3fc-4a0e-91b3-fe691f35f544.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 34600,
+ "input": 20,
+ "cache_write": 18575,
+ "cache_read": 261975,
+ "output": 1735,
+ "price": 72043.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18106,
+   "price": 38179.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 6614,
+   "price": 14751.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9486.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4285.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 359,
+   "price": 1535.0
+  },
+  {
+   "what": "playwright · browser_click",
+   "calls": 3,
+   "tokens": 453,
+   "price": 894.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 227,
+   "price": 711.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 311,
+   "price": 656.0
+  },
+  {
+   "what": "playwright · browser_snapshot",
+   "calls": 1,
+   "tokens": 377,
+   "price": 637.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "calls": 1,
+   "tokens": 191,
+   "price": 390.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 75,
+   "price": 358.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 158.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js public/js/table.js public/js/main.js; …",
+   "tokens": 5412,
+   "sent": 7,
+   "price": 10598.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 352,
+   "sent": 8,
+   "price": 717.0
+  },
+  {
+   "what": "playwright · browser_snapshot",
+   "about": "#details",
+   "tokens": 367,
+   "sent": 2,
+   "price": 581.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"customer\" public/js/*.js | grep -v \"^public/js/table.js\"",
+   "tokens": 267,
+   "sent": 6,
+   "price": 503.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "about": "http://localhost:4311",
+   "tokens": 176,
+   "sent": 4,
+   "price": 305.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_click,mcp__playwright__b…",
+   "tokens": 148,
+   "sent": 5,
+   "price": 268.0
+  },
+  {
+   "what": "playwright · browser_click",
+   "about": "tr[data-id=\"1002\"]",
+   "tokens": 135,
+   "sent": 2,
+   "price": 213.0
+  },
+  {
+   "what": "playwright · browser_click",
+   "about": "tr[data-id=\"1003\"]",
+   "tokens": 135,
+   "sent": 2,
+   "price": 213.0
+  },
+  {
+   "what": "playwright · browser_click",
+   "about": "tr[data-id=\"1008\"]",
+   "tokens": 135,
+   "sent": 1,
+   "price": 203.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat .playwright-mcp/console-*.log | head",
+   "tokens": 68,
+   "sent": 3,
+   "price": 113.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; cd /Users/USER/.cache/hata-bench/copy && git status --s…",
+   "tokens": 11,
+   "sent": 1,
+   "price": 17.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 3,
+   "sent": 5,
+   "price": 6.0
+  }
+ ]
+}

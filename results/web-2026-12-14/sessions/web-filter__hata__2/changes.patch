@@ -1,0 +1,11 @@
+diff --git a/public/js/filters.js b/public/js/filters.js
+index cc698f4..7548276 100644
+--- a/public/js/filters.js
++++ b/public/js/filters.js
+@@ -5,5 +5,5 @@ export function startFilters() {
+   const search = document.getElementById("search");
+   const status = document.getElementById("status-filter");
+   search.addEventListener("input", () => change((s) => (s.filter.search = search.value)));
+-  status.addEventListener("change", () => change((s) => (s.filter.state = status.value)));
++  status.addEventListener("change", () => change((s) => (s.filter.status = status.value)));
+ }

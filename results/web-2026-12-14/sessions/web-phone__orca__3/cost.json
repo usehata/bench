@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/d257e14f-2393-48ba-9e3a-5a97a77ce9db.jsonl",
+ "requests": 11,
+ "compactions": 0,
+ "context": 39353,
+ "input": 22,
+ "cache_write": 23328,
+ "cache_read": 349864,
+ "output": 4732,
+ "price": 105324.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18051,
+   "price": 43624.0
+  },
+  {
+   "what": "Bash",
+   "calls": 10,
+   "tokens": 10329,
+   "price": 32127.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4720,
+   "price": 11408.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 930,
+   "price": 5524.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 2580,
+   "price": 5459.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4911.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 430,
+   "price": 1857.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 220.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 195.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/table.css css/layout.css c…",
+   "tokens": 5600,
+   "sent": 9,
+   "price": 12632.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/s390.png",
+   "tokens": 1284,
+   "sent": 7,
+   "price": 2691.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/s1280.png",
+   "tokens": 1284,
+   "sent": 7,
+   "price": 2691.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 388,
+   "sent": 10,
+   "price": 908.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; cd /Users/USER/.cache/hata-bench/copy && git status --s…",
+   "tokens": 463,
+   "sent": 1,
+   "price": 746.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > /tmp/t/m.html <<'E'",
+   "tokens": 331,
+   "sent": 4,
+   "price": 613.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/t && cat > /tmp/t/m.html <<'E'",
+   "tokens": 277,
+   "sent": 6,
+   "price": 559.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed 's#http://localhost:4310/#/#' /tmp/t/m.html > public/_m.html && \"/Applications/Google …",
+   "tokens": 288,
+   "sent": 3,
+   "price": 511.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && python3 - <<'E'",
+   "tokens": 139,
+   "sent": 8,
+   "price": 303.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > public/_m.html <<'E'",
+   "tokens": 176,
+   "sent": 2,
+   "price": 298.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && (PORT=4310 node server.js >/tmp/s.log 2>&…",
+   "tokens": 69,
+   "sent": 7,
+   "price": 145.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/t && sed -i 's/setTimeout(()=>{/setTimeout(()=>{try{/; s/},500)<\\/script>/}catch(x…",
+   "tokens": 20,
+   "sent": 5,
+   "price": 40.0
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/d1414ebf-9791-494b-8c0a-40e4c4991235.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 29677,
+ "input": 14,
+ "cache_write": 13652,
+ "cache_read": 177746,
+ "output": 1811,
+ "price": 54148.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17963,
+   "price": 30437.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 4801,
+   "price": 10903.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7623.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3443.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 328,
+   "price": 1212.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 51,
+   "price": 233.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 192.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 62,
+   "price": 105.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/js/filters.js public/js/api.js public/js/state.js public/js/main.js; grep -n \"s…",
+   "tokens": 2149,
+   "sent": 5,
+   "price": 3363.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/s.filter.state = /s.filter.status = /' public/js/filters.js; cat public/js/table…",
+   "tokens": 694,
+   "sent": 3,
+   "price": 996.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md; git ls-files | head -50",
+   "tokens": 328,
+   "sent": 6,
+   "price": 534.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n -B1 -A8 'status-filter' public/index.html; grep -n \"STATUSES\" data.js; grep -rn \"f…",
+   "tokens": 317,
+   "sent": 4,
+   "price": 476.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && cat > /tmp/verify.mjs <<'EOF'",
+   "tokens": 96,
+   "sent": 1,
+   "price": 126.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '' 's/s.filter.state = /s.filter.status = /' public/js/filters.js; git diff --stat;…",
+   "tokens": 66,
+   "sent": 2,
+   "price": 90.0
+  }
+ ]
+}

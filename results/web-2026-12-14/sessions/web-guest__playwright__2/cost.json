@@ -1,0 +1,157 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/93cc264a-5dfc-42e5-8595-ae571293e744.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 34317,
+ "input": 20,
+ "cache_write": 18292,
+ "cache_read": 263259,
+ "output": 1576,
+ "price": 70810.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18106,
+   "price": 37380.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 7209,
+   "price": 15788.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9288.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4195.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 312,
+   "price": 1255.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 130,
+   "price": 707.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 227,
+   "price": 697.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 311,
+   "price": 643.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "calls": 1,
+   "tokens": 191,
+   "price": 382.0
+  },
+  {
+   "what": "playwright · browser_click",
+   "calls": 1,
+   "tokens": 151,
+   "price": 318.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 155.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js public/js/table.js; head -30 data.js",
+   "tokens": 5230,
+   "sent": 7,
+   "price": 10027.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"customer\" public/js/*.js | grep -v \"^public/js/form.js\"; cat public/js/state.js",
+   "tokens": 648,
+   "sent": 6,
+   "price": 1195.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md; git ls-files | head -50",
+   "tokens": 328,
+   "sent": 8,
+   "price": 653.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n -i -B2 -A10 'order #' .playwright-mcp/page-2026-12-14T12-25-15-003Z.yml | head -30",
+   "tokens": 256,
+   "sent": 2,
+   "price": 397.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "about": "http://localhost:4311",
+   "tokens": 176,
+   "sent": 4,
+   "price": 298.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_click,mcp__playwright__b…",
+   "tokens": 148,
+   "sent": 5,
+   "price": 263.0
+  },
+  {
+   "what": "playwright · browser_click",
+   "about": "tr[data-id=\"1008\"]",
+   "tokens": 135,
+   "sent": 4,
+   "price": 229.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 69,
+   "sent": 5,
+   "price": 122.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat .playwright-mcp/console-*.log | head; grep -n -A8 'details' .playwright-mcp/page-2026-…",
+   "tokens": 68,
+   "sent": 3,
+   "price": 111.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; rm -rf .playwright-mcp; git status --short",
+   "tokens": 11,
+   "sent": 1,
+   "price": 17.0
+  }
+ ]
+}

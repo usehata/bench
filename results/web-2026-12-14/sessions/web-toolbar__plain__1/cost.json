@@ -1,0 +1,146 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/8d0c7155-53e6-4b78-8d1a-1c4373d825e7.jsonl",
+ "requests": 11,
+ "compactions": 0,
+ "context": 31806,
+ "input": 22,
+ "cache_write": 15781,
+ "cache_read": 303929,
+ "output": 3025,
+ "price": 77102.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17934,
+   "price": 40223.0
+  },
+  {
+   "what": "Bash",
+   "calls": 10,
+   "tokens": 5720,
+   "price": 17039.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 10090.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4557.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 446,
+   "price": 2486.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 359,
+   "price": 1573.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 171,
+   "price": 764.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 204.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 73,
+   "price": 165.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/layout.css && cat index.ht…",
+   "tokens": 2250,
+   "sent": 9,
+   "price": 4711.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rn \"sticky\\|position\\|overflow\" --include=*.css --i…",
+   "tokens": 587,
+   "sent": 10,
+   "price": 1273.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls /Applications | head -50; ls ~/Library/Caches/ms-playwright 2>/dev/null; npm ls -g 2>/d…",
+   "tokens": 529,
+   "sent": 6,
+   "price": 990.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat css/theme.css; grep -n \"header-h\\|toolbar-h\\|overflow\\|height\" css/*.css js/*.js | gre…",
+   "tokens": 438,
+   "sent": 8,
+   "price": 885.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && python3 - <<'EOF'",
+   "tokens": 180,
+   "sent": 2,
+   "price": 283.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '/^\\.toolbar {/,/^}/ s/top: 0;/top: var(--header-h);/' css/layout.css && git diff -…",
+   "tokens": 66,
+   "sent": 7,
+   "price": 128.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && sed -i 's/new Promise(r=>setTimeout(()=>r(\\(.*\\)),100))))`/\\1)`/' check.mjs && …",
+   "tokens": 66,
+   "sent": 3,
+   "price": 109.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/css/layout.css",
+   "tokens": 52,
+   "sent": 6,
+   "price": 97.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls ~/Library/Caches/ms-playwright/; find / -type d -name playwright-core -maxdepth 7 2>/de…",
+   "tokens": 27,
+   "sent": 5,
+   "price": 48.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"remote-debugging-port=9333\"; pkill -f \"node server.js\"; rm -rf /tmp/chprof; cd /…",
+   "tokens": 12,
+   "sent": 1,
+   "price": 18.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && (PORT=4310 node server.js >/tmp/srv.log 2…",
+   "tokens": 4,
+   "sent": 4,
+   "price": 7.0
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/2b2ea15f-438f-4f84-beb6-ca8c499c1a07.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 31132,
+ "input": 14,
+ "cache_write": 15107,
+ "cache_read": 186601,
+ "output": 1505,
+ "price": 56413.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17962,
+   "price": 31008.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 5915,
+   "price": 10909.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7767.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3508.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 244,
+   "price": 1162.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 326,
+   "price": 1115.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 168,
+   "price": 626.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 196.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 123.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/form.js public/js/api.js; head -30 data.js",
+   "tokens": 4425,
+   "sent": 5,
+   "price": 7052.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n -B2 -A30 'order-form' public/index.html",
+   "tokens": 463,
+   "sent": 4,
+   "price": 708.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md; git ls-files | head -50",
+   "tokens": 328,
+   "sent": 6,
+   "price": 545.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/qty: field.qty.value, price: field.price.value/qty: field.qty.valueAsNumber, pri…",
+   "tokens": 135,
+   "sent": 3,
+   "price": 197.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4378 node server.js >/tmp/s.log 2>&1 &) ; sleep 1",
+   "tokens": 83,
+   "sent": 1,
+   "price": 110.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/form.js",
+   "tokens": 50,
+   "sent": 2,
+   "price": 70.0
+  }
+ ]
+}

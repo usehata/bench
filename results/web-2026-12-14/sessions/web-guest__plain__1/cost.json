@@ -1,0 +1,111 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/7159ec83-fae4-4753-afdf-af1eedbb5321.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 32049,
+ "input": 12,
+ "cache_write": 16024,
+ "cache_read": 156783,
+ "output": 1626,
+ "price": 55868.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17938,
+   "price": 29740.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 7023,
+   "price": 13213.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7459.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3369.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 285,
+   "price": 1008.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 144,
+   "price": 675.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 151.0
+  },
+  {
+   "what": "bash",
+   "calls": 1,
+   "tokens": 68,
+   "price": 130.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 124.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js public/js/table.js; head -c 1500 data.…",
+   "tokens": 4285,
+   "sent": 4,
+   "price": 6537.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat public/js/format.js public/js/state.js | head -80; node -e '",
+   "tokens": 1181,
+   "sent": 2,
+   "price": 1645.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 388,
+   "sent": 5,
+   "price": 618.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 208,
+   "sent": 3,
+   "price": 303.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > /tmp/t.mjs <<'E'",
+   "tokens": 127,
+   "sent": 1,
+   "price": 169.0
+  },
+  {
+   "what": "bash",
+   "about": "true",
+   "tokens": 59,
+   "sent": 3,
+   "price": 87.0
+  }
+ ]
+}

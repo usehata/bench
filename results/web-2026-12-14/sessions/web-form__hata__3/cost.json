@@ -1,0 +1,117 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/5c296ff8-2596-4cd0-be73-cc67ed32ed20.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 33653,
+ "input": 12,
+ "cache_write": 15658,
+ "cache_read": 173419,
+ "output": 1072,
+ "price": 54030.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19514,
+   "price": 30397.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 5203,
+   "price": 8145.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7008.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3165.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2611.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 283,
+   "price": 1202.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 263,
+   "price": 913.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 75,
+   "price": 336.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 142.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 111.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/form.js public/js/api.js; head -30 data.js",
+   "tokens": 4425,
+   "sent": 4,
+   "price": 6342.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md; git ls-files | head -50",
+   "tokens": 328,
+   "sent": 5,
+   "price": 491.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '' 's/qty: field.qty.value, price: field.price.value/qty: Number(field.qty.value), …",
+   "tokens": 182,
+   "sent": 3,
+   "price": 250.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat /tmp/nw.log | tail -4; pkill -f \"node server.js\"",
+   "tokens": 42,
+   "sent": 1,
+   "price": 53.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4399",
+   "tokens": 17,
+   "sent": 2,
+   "price": 23.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4399 node server.js > /tmp/nw.log 2>&1 &); sleep 1; echo started",
+   "tokens": 3,
+   "sent": 2,
+   "price": 5.0
+  }
+ ]
+}

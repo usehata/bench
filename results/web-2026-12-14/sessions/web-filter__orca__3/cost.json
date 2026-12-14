@@ -1,0 +1,118 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/0e814d5e-3977-4287-bea9-6cd1383237a1.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 31218,
+ "input": 14,
+ "cache_write": 15193,
+ "cache_read": 184943,
+ "output": 1867,
+ "price": 58229.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18036,
+   "price": 31704.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 5687,
+   "price": 11712.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4720,
+   "price": 8298.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3572.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 353,
+   "price": 1439.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 165,
+   "price": 781.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 126,
+   "price": 454.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 160.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 62,
+   "price": 109.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/js/filters.js public/js/api.js public/js/state.js public/js/main.js; grep -n -i…",
+   "tokens": 3203,
+   "sent": 5,
+   "price": 5198.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 25,42p public/index.html; cat public/js/table.js | sed -n 15,60p",
+   "tokens": 685,
+   "sent": 3,
+   "price": 1020.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rni status --include=* . --exclude-dir=.git -l",
+   "tokens": 495,
+   "sent": 6,
+   "price": 838.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/s.filter.state = /s.filter.status = /' public/js/filters.js && sed -n 25,42p pub…",
+   "tokens": 265,
+   "sent": 4,
+   "price": 413.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > public/_t.html <<'E'",
+   "tokens": 163,
+   "sent": 1,
+   "price": 221.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4399 node server.js >/tmp/nw.log 2>&1 &) ; sleep 1; curl -s localhost:4399/ | head -…",
+   "tokens": 61,
+   "sent": 2,
+   "price": 87.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/filters.js",
+   "tokens": 49,
+   "sent": 3,
+   "price": 74.0
+  }
+ ]
+}

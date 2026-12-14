@@ -1,0 +1,71 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..5062da3 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -53,7 +53,8 @@
+ }
+ 
+ .toolbar .field-search {
+-  flex: 1 0 420px;
++  flex: 1 1 200px;
++  min-width: 0;
+ }
+ 
+ .board {
+@@ -105,15 +106,21 @@
+   }
+ 
+   .board {
+-    grid-template-columns: minmax(0, 1fr);
+     padding: 12px;
+   }
+ 
+-  .details {
+-    position: static;
+-  }
+-
+   .summary {
+     margin: 0 12px 16px;
+   }
+ }
++
++/* Too narrow for the list and the details side by side */
++@media (max-width: 840px) {
++  .board {
++    grid-template-columns: minmax(0, 1fr);
++  }
++
++  .details {
++    position: static;
++  }
++}
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..db9ae6f 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -12,6 +12,11 @@
+   border-bottom: 1px solid var(--line);
+ }
+ 
++.orders .cell-customer,
++.orders .cell-items {
++  overflow-wrap: anywhere;
++}
++
+ .orders thead th {
+   color: var(--muted);
+   font-size: 0.82rem;
+@@ -118,8 +123,12 @@
+   .orders th:first-child {
+     width: auto;
+   }
++}
+ 
+-  .orders .cell-items {
++/* Beside the details panel the list is narrow: leave the items out of it */
++@media (max-width: 960px) {
++  .orders .cell-items,
++  .orders th:nth-child(3) {
+     display: none;
+   }
+ }

@@ -1,0 +1,111 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/9a756a40-ac65-49bf-adde-91bbdbd00adc.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 32531,
+ "input": 12,
+ "cache_write": 14536,
+ "cache_read": 169605,
+ "output": 1137,
+ "price": 51730.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19512,
+   "price": 30186.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6960.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 3989,
+   "price": 6690.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3143.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2593.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 391,
+   "price": 1328.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 170,
+   "price": 592.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 141.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 62,
+   "price": 96.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/js/filters.js public/js/api.js public/js/state.js; grep -n -i \"status\\|query\\|s…",
+   "tokens": 2828,
+   "sent": 4,
+   "price": 4025.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rni \"status\" --include=*.js --include=*.html --incl…",
+   "tokens": 435,
+   "sent": 5,
+   "price": 647.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 26,42p public/index.html; grep -rn \"filter\\.\\|\\.state\\b\" public/js | grep -v \"^publ…",
+   "tokens": 343,
+   "sent": 3,
+   "price": 468.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4311",
+   "tokens": 127,
+   "sent": 2,
+   "price": 166.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"PORT=4311\" ; pkill -f \"node server.js\"; cd /Users/USER/.cache/hata-bench…",
+   "tokens": 37,
+   "sent": 1,
+   "price": 46.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '' 's/s.filter.state = /s.filter.status = /' public/js/filters.js && (PORT=4311 nod…",
+   "tokens": 15,
+   "sent": 2,
+   "price": 20.0
+  }
+ ]
+}

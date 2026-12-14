@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 13611,
+ "stop_reason": "end_turn",
+ "session_id": "5688562b-eca4-4ecd-8e6f-7e753f683f30",
+ "total_cost_usd": 0.1107444,
+ "usage": {
+  "input_tokens": 22,
+  "cache_creation_input_tokens": 16466,
+  "cache_read_input_tokens": 279664,
+  "output_tokens": 1687,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16466,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 214,
+    "cache_read_input_tokens": 32356,
+    "cache_creation_input_tokens": 133,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 133
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 1687,
+   "cacheReadInputTokens": 279664,
+   "cacheCreationInputTokens": 16466,
+   "webSearchRequests": 0,
+   "costUSD": 0.1107444,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16466,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 14,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The Status filter works now. Choosing Shipped shows only orders 1008, 1004 and 1001.\n\n**Cause:** `public/js/filters.js` stored the chosen status in `filter.state`. The list code in `state.js` reads `filter.status`, so the filter never took effect. I changed the one line to write `filter.status`.\n\n**Verification:** I started the server and selected Shipped in a real browser. The list dropped to those three Shipped orders. The only console error was a missing `favicon.ico`, which is unrelated. I only tried Shipped, not the other statuses. I stopped the server and removed the test files, so `filters.js` is the only change.",
+ "ttft_ms": 1131,
+ "type": "result",
+ "duration_ms": 16996,
+ "uuid": "5aaef6c9-b580-4fd8-9677-177a4619f862",
+ "ttft_stream_ms": 579,
+ "time_to_request_ms": 25,
+ "first_content_frame_ms": 579,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

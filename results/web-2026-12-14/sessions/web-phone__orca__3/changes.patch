@@ -1,0 +1,43 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..fd51e95 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -104,6 +104,10 @@
+     padding: 10px 12px;
+   }
+ 
++  .toolbar .field-search {
++    flex: 1 1 100%;
++  }
++
+   .board {
+     grid-template-columns: minmax(0, 1fr);
+     padding: 12px;
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..e2d0f55 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -2,6 +2,7 @@
+ .orders {
+   width: 100%;
+   border-collapse: collapse;
++  table-layout: fixed;
+ }
+ 
+ .orders th,
+@@ -9,6 +10,7 @@
+   padding: 10px 12px;
+   text-align: left;
+   vertical-align: top;
++  overflow-wrap: anywhere;
+   border-bottom: 1px solid var(--line);
+ }
+ 
+@@ -32,6 +34,7 @@
+ .orders td:last-child {
+   width: 104px;
+   text-align: right;
++  overflow-wrap: normal;
+ }
+ 
+ .orders tbody tr {

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 12252,
+ "stop_reason": "end_turn",
+ "session_id": "934bed58-0f81-4136-aec5-71d120c30f46",
+ "total_cost_usd": 0.09682430000000002,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 16402,
+  "cache_read_input_tokens": 159523,
+  "output_tokens": 1524,
+  "output_tokens_details": {
+   "thinking_tokens": 106
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16402,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 275,
+    "cache_read_input_tokens": 31849,
+    "cache_creation_input_tokens": 576,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 576
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 1524,
+   "cacheReadInputTokens": 159523,
+   "cacheCreationInputTokens": 16402,
+   "webSearchRequests": 0,
+   "costUSD": 0.09682430000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 106,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16402,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Guest orders (the ones with no customer, like #1003 and #1008) now open in the details panel.\n\n**Cause:** `draw()` in `public/js/details.js` read `customer.name` and `customer.email`, and a guest order has `customer: null`. That threw a TypeError in the panel's redraw, so the panel kept showing the previous order. The list table already handled guests, so only the panel broke.\n\n**Fix:** the panel now shows \"Guest\" with no email when there is no customer, the same way the table does.\n\n**Check:** I didn't open the page in a browser. Instead I ran the real `details.js` and `state.js` in Node with a stubbed DOM and selected each of the 18 seeded orders. All 18 now draw the right \"Order #id\". Without the fix the same script fails with `Cannot read properties of null (reading 'name')`.",
+ "ttft_ms": 1020,
+ "type": "result",
+ "duration_ms": 13790,
+ "uuid": "5acb2e0a-3e72-4cb5-a8b6-de36cad8d06e",
+ "ttft_stream_ms": 664,
+ "time_to_request_ms": 53,
+ "first_content_frame_ms": 664,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

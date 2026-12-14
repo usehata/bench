@@ -1,0 +1,177 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/ad9d6ce2-5ce0-487b-a503-35ec26506268.jsonl",
+ "requests": 13,
+ "compactions": 0,
+ "context": 42870,
+ "input": 26,
+ "cache_write": 26845,
+ "cache_read": 441936,
+ "output": 3724,
+ "price": 116530.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18119,
+   "price": 50517.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 7958,
+   "price": 23482.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 12543.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "calls": 3,
+   "tokens": 4929,
+   "price": 10287.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5665.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "calls": 6,
+   "tokens": 1307,
+   "price": 5080.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 404,
+   "price": 2681.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 515,
+   "price": 2641.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 227,
+   "price": 922.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "calls": 2,
+   "tokens": 321,
+   "price": 898.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 311,
+   "price": 868.0
+  },
+  {
+   "what": "playwright · browser_resize",
+   "calls": 4,
+   "tokens": 232,
+   "price": 721.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 224.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/*.css index.html js/table.…",
+   "tokens": 6378,
+   "sent": 11,
+   "price": 16673.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "about": "css",
+   "tokens": 2306,
+   "sent": 3,
+   "price": 4422.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "about": "css",
+   "tokens": 1251,
+   "sent": 8,
+   "price": 2945.0
+  },
+  {
+   "what": "playwright · browser_take_screenshot",
+   "about": "css",
+   "tokens": 1362,
+   "sent": 5,
+   "price": 2848.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -v png)",
+   "tokens": 558,
+   "sent": 12,
+   "price": 1508.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && python3 - <<'E'",
+   "tokens": 285,
+   "sent": 7,
+   "price": 647.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "about": "http://localhost:4310",
+   "tokens": 176,
+   "sent": 9,
+   "price": 429.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_resize,mcp__playwright__…",
+   "tokens": 148,
+   "sent": 10,
+   "price": 375.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "about": "() => { const l=document.querySelector('.list').getBoundingClientRect(); const rows=[...do…",
+   "tokens": 185,
+   "sent": 3,
+   "price": 355.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "about": "() => { const t=document.querySelector('.orders').getBoundingClientRect(), l=document.quer…",
+   "tokens": 141,
+   "sent": 8,
+   "price": 334.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "about": "() => { const l=document.querySelector('.list').getBoundingClientRect(); const rows=[...do…",
+   "tokens": 144,
+   "sent": 5,
+   "price": 301.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "about": "() => { document.querySelector('tr[data-id=\"1005\"]').click(); const d=document.querySelect…",
+   "tokens": 164,
+   "sent": 1,
+   "price": 287.0
+  }
+ ]
+}

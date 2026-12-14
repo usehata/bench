@@ -1,0 +1,177 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/5688562b-eca4-4ecd-8e6f-7e753f683f30.jsonl",
+ "requests": 10,
+ "compactions": 0,
+ "context": 32491,
+ "input": 22,
+ "cache_write": 16466,
+ "cache_read": 279664,
+ "output": 1687,
+ "price": 69355.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18104,
+   "price": 39166.0
+  },
+  {
+   "what": "Bash",
+   "calls": 8,
+   "tokens": 5281,
+   "price": 11925.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9733.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4396.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 226,
+   "price": 977.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 311,
+   "price": 673.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 133,
+   "price": 548.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "calls": 1,
+   "tokens": 190,
+   "price": 545.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 174,
+   "price": 533.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "calls": 1,
+   "tokens": 192,
+   "price": 376.0
+  },
+  {
+   "what": "playwright · browser_select_option",
+   "calls": 1,
+   "tokens": 165,
+   "price": 348.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 62,
+   "price": 135.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/js/filters.js public/js/api.js public/js/state.js public/js/main.js; grep -n -i…",
+   "tokens": 3174,
+   "sent": 8,
+   "price": 6395.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat public/js/table.js | head -60",
+   "tokens": 745,
+   "sent": 5,
+   "price": 1335.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rni \"status\" --include=* . -l --exclude-dir=.git --…",
+   "tokens": 437,
+   "sent": 9,
+   "price": 915.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 25,42p public/index.html; grep -rn \"filter\\.\\|\\.state\\b\" public/js | grep -v \"^publ…",
+   "tokens": 371,
+   "sent": 7,
+   "price": 720.0
+  },
+  {
+   "what": "playwright · browser_navigate",
+   "about": "http://localhost:4311/",
+   "tokens": 176,
+   "sent": 3,
+   "price": 290.0
+  },
+  {
+   "what": "playwright · browser_select_option",
+   "about": "#status-filter",
+   "tokens": 141,
+   "sent": 2,
+   "price": 221.0
+  },
+  {
+   "what": "playwright · browser_evaluate",
+   "about": "() => [...document.querySelectorAll('#rows tr')].map(r => r.dataset.id + ':' + r.querySele…",
+   "tokens": 124,
+   "sent": 2,
+   "price": 195.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__playwright__browser_navigate,mcp__playwright__browser_select_option,mcp__playw…",
+   "tokens": 112,
+   "sent": 4,
+   "price": 192.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat .playwright-mcp/console-*.log | head",
+   "tokens": 68,
+   "sent": 2,
+   "price": 107.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/filters.js",
+   "tokens": 51,
+   "sent": 5,
+   "price": 92.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/s.filter.state = /s.filter.status = /' public/js/filters.js && cat public/js/tab…",
+   "tokens": 42,
+   "sent": 6,
+   "price": 79.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4311 node server.js > /tmp/nw.log 2>&1 &) ; sleep 1; curl -s localhost:4311/ | head …",
+   "tokens": 20,
+   "sent": 4,
+   "price": 35.0
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/6a673179-404e-4408-8be0-0e3d3274edbe.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 35104,
+ "input": 12,
+ "cache_write": 17109,
+ "cache_read": 174139,
+ "output": 1722,
+ "price": 60254.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19516,
+   "price": 32473.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 5273,
+   "price": 9274.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7486.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3381.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 2,
+   "tokens": 1219,
+   "price": 3173.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2789.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 245,
+   "price": 897.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 108,
+   "price": 512.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 151.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 119.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/theme.css css/base.css css…",
+   "tokens": 3564,
+   "sent": 4,
+   "price": 5457.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"#[0-9a-fA-F]\\{3,6\\}\\|rgb\\|opacity\\|color\" css/form.css css/table.css css/layout.c…",
+   "tokens": 719,
+   "sent": 3,
+   "price": 1053.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4399",
+   "tokens": 679,
+   "sent": 2,
+   "price": 949.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && wc -c $(git ls-files | grep -E 'css|html|js$')",
+   "tokens": 553,
+   "sent": 5,
+   "price": 884.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4399",
+   "tokens": 94,
+   "sent": 1,
+   "price": 125.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i '' 's/color: #5f5c53;/color: var(--muted);/' css/base.css && sed -i '' 's/    --sur…",
+   "tokens": 52,
+   "sent": 2,
+   "price": 73.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; true",
+   "tokens": 15,
+   "sent": 1,
+   "price": 21.0
+  }
+ ]
+}

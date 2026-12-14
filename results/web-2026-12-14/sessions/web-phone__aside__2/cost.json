@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/7ca013e3-32b0-4e72-9604-88e37fd67d5a.jsonl",
+ "requests": 15,
+ "compactions": 0,
+ "context": 45153,
+ "input": 30,
+ "cache_write": 29088,
+ "cache_read": 519101,
+ "output": 6659,
+ "price": 143411.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17984,
+   "price": 52861.0
+  },
+  {
+   "what": "Bash",
+   "calls": 14,
+   "tokens": 10799,
+   "price": 40151.0
+  },
+  {
+   "what": "Read",
+   "calls": 5,
+   "tokens": 7298,
+   "price": 16360.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 13224.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 1741,
+   "price": 11495.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2064,
+   "price": 6068.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 518,
+   "price": 2684.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 333.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 237.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; cat public/css/layout.css public/css/table.…",
+   "tokens": 5527,
+   "sent": 13,
+   "price": 15291.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/s_1440x900.png",
+   "tokens": 1457,
+   "sent": 10,
+   "price": 3654.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/s_390x900.png",
+   "tokens": 1457,
+   "sent": 10,
+   "price": 3654.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/w1.png",
+   "tokens": 2069,
+   "sent": 1,
+   "price": 3579.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/m_1005.png",
+   "tokens": 1161,
+   "sent": 8,
+   "price": 2712.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/m_1005.png",
+   "tokens": 1118,
+   "sent": 7,
+   "price": 2513.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; cat public/css/form.css public/css/theme.cs…",
+   "tokens": 767,
+   "sent": 12,
+   "price": 2056.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; cat README.md; git ls-files | head -50",
+   "tokens": 334,
+   "sent": 14,
+   "price": 954.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; C=\"/Applications/Google Chrome.app/Contents…",
+   "tokens": 314,
+   "sent": 1,
+   "price": 544.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp; C=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"",
+   "tokens": 193,
+   "sent": 10,
+   "price": 485.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; sed -i '' 's/max-width: 720px/max-width: 90…",
+   "tokens": 164,
+   "sent": 2,
+   "price": 298.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; sed -i 's/min-width: 9.5em/min-width: 7em/'…",
+   "tokens": 136,
+   "sent": 6,
+   "price": 294.0
+  }
+ ]
+}

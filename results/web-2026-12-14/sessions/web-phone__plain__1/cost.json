@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/b6df683f-eea3-40a1-8d56-083af621cb5b.jsonl",
+ "requests": 12,
+ "compactions": 0,
+ "context": 44794,
+ "input": 24,
+ "cache_write": 28769,
+ "cache_read": 401606,
+ "output": 6414,
+ "price": 129793.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17949,
+   "price": 47576.0
+  },
+  {
+   "what": "Bash",
+   "calls": 11,
+   "tokens": 10074,
+   "price": 35127.0
+  },
+  {
+   "what": "Read",
+   "calls": 5,
+   "tokens": 7626,
+   "price": 15506.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 1892,
+   "price": 12120.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 11925.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5386.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 382,
+   "price": 1699.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 241.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 213.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/css/table.css public/css/layout.css public/css/base.css public/index.html publi…",
+   "tokens": 5547,
+   "sent": 10,
+   "price": 13756.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/d.png",
+   "tokens": 2546,
+   "sent": 2,
+   "price": 4573.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/m.png",
+   "tokens": 1271,
+   "sent": 8,
+   "price": 2934.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/d.png",
+   "tokens": 1271,
+   "sent": 8,
+   "price": 2934.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/m.png",
+   "tokens": 1225,
+   "sent": 4,
+   "price": 2409.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/shots/h.png",
+   "tokens": 1276,
+   "sent": 3,
+   "price": 2401.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 388,
+   "sent": 11,
+   "price": 997.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 429,
+   "sent": 7,
+   "price": 955.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 441,
+   "sent": 6,
+   "price": 943.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 402,
+   "sent": 5,
+   "price": 826.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 91,
+   "sent": 9,
+   "price": 218.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 26,
+   "sent": 4,
+   "price": 53.0
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/9a150b02-1799-45e1-b993-2585855f4c45.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 32481,
+ "input": 12,
+ "cache_write": 16456,
+ "cache_read": 159318,
+ "output": 1633,
+ "price": 57021.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17964,
+   "price": 30131.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 6918,
+   "price": 12167.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7546.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3408.0
+  },
+  {
+   "what": "Edit",
+   "calls": 2,
+   "tokens": 412,
+   "price": 1622.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 290,
+   "price": 1067.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 134,
+   "price": 638.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 113,
+   "price": 190.0
+  },
+  {
+   "what": "bash",
+   "calls": 1,
+   "tokens": 68,
+   "price": 127.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 126.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/api.js public/js/details.js public/js/table.js public/js/main.js; …",
+   "tokens": 5412,
+   "sent": 4,
+   "price": 8352.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"customer\" public/js/*.js | grep -v \"^public/js/table.js\\|details.js\"; cat public/…",
+   "tokens": 530,
+   "sent": 3,
+   "price": 783.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 352,
+   "sent": 5,
+   "price": 568.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/chk && cat > /tmp/chk/t.mjs <<'EOF'",
+   "tokens": 148,
+   "sent": 1,
+   "price": 199.0
+  },
+  {
+   "what": "bash",
+   "about": "true",
+   "tokens": 59,
+   "sent": 2,
+   "price": 84.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/details.js",
+   "tokens": 51,
+   "sent": 2,
+   "price": 73.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/details.js",
+   "tokens": 51,
+   "sent": 2,
+   "price": 73.0
+  }
+ ]
+}

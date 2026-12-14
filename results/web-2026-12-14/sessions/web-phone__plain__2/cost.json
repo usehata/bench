@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/06c7218b-73ed-4d6a-9a91-c78ae479016e.jsonl",
+ "requests": 14,
+ "compactions": 0,
+ "context": 43637,
+ "input": 28,
+ "cache_write": 27612,
+ "cache_read": 457408,
+ "output": 5492,
+ "price": 128453.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17950,
+   "price": 50716.0
+  },
+  {
+   "what": "Bash",
+   "calls": 13,
+   "tokens": 9312,
+   "price": 33223.0
+  },
+  {
+   "what": "Read",
+   "calls": 5,
+   "tokens": 7712,
+   "price": 15350.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 12711.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 1243,
+   "price": 7982.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5741.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 464,
+   "price": 2244.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 257.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 227.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/table.css css/layout.css c…",
+   "tokens": 5361,
+   "sent": 12,
+   "price": 14231.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/w.png",
+   "tokens": 2956,
+   "sent": 2,
+   "price": 5315.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/s390.png",
+   "tokens": 1172,
+   "sent": 7,
+   "price": 2611.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/s1440.png",
+   "tokens": 1172,
+   "sent": 7,
+   "price": 2611.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/p.png",
+   "tokens": 1181,
+   "sent": 4,
+   "price": 2327.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/t/p.png",
+   "tokens": 1196,
+   "sent": 3,
+   "price": 2253.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/t && curl -s localhost:4311/ | head -3; cp m.html /tmp/t/m.html; \"/Applications/Go…",
+   "tokens": 564,
+   "sent": 9,
+   "price": 1352.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files",
+   "tokens": 388,
+   "sent": 13,
+   "price": 1064.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat public/css/form.css | grep -n -B2 -A8 \"field\" | head -40; sed 's#http://localhost:4311…",
+   "tokens": 284,
+   "sent": 6,
+   "price": 608.0
+  },
+  {
+   "what": "Bash",
+   "about": "C=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"; \"$C\" --headless=new --us…",
+   "tokens": 173,
+   "sent": 5,
+   "price": 355.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/t && C=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"; for w in 39…",
+   "tokens": 72,
+   "sent": 8,
+   "price": 168.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public/css && python3 - <<'E'",
+   "tokens": 58,
+   "sent": 11,
+   "price": 149.0
+  }
+ ]
+}

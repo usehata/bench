@@ -1,0 +1,117 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/f62690a5-7a3d-4e99-80b9-8987b55970f5.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 32357,
+ "input": 12,
+ "cache_write": 14362,
+ "cache_read": 168466,
+ "output": 1407,
+ "price": 52618.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19513,
+   "price": 30542.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7042.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 3410,
+   "price": 5999.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3181.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2624.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "calls": 1,
+   "tokens": 469,
+   "price": 1440.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 207,
+   "price": 918.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 196,
+   "price": 614.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 142.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 73,
+   "price": 115.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/public && cat css/layout.css && cat index.ht…",
+   "tokens": 2250,
+   "sent": 4,
+   "price": 3241.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md | head -30 && git ls-files | head -50 && grep -rn \"sticky\\|overflow\\|positio…",
+   "tokens": 526,
+   "sent": 5,
+   "price": 792.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"header-h\\|toolbar-h\\|sticky\\|top:\" css/*.css",
+   "tokens": 232,
+   "sent": 3,
+   "price": 320.0
+  },
+  {
+   "what": "hata · browser_eval",
+   "about": "http://localhost:4310",
+   "tokens": 207,
+   "sent": 2,
+   "price": 273.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && python3 - <<'E'",
+   "tokens": 38,
+   "sent": 2,
+   "price": 50.0
+  },
+  {
+   "what": "Bash",
+   "about": "pkill -f \"node server.js\"; true",
+   "tokens": 15,
+   "sent": 1,
+   "price": 19.0
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..35023c6 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -53,7 +53,8 @@
+ }
+ 
+ .toolbar .field-search {
+-  flex: 1 0 420px;
++  flex: 1 1 220px;
++  min-width: 0;
+ }
+ 
+ .board {
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..b124df3 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -9,6 +9,7 @@
+   padding: 10px 12px;
+   text-align: left;
+   vertical-align: top;
++  overflow-wrap: anywhere;
+   border-bottom: 1px solid var(--line);
+ }
+ 
+@@ -31,6 +32,8 @@
+ .orders th:last-child,
+ .orders td:last-child {
+   width: 104px;
++  min-width: 90px;
++  overflow-wrap: normal;
+   text-align: right;
+ }
+ 

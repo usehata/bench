@@ -1,0 +1,47 @@
+diff --git a/public/css/layout.css b/public/css/layout.css
+index 9b55b9a..d099e64 100644
+--- a/public/css/layout.css
++++ b/public/css/layout.css
+@@ -53,7 +53,7 @@
+ }
+ 
+ .toolbar .field-search {
+-  flex: 1 0 420px;
++  flex: 1 1 420px;
+ }
+ 
+ .board {
+@@ -94,7 +94,7 @@
+   font-weight: 600;
+ }
+ 
+-@media (max-width: 720px) {
++@media (max-width: 900px) {
+   .site-nav a:not([aria-current]) {
+     display: none;
+   }
+diff --git a/public/css/table.css b/public/css/table.css
+index c6c0d6d..aff2550 100644
+--- a/public/css/table.css
++++ b/public/css/table.css
+@@ -34,6 +34,11 @@
+   text-align: right;
+ }
+ 
++.orders .cell-customer,
++.orders .cell-items {
++  overflow-wrap: anywhere;
++}
++
+ .orders tbody tr {
+   cursor: pointer;
+ }
+@@ -109,7 +114,7 @@
+   gap: 8px;
+ }
+ 
+-@media (max-width: 720px) {
++@media (max-width: 900px) {
+   .orders thead {
+     display: none;
+   }

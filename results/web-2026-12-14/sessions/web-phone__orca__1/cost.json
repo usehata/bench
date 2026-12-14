@@ -1,0 +1,153 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/dee489e3-e630-4ce8-bba6-9825bdfbd7a7.jsonl",
+ "requests": 13,
+ "compactions": 0,
+ "context": 40932,
+ "input": 26,
+ "cache_write": 24907,
+ "cache_read": 427194,
+ "output": 5544,
+ "price": 120279.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18049,
+   "price": 47829.0
+  },
+  {
+   "what": "Bash",
+   "calls": 12,
+   "tokens": 10859,
+   "price": 36692.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4720,
+   "price": 12509.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 1531,
+   "price": 9425.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 2732,
+   "price": 6177.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5384.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 384,
+   "price": 1808.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 241.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 213.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat public/css/table.css public/css/layout.css public/css/base.css; cat public/index.html …",
+   "tokens": 5368,
+   "sent": 11,
+   "price": 13337.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/chk/s1440.png",
+   "tokens": 1359,
+   "sent": 8,
+   "price": 3040.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/chk/s390.png",
+   "tokens": 1359,
+   "sent": 8,
+   "price": 3040.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/chk && sed -i '' -e 's/for(const w of \\[[^]]*\\])/for(const w of [320,360,390,430,6…",
+   "tokens": 697,
+   "sent": 3,
+   "price": 1271.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files",
+   "tokens": 388,
+   "sent": 12,
+   "price": 997.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 363,
+   "sent": 10,
+   "price": 873.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/chk && cat > cdp.mjs <<'E'",
+   "tokens": 327,
+   "sent": 7,
+   "price": 705.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 400,
+   "sent": 2,
+   "price": 696.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 194,
+   "sent": 4,
+   "price": 369.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/chk && sed -i '' -e 's/for(const w of \\[[^]]*\\])/for(const w of [721,800])/' -e \"s…",
+   "tokens": 164,
+   "sent": 5,
+   "price": 327.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/chk && sed -i \"s/for(const w of \\[[^]]*\\])/for(const w of [721,800])/; s/return JS…",
+   "tokens": 34,
+   "sent": 6,
+   "price": 70.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/chk && C='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'; for w in …",
+   "tokens": 21,
+   "sent": 8,
+   "price": 49.0
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/8d10c799-a31e-471e-96b9-024ebcbeca06.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 30903,
+ "input": 12,
+ "cache_write": 14878,
+ "cache_read": 154558,
+ "output": 2056,
+ "price": 55504.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17936,
+   "price": 29701.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 5907,
+   "price": 12440.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7450.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3365.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 337,
+   "price": 1264.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 139,
+   "price": 597.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 125,
+   "price": 433.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 151.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 62,
+   "price": 103.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files && grep -rni status --include=* . --exclude-dir=.git --exclu…",
+   "tokens": 2642,
+   "sent": 5,
+   "price": 4201.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat public/js/filters.js public/js/state.js public/js/main.js; sed -n 25,45p public/index.…",
+   "tokens": 931,
+   "sent": 4,
+   "price": 1419.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat public/js/table.js public/js/summary.js",
+   "tokens": 1000,
+   "sent": 2,
+   "price": 1391.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4311 node server.js >/tmp/srv.log 2>&1 &) ; sleep 1",
+   "tokens": 174,
+   "sent": 1,
+   "price": 232.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/s\\.filter\\.state = /s.filter.status = /' public/js/filters.js && cat public/js/t…",
+   "tokens": 74,
+   "sent": 3,
+   "price": 109.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/filters.js",
+   "tokens": 48,
+   "sent": 2,
+   "price": 68.0
+  }
+ ]
+}

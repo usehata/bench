@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 13885,
+ "stop_reason": "end_turn",
+ "session_id": "84d11345-31fd-4f4d-9381-26df77bba0d6",
+ "total_cost_usd": 0.10435610000000001,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 16874,
+  "cache_read_input_tokens": 192921,
+  "output_tokens": 1754,
+  "output_tokens_details": {
+   "thinking_tokens": 172
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16874,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 321,
+    "cache_read_input_tokens": 32304,
+    "cache_creation_input_tokens": 593,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 593
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1754,
+   "cacheReadInputTokens": 192921,
+   "cacheCreationInputTokens": 16874,
+   "webSearchRequests": 0,
+   "costUSD": 0.10435610000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 172,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16874,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 8,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Orders placed without an account (#1003 and #1008) couldn't be opened because the details panel crashed on them. I fixed that in `public/js/details.js`.\n\n**Cause:** Guest orders have `customer: null`. `draw()` in `public/js/details.js` read `customer.name` without checking for that. It threw before it updated the panel, so the panel kept showing the previous order. The list table already handled guest orders and shows \"Guest\" for them.\n\n**Fix:** The panel now shows \"Guest\" for an order with no customer. It shows the name and email as before for every other order.\n\n**Check:** I started the server, loaded all 18 orders from the API, and selected each one in turn against the real `details.js` and `state.js`. This used a stubbed DOM in Node, not a real browser. All 18 rendered their own \"Order #…\" heading with no errors. Before the fix, #1003 and #1008 would have thrown. I did not click through it in a browser, and I stopped the test server afterwards.",
+ "ttft_ms": 1242,
+ "type": "result",
+ "duration_ms": 16491,
+ "uuid": "ccc9eed9-4cad-49c8-a0ff-75354c4829da",
+ "ttft_stream_ms": 931,
+ "time_to_request_ms": 302,
+ "first_content_frame_ms": 932,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

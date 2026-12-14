@@ -1,0 +1,118 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/deabcd78-4e85-4183-9961-a1a6e475f2ae.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 32336,
+ "input": 16,
+ "cache_write": 16311,
+ "cache_read": 218832,
+ "output": 2323,
+ "price": 66136.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17937,
+   "price": 34045.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 6891,
+   "price": 15635.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8539.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3857.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 402,
+   "price": 2018.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 274,
+   "price": 1058.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 168,
+   "price": 675.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 173.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 71,
+   "price": 136.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat server.js public/js/form.js public/js/api.js; head -30 data.js",
+   "tokens": 4452,
+   "sent": 6,
+   "price": 7825.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n -B2 -A30 'order-form' public/index.html",
+   "tokens": 489,
+   "sent": 5,
+   "price": 825.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat README.md && git ls-files | head -50",
+   "tokens": 388,
+   "sent": 7,
+   "price": 710.0
+  },
+  {
+   "what": "Bash",
+   "about": "(PORT=4313 node server.js >/tmp/s3.log 2>&1 &); sleep 1",
+   "tokens": 248,
+   "sent": 1,
+   "price": 349.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/qty: field.qty.value, price: field.price.value/qty: field.qty.valueAsNumber, pri…",
+   "tokens": 199,
+   "sent": 4,
+   "price": 323.0
+  },
+  {
+   "what": "Edit",
+   "about": "public/js/form.js",
+   "tokens": 50,
+   "sent": 3,
+   "price": 77.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls \"/Applications/Google Chrome.app\" >/dev/null 2>&1 && echo chrome; cd /Users/USER…",
+   "tokens": 4,
+   "sent": 2,
+   "price": 6.0
+  }
+ ]
+}
