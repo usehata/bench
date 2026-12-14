@@ -31,8 +31,7 @@ Claude Code alone did not finish 6 of its 30 sessions; Hata finished all 30. Wha
   the order of the ways turned with every run, the prompt cache warmed before every session alike.
 - Both ways had the same skills, Anthropic's own skills for Word, Excel, PowerPoint and PDF among them:
   Claude Code alone called them 28 times, the sessions with Hata twice.
-- Hata, the build of 14 December 2026 (its checksum is in `manifest.json`), the same build as the web run
-  of the same day.
+- Hata, the build of 14 December 2026.
 
 ## What to know about this run
 

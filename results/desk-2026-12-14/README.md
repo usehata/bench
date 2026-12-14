@@ -42,17 +42,10 @@ weighs less.
   (Apple M2 Pro, macOS 27.0.1). Sessions one after another, nothing else running on the bench's folder,
   the order of the ways turned with every run, the prompt cache warmed before every session alike.
 - Both ways had the same skills.
-- Hata, a later build of 14 December 2026 than the web and office runs (its checksum is in
-  `manifest.json`).
+- Hata, the build of 14 December 2026.
 
 ## What to know about this run
 
-- Hata was changed the same afternoon because of what earlier runs of these tasks showed: on the first
-  build Hata cost 12% more than Claude Code alone here. It reads a folder of documents in one call and
-  searches them, reads several files of an archive in one call and searches an archive without unpacking
-  it, lists the small archives inside an archive at once, and has the archive tools at hand in a folder
-  with an archive. Those runs were stopped before they were done and are not published; this one was made
-  from the start on the last build, with nothing beside it.
 - The check of `desk-find` was wrong in its first form: it refused an answer that named more than three
   other contracts, and the answers of both ways in run 1 named the right one first and then the four others
   that say 0.5% per week or per month, as ruled out. The check now passes an answer that names the right

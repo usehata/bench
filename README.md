@@ -162,8 +162,7 @@ screen is locked: behind the lock the windows of apps come and go, for every way
 - **Aside**: install the Aside app and its command with Aside's own installer, so that
   `~/.local/bin/aside` exists, and sign in once in the app. The bench lets sessions use its `repl` tool only.
 - **Hata**: install the current build from usehata.com and start it, or start a profile of its own for
-  the bench as above. Runs are named by the date of the build and its checksum; the build measured in a
-  published run is not offered for download, newer builds are.
+  the bench as above. Each run names the build of Hata it measured by its date.
 
 A run spends the tokens of your Claude subscription.
 

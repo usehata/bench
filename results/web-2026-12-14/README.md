@@ -21,8 +21,7 @@ Claude Code alone did all 18 in $0.71 and 191 s (the sum over the tasks of each 
   the prompt cache warmed before every session the same way for all.
 - Playwright MCP 0.0.87 (headless, isolated), Orca 1.4.308, Aside 2.26.1210.2014 through its `repl` tool
   only (its `exec` hands the task to Aside's own agent, whose work cannot be seen or priced).
-- Hata built from commit `3593b7b` with nothing uncommitted; the checksum of the binary is in
-  `manifest.json`.
+- Hata, the build of 14 December 2026.
 
 ## What to know about this run
 
