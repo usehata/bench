@@ -1,0 +1,133 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/7e9ad92d-9ec9-45bc-b92e-926ecdbba021.jsonl",
+ "requests": 10,
+ "compactions": 0,
+ "context": 31223,
+ "input": 20,
+ "cache_write": 15198,
+ "cache_read": 271281,
+ "output": 1983,
+ "price": 67459.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17939,
+   "price": 37495.0
+  },
+  {
+   "what": "Bash",
+   "calls": 9,
+   "tokens": 6095,
+   "price": 14567.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9403.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4247.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 195,
+   "price": 762.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 165,
+   "price": 658.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 190.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 65,
+   "price": 136.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -E \"^# |not ok|^\\s+(not ok|error:|expected|actual)\" | head -60; ls",
+   "tokens": 1331,
+   "sent": 9,
+   "price": 2688.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 28,45p lib/argument.js; grep -n \"camelcase\" -A8 lib/option.js | head -40; grep -n \"…",
+   "tokens": 1400,
+   "sent": 7,
+   "price": 2624.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -E \"^\\s*not ok|^# (pass|fail)\"; grep -n \"variadic\\|'\\.\\.\\.'\" lib/a…",
+   "tokens": 826,
+   "sent": 8,
+   "price": 1608.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"humanReadableArgName\" -A10 lib/*.js | grep -v \"^lib/command.js-23\" | head -30",
+   "tokens": 737,
+   "sent": 3,
+   "price": 1169.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 384,
+   "sent": 5,
+   "price": 666.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/return str + word\\[0\\] + word.slice(1);/return str + word[0].toUpperCase() + wor…",
+   "tokens": 288,
+   "sent": 6,
+   "price": 520.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i \"146s/.*/  const named = nameOutput + (arg.variadic === true ? '...' : '');\\n\\n  re…",
+   "tokens": 171,
+   "sent": 2,
+   "price": 259.0
+  },
+  {
+   "what": "Edit",
+   "about": "lib/argument.js",
+   "tokens": 49,
+   "sent": 1,
+   "price": 71.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"function humanReadableArgName\" -A10 lib/command.js",
+   "tokens": 15,
+   "sent": 4,
+   "price": 26.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -E \"^\\s*not ok|^# (pass|fail)\"",
+   "tokens": 10,
+   "sent": 1,
+   "price": 14.0
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/7459b1e1-7541-4b5e-8eff-0b9401a94239.jsonl",
+ "requests": 11,
+ "compactions": 0,
+ "context": 37325,
+ "input": 22,
+ "cache_write": 21300,
+ "cache_read": 331688,
+ "output": 6386,
+ "price": 107721.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18014,
+   "price": 44803.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 4814,
+   "price": 22081.0
+  },
+  {
+   "what": "Read",
+   "calls": 10,
+   "tokens": 5578,
+   "price": 14216.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 11189.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5054.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 776,
+   "price": 4875.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 548,
+   "price": 2425.0
+  },
+  {
+   "what": "Grep",
+   "calls": 2,
+   "tokens": 719,
+   "price": 2234.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 248,
+   "price": 619.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 226.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 962,
+   "sent": 8,
+   "price": 2155.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 896,
+   "sent": 7,
+   "price": 1933.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 850,
+   "sent": 8,
+   "price": 1904.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/help.js",
+   "tokens": 705,
+   "sent": 8,
+   "price": 1578.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 687,
+   "sent": 7,
+   "price": 1482.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 440,
+   "sent": 8,
+   "price": 987.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -B3 -A25 \"^not ok\\|    not ok\" | head -60",
+   "tokens": 516,
+   "sent": 4,
+   "price": 985.0
+  },
+  {
+   "what": "Bash",
+   "about": "node tests/command.envPrefix.test.js 2>&1 | grep -v \"^#\\|^ *\\(duration\\|type\\)\" | head -30…",
+   "tokens": 501,
+   "sent": 3,
+   "price": 914.0
+  },
+  {
+   "what": "Grep",
+   "about": "envVar|_env\\b|\\.env\\(",
+   "tokens": 378,
+   "sent": 10,
+   "price": 910.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/option.js",
+   "tokens": 324,
+   "sent": 7,
+   "price": 700.0
+  },
+  {
+   "what": "Grep",
+   "about": "_helpCommand = |this\\._name =",
+   "tokens": 214,
+   "sent": 9,
+   "price": 498.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'EOF'",
+   "tokens": 216,
+   "sent": 5,
+   "price": 432.0
+  }
+ ]
+}

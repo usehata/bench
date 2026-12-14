@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 50243,
+ "stop_reason": "end_turn",
+ "session_id": "7459b1e1-7541-4b5e-8eff-0b9401a94239",
+ "total_cost_usd": 0.18227280000000004,
+ "usage": {
+  "input_tokens": 22,
+  "cache_creation_input_tokens": 21300,
+  "cache_read_input_tokens": 331688,
+  "output_tokens": 6386,
+  "output_tokens_details": {
+   "thinking_tokens": 776
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 21300,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 705,
+    "cache_read_input_tokens": 36879,
+    "cache_creation_input_tokens": 444,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 444
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 6386,
+   "cacheReadInputTokens": 331688,
+   "cacheCreationInputTokens": 21300,
+   "webSearchRequests": 0,
+   "costUSD": 0.18227280000000004,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 776,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 21300,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 19,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I added `Command.envPrefix(prefix)`, and the full suite passes (1435 tests, 0 failures). I couldn't run eslint or the TypeScript check because neither is installed here.\n\n**How it behaves**\n- `program.envPrefix('MYAPP')` gives each option that has a long flag and no `.env()` the variable `MYAPP_` plus the long name in capitals, with dashes as underscores. `--dry-run` reads `MYAPP_DRY_RUN` and `--port <n>` reads `MYAPP_PORT`.\n- It covers options added before and after the call, and it returns the command for chaining.\n- Precedence, boolean handling and the `(env: MYAPP_DRY_RUN)` line in help all follow `.env()`. An option's own `.env()` keeps its own variable, and short-only options are skipped.\n\n**Changes**\n- `lib/command.js` has the new method. To make this work, I changed `addOption` to always listen for env values, where before it only did so for options with `.env()`.\n- `lib/option.js` and `typings/index.d.ts`: `Option.env()` now clears a private flag so an explicit `.env()` always wins over a prefix, and the typings declare `envPrefix`.\n- `tests/command.envPrefix.test.js` has five new tests covering:\n  - options added before and after the call, and boolean flags;\n  - the command line winning over the variable, and the variable winning over a default;\n  - an option's own `.env()` being kept and a short-only option being skipped;\n  - chaining, the help text, and changing the prefix;\n  - subcommands.\n\n**Behaviours you didn't specify**\n- Subcommands don't inherit the prefix. You said \"of that command\", so each subcommand needs its own `envPrefix()` call.\n- Calling `envPrefix()` a second time replaces the variable names it set earlier. It never overrides an option's own `.env()`.\n- The `--version` and `--help` flags aren't affected.\n- A negated flag like `--no-color` reads `MYAPP_NO_COLOR`.\n\nI also ran prettier over `lib`, `typings` and the new test file.",
+ "ttft_ms": 1920,
+ "type": "result",
+ "duration_ms": 58913,
+ "uuid": "c8b7d242-2acc-422e-a213-46bbb39dae39",
+ "ttft_stream_ms": 1331,
+ "time_to_request_ms": 224,
+ "first_content_frame_ms": 1332,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

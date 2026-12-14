@@ -1,0 +1,103 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/20097374-6db0-4fad-b7d7-ebc29c382b2e.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 36348,
+ "input": 8,
+ "cache_write": 17837,
+ "cache_read": 113035,
+ "output": 3184,
+ "price": 62906.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 20070,
+   "price": 30272.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 4946,
+   "price": 14518.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6786.0
+  },
+  {
+   "what": "hata · code_read",
+   "calls": 1,
+   "tokens": 2697,
+   "price": 4014.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3065.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1638,
+   "price": 2471.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 258,
+   "price": 847.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 293,
+   "price": 443.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 77,
+   "price": 353.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 137.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · code_read",
+   "about": "",
+   "tokens": 2661,
+   "sent": 3,
+   "price": 3840.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 225,250p tests/test_async_filters.py; grep -n \"def test_sum\" -B3 -A8 tests/test_fil…",
+   "tokens": 1655,
+   "sent": 2,
+   "price": 2279.0
+  },
+  {
+   "what": "Bash",
+   "about": "head -20 CHANGES.rst; grep -n \"sum\" tests/test_async_filters.py | head; grep -n \"^def test…",
+   "tokens": 678,
+   "sent": 3,
+   "price": 978.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'EOF'",
+   "tokens": 232,
+   "sent": 1,
+   "price": 305.0
+  }
+ ]
+}

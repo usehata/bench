@@ -1,0 +1,151 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/b36d3da0-e405-4a5e-ba78-13e39417c9c8.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 35072,
+ "input": 16,
+ "cache_write": 19047,
+ "cache_read": 233496,
+ "output": 4210,
+ "price": 82510.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18024,
+   "price": 36788.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 8351,
+   "price": 25731.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9183.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4147.0
+  },
+  {
+   "what": "Grep",
+   "calls": 1,
+   "tokens": 1060,
+   "price": 2532.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 309,
+   "price": 1248.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 275,
+   "price": 885.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 118,
+   "price": 651.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 293,
+   "price": 600.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 140,
+   "price": 559.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 186.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; sed -n 1308,1366p src/jinja2/filters.py; se…",
+   "tokens": 2278,
+   "sent": 5,
+   "price": 4134.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; sed -n 1,40p tests/test_async_filters.py; g…",
+   "tokens": 1972,
+   "sent": 6,
+   "price": 3728.0
+  },
+  {
+   "what": "Grep",
+   "about": "def (do_sum|sync_do_sum|do_min|do_max|test_in|test_lt|do_average)\\b|^@…",
+   "tokens": 942,
+   "sent": 7,
+   "price": 1851.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; head -30 CHANGES.rst; grep -n \"sum\\|\\\"lt\\\"\\…",
+   "tokens": 926,
+   "sent": 7,
+   "price": 1821.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; python3 - <<'EOF'",
+   "tokens": 177,
+   "sent": 4,
+   "price": 309.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; sed -i 's/env.call_test(\"between\", 2.5, 2, …",
+   "tokens": 130,
+   "sent": 3,
+   "price": 216.0
+  },
+  {
+   "what": "Read",
+   "about": "",
+   "tokens": 90,
+   "sent": 6,
+   "price": 170.0
+  },
+  {
+   "what": "Read",
+   "about": "",
+   "tokens": 90,
+   "sent": 6,
+   "price": 170.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; .venv/bin/python -m pytest -q 2>&1 | tail -…",
+   "tokens": 87,
+   "sent": 1,
+   "price": 132.0
+  },
+  {
+   "what": "Edit",
+   "about": "tests/test_tests.py",
+   "tokens": 51,
+   "sent": 2,
+   "price": 81.0
+  }
+ ]
+}

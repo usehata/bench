@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 28232,
+ "stop_reason": "end_turn",
+ "session_id": "5df822d1-9c95-4eef-b5f5-5c6f10c7b40e",
+ "total_cost_usd": 0.1308645,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 17387,
+  "cache_read_input_tokens": 209685,
+  "output_tokens": 4032,
+  "output_tokens_details": {
+   "thinking_tokens": 574
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17387,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 372,
+    "cache_read_input_tokens": 35114,
+    "cache_creation_input_tokens": 782,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 782
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 4032,
+   "cacheReadInputTokens": 209685,
+   "cacheCreationInputTokens": 17387,
+   "webSearchRequests": 0,
+   "costUSD": 0.1308645,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 574,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17387,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`Command.envPrefix(prefix)` is added, and the full suite passes (1435 tests, 0 failures) with five new ones in `tests/command.envPrefix.test.js`. I couldn't type-check the new declaration in `typings/index.d.ts`, because TypeScript isn't installed here.\n\n- **How it works:** `envPrefix()` sets the prefix on the command, applies it to the options already added, and returns the command. Options added afterwards get it in `addOption`. Parsing, precedence and the `(env: …)` help text reuse the `.env()` path, so they behave the same way.\n- **What it skips:** options with only a short flag, and options with their own `.env()`. This holds even if `.env()` is called after the option was added.\n- **Changed to support this:** `addOption` now always registers the env listener. Before, it did so only when the option already had an env var.\n- **Files:** `lib/command.js` and `lib/option.js`.\n- **Negated flags:** a negated flag such as `--no-color` reads `MYAPP_NO_COLOR`, since the name comes from the long flag as written. You didn't specify this case.",
+ "ttft_ms": 1681,
+ "type": "result",
+ "duration_ms": 35598,
+ "uuid": "ee05291a-4ed6-42e1-8a76-e915bde1baab",
+ "ttft_stream_ms": 1290,
+ "time_to_request_ms": 151,
+ "first_content_frame_ms": 1290,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

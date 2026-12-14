@@ -1,0 +1,77 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/207bb4ef-8f61-492f-aeb8-df060c62edf5.jsonl",
+ "requests": 3,
+ "compactions": 0,
+ "context": 26306,
+ "input": 6,
+ "cache_write": 10281,
+ "cache_read": 65687,
+ "output": 727,
+ "price": 30772.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17936,
+   "price": 20466.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5134.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2319.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 1261,
+   "price": 1416.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 332,
+   "price": 862.0
+  },
+  {
+   "what": "Grep",
+   "calls": 1,
+   "tokens": 262,
+   "price": 397.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 104.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 65,
+   "price": 75.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "src/jinja2/compiler.py",
+   "tokens": 1220,
+   "sent": 1,
+   "price": 1266.0
+  },
+  {
+   "what": "Grep",
+   "about": "ignore_missing",
+   "tokens": 220,
+   "sent": 2,
+   "price": 240.0
+  }
+ ]
+}

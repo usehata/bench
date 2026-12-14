@@ -1,0 +1,13 @@
+diff --git a/lib/suggestSimilar.js b/lib/suggestSimilar.js
+index 92013f0..1993006 100644
+--- a/lib/suggestSimilar.js
++++ b/lib/suggestSimilar.js
+@@ -61,7 +61,7 @@ export function suggestSimilar(word, candidates) {
+   const searchingOptions = word.startsWith('--');
+   if (searchingOptions) {
+     word = word.slice(2);
+-    candidates = candidates.map((candidate) => candidate.slice(1));
++    candidates = candidates.map((candidate) => candidate.slice(2));
+   }
+ 
+   let similar = [];

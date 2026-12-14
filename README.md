@@ -51,6 +51,19 @@ The smallest tasks of the bench (6 to 10 cents each): the same cost, in half the
 [What was run](results/desk-2026-12-14/README.md) · [report](results/desk-2026-12-14/REPORT.md) ·
 [every session](results/desk-2026-12-14/SESSIONS.md)
 
+### Coding tasks on open projects, 14 December 2026
+
+Bugs, a feature and questions on Commander.js and Jinja. Eight tasks, three runs each way.
+
+| Way | Done | Cost | Time |
+|---|---|---|---|
+| Claude Code alone | 24 of 24 | $0.72 | 168 s |
+| with Hata | 24 of 24 | +0% (−5% … +6%) | −12% (−19% … −3%) |
+
+Short tasks (5 to 17 cents each): the same cost, faster in 7 of the 8.
+[What was run](results/dev-2026-12-14/README.md) · [report](results/dev-2026-12-14/REPORT.md) ·
+[every session](results/dev-2026-12-14/SESSIONS.md)
+
 ## What is compared
 
 | Way | What the session has |

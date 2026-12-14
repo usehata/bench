@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 12702,
+ "stop_reason": "end_turn",
+ "session_id": "6844d16d-8ec5-4a25-a198-e0b51577d3e3",
+ "total_cost_usd": 0.08832,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 13806,
+  "cache_read_input_tokens": 179780,
+  "output_tokens": 1509,
+  "output_tokens_details": {
+   "thinking_tokens": 73
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13806,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 255,
+    "cache_read_input_tokens": 29606,
+    "cache_creation_input_tokens": 223,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 223
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1509,
+   "cacheReadInputTokens": 179780,
+   "cacheCreationInputTokens": 13806,
+   "webSearchRequests": 0,
+   "costUSD": 0.08832,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 73,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13806,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The whole suite now passes (`node --test`: 1430 pass, 0 fail). There were three causes, all fixed under `lib/`:\n\n1. **`lib/option.js`:** `camelcase()` didn't capitalize the first letter of each word after the first. `--word-word` came out as `wordword` instead of `wordWord`. This also broke the `-no-` and `requiredOption` tests.\n2. **`lib/help.js`:** `padWidth()` left argument terms out of the column width. It now includes `longestArgumentTermLength`.\n3. **`lib/argument.js`:** `humanReadableArgName()` dropped the `...` suffix on variadic arguments, so usage showed `[args]` instead of `[args...]`.\n\nI didn't touch any tests.",
+ "ttft_ms": 1448,
+ "type": "result",
+ "duration_ms": 23229,
+ "uuid": "eb3ab7c1-7b0b-4a74-abea-50e35b729606",
+ "ttft_stream_ms": 891,
+ "time_to_request_ms": 234,
+ "first_content_frame_ms": 891,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

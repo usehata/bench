@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 7033,
+ "stop_reason": "end_turn",
+ "session_id": "d7c1034e-5fce-48a6-893d-2957c4589247",
+ "total_cost_usd": 0.0624658,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 10963,
+  "cache_read_input_tokens": 93578,
+  "output_tokens": 924,
+  "output_tokens_details": {
+   "thinking_tokens": 96
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10963,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 242,
+    "cache_read_input_tokens": 26716,
+    "cache_creation_input_tokens": 270,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 270
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 924,
+   "cacheReadInputTokens": 93578,
+   "cacheCreationInputTokens": 10963,
+   "webSearchRequests": 0,
+   "costUSD": 0.0624658,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 96,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10963,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "**Cause:** In the non-`killwords` branch of `do_truncate` (`src/jinja2/filters.py:917`), the string was cut at `length` before the word was dropped and `end` was appended. The ellipsis length was never taken into account, so the result could be up to `len(end)` characters over the limit. The `killwords` branch already did `s[: length - len(end)]`.\n\n**Fix:** The non-`killwords` branch now slices the same way: `s[: length - len(end)].rsplit(\" \", 1)[0]`.\n\n`{{ \"foo bar baz qux\"|truncate(9) }}` now renders `foo...`, which matches the documentation. The full suite passes with 909 tests.\n\nI didn't add a regression test.",
+ "ttft_ms": 1386,
+ "type": "result",
+ "duration_ms": 9870,
+ "uuid": "752b2466-7789-4d98-994f-2d1ebe6444eb",
+ "ttft_stream_ms": 847,
+ "time_to_request_ms": 199,
+ "first_content_frame_ms": 847,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

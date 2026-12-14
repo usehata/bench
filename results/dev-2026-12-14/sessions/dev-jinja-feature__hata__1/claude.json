@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 26426,
+ "stop_reason": "end_turn",
+ "session_id": "6dd799c0-c0e9-4396-a8e3-e2f932a77980",
+ "total_cost_usd": 0.12190889999999999,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 17660,
+  "cache_read_input_tokens": 144589,
+  "output_tokens": 3679,
+  "output_tokens_details": {
+   "thinking_tokens": 201
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17660,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 486,
+    "cache_read_input_tokens": 35275,
+    "cache_creation_input_tokens": 894,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 894
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 3679,
+   "cacheReadInputTokens": 144589,
+   "cacheCreationInputTokens": 17660,
+   "webSearchRequests": 0,
+   "costUSD": 0.12190889999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 201,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17660,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I added the `median` filter and the `between` test, and the whole suite passes (915 tests).\n\n- **`median`**: In `src/jinja2/filters.py`, with a sync version and an async variant that also accepts async iterables.\n  - It takes any iterable, a generator included.\n  - `attribute` reads each item's attribute or key, the way `sum` does.\n  - An empty sequence returns `default`, which is `None` unless you pass one. That means `{{ []|median }}` renders as `None`.\n  - Registered under `\"median\"` with the other filters.\n- **`between`**: In `src/jinja2/tests.py`. It checks `low <= value <= high` with both ends included, so `{% if n is between(1, 5) %}` works. Registered under `\"between\"` with the other tests.\n- **Docstrings**: Both have docstrings in the style of their neighbours. Both carry `versionadded:: 3.2`, which is my guess at the next version number, so change it if you plan a different one.\n- **Tests**:\n  - `tests/test_filters.py`: odd and even counts, a generator, an attribute, and the default.\n  - `tests/test_async_filters.py`: a sync and an async iterable, an async generator with an attribute, and the default.\n  - `tests/test_tests.py`: the boundaries, values inside and outside the range, and a float.\n- **`CHANGES.rst`**: A new \"Version 3.2.0 — Unreleased\" heading that names `median` and `between`.",
+ "ttft_ms": 2856,
+ "type": "result",
+ "duration_ms": 30354,
+ "uuid": "b466df4e-2662-4e8a-9fdb-0b0da6dcfd14",
+ "ttft_stream_ms": 1349,
+ "time_to_request_ms": 199,
+ "first_content_frame_ms": 1349,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

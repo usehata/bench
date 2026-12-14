@@ -1,0 +1,131 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/edc9fdea-dbf8-48ca-a62b-134f897dc703.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 34870,
+ "input": 18,
+ "cache_write": 16359,
+ "cache_read": 271019,
+ "output": 1586,
+ "price": 67768.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19984,
+   "price": 37694.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 5776,
+   "price": 11543.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8486.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3833.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1638,
+   "price": 3089.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 298,
+   "price": 1155.0
+  },
+  {
+   "what": "hata · run",
+   "calls": 1,
+   "tokens": 509,
+   "price": 1124.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 111,
+   "price": 549.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 172.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 65,
+   "price": 123.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "grep -n -i \"variadic\\|camelcase\\|padWidth\\|argumentTerm\\|\\-no-\\|negate\" lib/*.js | head -6…",
+   "tokens": 1639,
+   "sent": 6,
+   "price": 2761.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 10,45p lib/argument.js; sed -n 10,30p lib/option.js; sed -n 305,335p lib/option.js;…",
+   "tokens": 1704,
+   "sent": 5,
+   "price": 2755.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"humanReadableArgName\" -A8 lib/help.js | tail -20; sed -n 25,60p lib/command.js | …",
+   "tokens": 901,
+   "sent": 4,
+   "price": 1397.0
+  },
+  {
+   "what": "hata · run",
+   "about": "cd /Users/USER/.cache/hata-bench/copy && node --test 2>&1 | grep -E \"^# |not ok|^\\…",
+   "tokens": 451,
+   "sent": 8,
+   "price": 821.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -E \"^# (pass|fail)|^\\s*not ok\" | head -60",
+   "tokens": 430,
+   "sent": 7,
+   "price": 753.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -n 95,125p lib/argument.js",
+   "tokens": 273,
+   "sent": 3,
+   "price": 405.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"function humanReadableArgName\" -A12 lib/argument.js",
+   "tokens": 86,
+   "sent": 2,
+   "price": 122.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 70,
+   "sent": 1,
+   "price": 95.0
+  }
+ ]
+}

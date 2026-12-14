@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 14203,
+ "stop_reason": "end_turn",
+ "session_id": "57927dce-c29d-45e9-ae05-c5c67b716f9f",
+ "total_cost_usd": 0.08992449999999999,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 15573,
+  "cache_read_input_tokens": 140025,
+  "output_tokens": 1361,
+  "output_tokens_details": {
+   "thinking_tokens": 61
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15573,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 364,
+    "cache_read_input_tokens": 33521,
+    "cache_creation_input_tokens": 561,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 561
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1361,
+   "cacheReadInputTokens": 140025,
+   "cacheCreationInputTokens": 15573,
+   "webSearchRequests": 0,
+   "costUSD": 0.08992449999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 61,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15573,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "All 909 tests now pass. Before the fixes, 8 failed. They came from four bugs plus a fifth that the sync-loop fix (`revindex`, item 4) also resolved. I fixed them all in `src/`:\n\n1. **`do_batch` in `filters.py`:** it padded the last batch one item short. It now fills with `linecount - len(tmp)` items instead of `linecount - len(tmp) - 1`.\n2. **`split_template_path` in `loaders.py`:** it kept `.` segments. It now skips them (`elif piece and piece != \".\"`).\n3. **`LRUCache.__setitem__` in `utils.py`:** the eviction check was off by one (`>` instead of `>=`). The cache could hold `capacity + 1` entries. This fixed the LRU cache tests and `test_limited_size_cache`.\n4. **`LoopContext.revindex` in `runtime.py`:** it returned `length - index`, which is the `revindex0` value. It now returns `length - index0`. This fixed `test_loop_idx` and the for-loop `test_context_vars`.",
+ "ttft_ms": 2083,
+ "type": "result",
+ "duration_ms": 19560,
+ "uuid": "4885dc38-4422-45b3-a12c-396d303071d3",
+ "ttft_stream_ms": 1538,
+ "time_to_request_ms": 165,
+ "first_content_frame_ms": 1538,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

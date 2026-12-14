@@ -1,0 +1,160 @@
+diff --git a/lib/command.js b/lib/command.js
+index c57ea3a..7704ff1 100644
+--- a/lib/command.js
++++ b/lib/command.js
+@@ -56,6 +56,8 @@ export class Command extends EventEmitter {
+     /** @type {(boolean | string)} */
+     this._showHelpAfterError = false;
+     this._showSuggestionAfterError = true;
++    /** @type {string | undefined} */
++    this._envPrefix = undefined;
+     this._savedState = null; // used in save/restoreStateBeforeParse
+ 
+     // see configureOutput() for docs
+@@ -670,6 +672,7 @@ Expecting one of '${allowedValues.join("', '")}'`);
+    */
+   addOption(option) {
+     this._registerOption(option);
++    this._applyEnvPrefix(option);
+ 
+     const oname = option.name();
+     const name = option.attributeName();
+@@ -713,16 +716,42 @@ Expecting one of '${allowedValues.join("', '")}'`);
+       handleOptionValue(val, invalidValueMessage, 'cli');
+     });
+ 
+-    if (option.envVar) {
+-      this.on('optionEnv:' + oname, (val) => {
+-        const invalidValueMessage = `error: option '${option.flags}' value '${val}' from env '${option.envVar}' is invalid.`;
+-        handleOptionValue(val, invalidValueMessage, 'env');
+-      });
+-    }
++    // Always listen, as envPrefix() may assign the variable after the option is added.
++    this.on('optionEnv:' + oname, (val) => {
++      const invalidValueMessage = `error: option '${option.flags}' value '${val}' from env '${option.envVar}' is invalid.`;
++      handleOptionValue(val, invalidValueMessage, 'env');
++    });
+ 
+     return this;
+   }
+ 
++  /**
++   * Read options of this command that have a long flag and no `.env()` of their own
++   * from environment variables named `PREFIX_LONG_NAME`.
++   *
++   * @param {string} prefix
++   * @return {Command} `this` command for chaining
++   */
++  envPrefix(prefix) {
++    this._envPrefix = prefix;
++    this.options.forEach((option) => {
++      if (option.attributeName() === this._versionOptionName) return;
++      this._applyEnvPrefix(option);
++    });
++    return this;
++  }
++
++  /**
++   * @private
++   */
++  _applyEnvPrefix(option) {
++    if (this._envPrefix === undefined || !option.long) return;
++    if (option.envVar !== undefined && !option._envFromPrefix) return;
++    const name = option.long.replace(/^-+/, '').replace(/-/g, '_');
++    option.envVar = `${this._envPrefix}_${name.toUpperCase()}`;
++    option._envFromPrefix = true;
++  }
++
+   /**
+    * Internal implementation shared by .option() and .requiredOption()
+    *
+diff --git a/tests/command.envPrefix.test.js b/tests/command.envPrefix.test.js
+new file mode 100644
+index 0000000..0e3534c
+--- /dev/null
++++ b/tests/command.envPrefix.test.js
+@@ -0,0 +1,65 @@
++import { test, afterEach } from 'node:test';
++import assert from 'node:assert';
++import { Command, Option } from '../index.js';
++
++afterEach(() => {
++  for (const k of Object.keys(process.env)) {
++    if (k.startsWith('MYAPP_') || k === 'OWN_VAR') delete process.env[k];
++  }
++});
++
++test('reads long options from prefixed env, before and after call', () => {
++  process.env.MYAPP_DRY_RUN = '';
++  process.env.MYAPP_PORT = '80';
++  process.env.MYAPP_HOST = 'h';
++  const program = new Command().option('--dry-run').option('--port <n>');
++  assert.strictEqual(program.envPrefix('MYAPP'), program);
++  program.option('--host <h>');
++  program.parse([], { from: 'user' });
++  assert.deepStrictEqual(program.opts(), {
++    dryRun: true,
++    port: '80',
++    host: 'h',
++  });
++});
++
++test('cli beats env, env beats default', () => {
++  process.env.MYAPP_PORT = '80';
++  process.env.MYAPP_HOST = 'envhost';
++  const program = new Command()
++    .envPrefix('MYAPP')
++    .option('--port <n>')
++    .option('--host <h>', '', 'def');
++  program.parse(['--port', '1'], { from: 'user' });
++  assert.strictEqual(program.opts().port, '1');
++  assert.strictEqual(program.opts().host, 'envhost');
++});
++
++test('own env() kept, short-only ignored', () => {
++  process.env.MYAPP_FOO = 'prefixed';
++  process.env.OWN_VAR = 'own';
++  process.env.MYAPP_X = 'x';
++  const program = new Command()
++    .option('--foo <v>', '')
++    .addOption(new Option('--bar <v>').env('OWN_VAR'))
++    .option('-x <v>')
++    .envPrefix('MYAPP');
++  program.parse([], { from: 'user' });
++  assert.strictEqual(program.opts().foo, 'prefixed');
++  assert.strictEqual(program.opts().bar, 'own');
++  assert.strictEqual(program.opts().x, undefined);
++});
++
++test('help shows env, not for version or short-only', () => {
++  const program = new Command()
++    .version('1.0.0')
++    .option('--dry-run', 'dry')
++    .option('-s <v>', 'short')
++    .addOption(new Option('--bar <v>').env('OWN_VAR'))
++    .envPrefix('MYAPP');
++  const help = program.helpInformation();
++  assert.match(help, /\(env: MYAPP_DRY_RUN\)/);
++  assert.match(help, /\(env: OWN_VAR\)/);
++  assert.doesNotMatch(help, /MYAPP_VERSION/);
++  assert.strictEqual(help.match(/env:/g).length, 2);
++});
+diff --git a/typings/index.d.ts b/typings/index.d.ts
+index 1b33aaa..3968b31 100644
+--- a/typings/index.d.ts
++++ b/typings/index.d.ts
+@@ -607,6 +607,14 @@ export class Command {
+    */
+   showSuggestionAfterError(displaySuggestion?: boolean): this;
+ 
++  /**
++   * Read options with a long flag and no `.env()` from environment variables
++   * named `PREFIX_LONG_NAME`, e.g. `--dry-run` from `MYAPP_DRY_RUN`.
++   *
++   * @returns `this` command for chaining
++   */
++  envPrefix(prefix: string): this;
++
+   /**
+    * Register callback `fn` for the command.
+    *

@@ -1,0 +1,124 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/3459f560-b264-4a9e-ab10-b592820796d2.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 33425,
+ "input": 10,
+ "cache_write": 17400,
+ "cache_read": 130005,
+ "output": 3611,
+ "price": 65866.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18022,
+   "price": 30550.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 5076,
+   "price": 16537.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7626.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 2111,
+   "price": 3631.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3444.0
+  },
+  {
+   "what": "Grep",
+   "calls": 1,
+   "tokens": 917,
+   "price": 1854.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 300,
+   "price": 1059.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 102,
+   "price": 511.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 293,
+   "price": 498.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 154.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "src/jinja2/filters.py",
+   "tokens": 1251,
+   "sent": 3,
+   "price": 1944.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"sum\" tests/test_filters.py tests/test_async_filters.py | head -20; grep -n \"def t…",
+   "tokens": 1179,
+   "sent": 3,
+   "price": 1834.0
+  },
+  {
+   "what": "Grep",
+   "about": "def (do_sum|sync_do_sum|do_min|test_in|test_eq)\\b|^@async_variant|^TES…",
+   "tokens": 814,
+   "sent": 4,
+   "price": 1323.0
+  },
+  {
+   "what": "Read",
+   "about": "src/jinja2/tests.py",
+   "tokens": 762,
+   "sent": 3,
+   "price": 1185.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'EOF'",
+   "tokens": 707,
+   "sent": 2,
+   "price": 1049.0
+  },
+  {
+   "what": "Bash",
+   "about": "head -30 CHANGES.rst; git log -1 --format=%ad",
+   "tokens": 523,
+   "sent": 4,
+   "price": 850.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'EOF'",
+   "tokens": 145,
+   "sent": 1,
+   "price": 206.0
+  }
+ ]
+}

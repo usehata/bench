@@ -1,0 +1,115 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/609109bc-591e-44f0-bd9d-ef7171675b0a.jsonl",
+ "requests": 3,
+ "compactions": 0,
+ "context": 30649,
+ "input": 6,
+ "cache_write": 12138,
+ "cache_read": 76878,
+ "output": 774,
+ "price": 35840.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19996,
+   "price": 22804.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5131.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2317.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1638,
+   "price": 1868.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 1553,
+   "price": 1795.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 141,
+   "price": 512.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 172,
+   "price": 401.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 134,
+   "price": 349.0
+  },
+  {
+   "what": "Grep",
+   "calls": 1,
+   "tokens": 131,
+   "price": 280.0
+  },
+  {
+   "what": "Bash",
+   "calls": 1,
+   "tokens": 135,
+   "price": 194.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 104.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 86.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "lib/suggestSimilar.js",
+   "tokens": 1513,
+   "sent": 2,
+   "price": 1648.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | tail -15",
+   "tokens": 115,
+   "sent": 1,
+   "price": 120.0
+  },
+  {
+   "what": "Edit",
+   "about": "lib/suggestSimilar.js",
+   "tokens": 86,
+   "sent": 1,
+   "price": 89.0
+  },
+  {
+   "what": "Grep",
+   "about": "Did you mean",
+   "tokens": 78,
+   "sent": 2,
+   "price": 85.0
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 7577,
+ "stop_reason": "end_turn",
+ "session_id": "ec755db6-66f7-4e4e-8355-2bf8c48c25e6",
+ "total_cost_usd": 0.057775099999999996,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 10291,
+  "cache_read_input_tokens": 91351,
+  "output_tokens": 746,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10291,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 311,
+    "cache_read_input_tokens": 25453,
+    "cache_creation_input_tokens": 861,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 861
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 746,
+   "cacheReadInputTokens": 91351,
+   "cacheCreationInputTokens": 10291,
+   "webSearchRequests": 0,
+   "costUSD": 0.057775099999999996,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10291,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 4,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "It happens in the code generator, in the method `CodeGenerator.visit_Include` (`src/jinja2/compiler.py:1042`). The exception it lets pass is `TemplateNotFound`.\n\nWhen the node has `ignore_missing` set, `visit_Include` wraps the generated template lookup in a `try`/`except`:\n\n```python\ntry:\n    template = environment.get_template(...)\nexcept TemplateNotFound:\n    pass\nelse:\n    ...render the included template...\n```\n\nThese lines are at `compiler.py:1044-1067`. If the lookup raises `TemplateNotFound`, the `except` branch runs `pass`. The `else:` branch, which holds the rendering code, is skipped, so nothing is output.\n\n`TemplatesNotFound`, the plural variant that `select_template` raises, is a subclass of `TemplateNotFound`. The same `except` therefore also covers a list of candidates where none exist.\n\nI changed no files.",
+ "ttft_ms": 1898,
+ "type": "result",
+ "duration_ms": 7901,
+ "uuid": "99e5e41e-b3de-482f-ae1c-debc31204dda",
+ "ttft_stream_ms": 1082,
+ "time_to_request_ms": 272,
+ "first_content_frame_ms": 1082,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

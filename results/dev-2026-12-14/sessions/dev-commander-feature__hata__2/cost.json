@@ -1,0 +1,158 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/91d533e7-ee37-48d9-be54-4a3c6063c1c9.jsonl",
+ "requests": 11,
+ "compactions": 0,
+ "context": 38335,
+ "input": 22,
+ "cache_write": 19824,
+ "cache_read": 360053,
+ "output": 4802,
+ "price": 99685.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 20061,
+   "price": 45495.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 4567,
+   "price": 18866.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 10203.0
+  },
+  {
+   "what": "hata · code_read",
+   "calls": 2,
+   "tokens": 3145,
+   "price": 6850.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 861,
+   "price": 4967.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4608.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1638,
+   "price": 3715.0
+  },
+  {
+   "what": "hata · code_search",
+   "calls": 2,
+   "tokens": 1088,
+   "price": 2660.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 395,
+   "price": 1553.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 248,
+   "price": 564.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 206.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · code_read",
+   "about": "",
+   "tokens": 2072,
+   "sent": 9,
+   "price": 4386.0
+  },
+  {
+   "what": "hata · code_read",
+   "about": "",
+   "tokens": 1003,
+   "sent": 8,
+   "price": 2048.0
+  },
+  {
+   "what": "hata · code_search",
+   "about": "lib",
+   "tokens": 519,
+   "sent": 10,
+   "price": 1138.0
+  },
+  {
+   "what": "hata · code_search",
+   "about": "lib/command.js",
+   "tokens": 488,
+   "sent": 9,
+   "price": 1034.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -B5 -A25 \"^not ok\\|    not ok\" | head -60",
+   "tokens": 569,
+   "sent": 4,
+   "price": 991.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd tests && python3 - <<'E'",
+   "tokens": 378,
+   "sent": 1,
+   "price": 572.0
+  },
+  {
+   "what": "Bash",
+   "about": "node tests/command.envPrefix.test.js 2>&1 | grep -v \"^ *at \" | head -30; head -5 tests/opt…",
+   "tokens": 297,
+   "sent": 2,
+   "price": 472.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 248,
+   "sent": 5,
+   "price": 452.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test tests/command.envPrefix.test.js 2>&1 | grep -A15 \"not ok\" | head -50",
+   "tokens": 170,
+   "sent": 3,
+   "price": 283.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 50,
+   "sent": 7,
+   "price": 99.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 31,
+   "sent": 6,
+   "price": 59.0
+  }
+ ]
+}

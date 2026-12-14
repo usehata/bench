@@ -1,0 +1,179 @@
+diff --git a/lib/command.js b/lib/command.js
+index c57ea3a..e25799e 100644
+--- a/lib/command.js
++++ b/lib/command.js
+@@ -87,6 +87,8 @@ export class Command extends EventEmitter {
+     this._defaultCommandGroup = undefined;
+     /** @type {string | undefined} */
+     this._defaultOptionGroup = undefined;
++    /** @type {string | undefined} */
++    this._envPrefix = undefined; // not inherited
+   }
+ 
+   /**
+@@ -670,6 +672,7 @@ Expecting one of '${allowedValues.join("', '")}'`);
+    */
+   addOption(option) {
+     this._registerOption(option);
++    this._applyEnvPrefix(option);
+ 
+     const oname = option.name();
+     const name = option.attributeName();
+@@ -713,16 +716,43 @@ Expecting one of '${allowedValues.join("', '")}'`);
+       handleOptionValue(val, invalidValueMessage, 'cli');
+     });
+ 
+-    if (option.envVar) {
+-      this.on('optionEnv:' + oname, (val) => {
+-        const invalidValueMessage = `error: option '${option.flags}' value '${val}' from env '${option.envVar}' is invalid.`;
+-        handleOptionValue(val, invalidValueMessage, 'env');
+-      });
+-    }
++    // envVar may be set later (e.g. by envPrefix()), so always listen.
++    this.on('optionEnv:' + oname, (val) => {
++      const invalidValueMessage = `error: option '${option.flags}' value '${val}' from env '${option.envVar}' is invalid.`;
++      handleOptionValue(val, invalidValueMessage, 'env');
++    });
+ 
+     return this;
+   }
+ 
++  /**
++   * Read options which have a long flag and no environment variable of their own
++   * from `PREFIX_LONG_NAME` (upper case, dashes as underscores).
++   *
++   * @param {string} prefix
++   * @return {Command} `this` command for chaining
++   */
++  envPrefix(prefix) {
++    this._envPrefix = prefix;
++    this.options.forEach((option) => this._applyEnvPrefix(option));
++    return this;
++  }
++
++  /**
++   * @param {Option} option
++   * @private
++   */
++  _applyEnvPrefix(option) {
++    if (this._envPrefix === undefined || !option.long) return;
++    if (option.envVar !== undefined && !option._envFromPrefix) return;
++    const name = option.long
++      .replace(/^--/, '')
++      .replace(/-/g, '_')
++      .toUpperCase();
++    option.envVar = `${this._envPrefix}_${name}`;
++    option._envFromPrefix = true;
++  }
++
+   /**
+    * Internal implementation shared by .option() and .requiredOption()
+    *
+diff --git a/lib/option.js b/lib/option.js
+index ff8886a..174633c 100644
+--- a/lib/option.js
++++ b/lib/option.js
+@@ -119,6 +119,7 @@ export class Option {
+ 
+   env(name) {
+     this.envVar = name;
++    this._envFromPrefix = false;
+     return this;
+   }
+ 
+diff --git a/tests/command.envPrefix.test.js b/tests/command.envPrefix.test.js
+new file mode 100644
+index 0000000..0778848
+--- /dev/null
++++ b/tests/command.envPrefix.test.js
+@@ -0,0 +1,70 @@
++import { test, describe, afterEach } from 'node:test';
++import assert from 'node:assert/strict';
++import * as commander from '../index.js';
++
++describe('.envPrefix()', () => {
++  afterEach(() => {
++    for (const k of Object.keys(process.env)) {
++      if (k.startsWith('MYAPP_') || k === 'OWN_VAR') delete process.env[k];
++    }
++  });
++
++  test('reads value and boolean from prefixed variables, options added before and after', () => {
++    process.env.MYAPP_PORT = '80';
++    process.env.MYAPP_DRY_RUN = '';
++    const program = new commander.Command();
++    program.option('--port <n>');
++    program.envPrefix('MYAPP').option('--dry-run');
++    program.parse([], { from: 'user' });
++    assert.strictEqual(program.opts().port, '80');
++    assert.strictEqual(program.opts().dryRun, true);
++  });
++
++  test('command line wins over env; env wins over default', () => {
++    process.env.MYAPP_PORT = '80';
++    const program = new commander.Command();
++    program.envPrefix('MYAPP').option('--port <n>', '', 'def');
++    program.parse([], { from: 'user' });
++    assert.strictEqual(program.opts().port, '80');
++    const p2 = new commander.Command();
++    p2.envPrefix('MYAPP').option('--port <n>', '', 'def');
++    p2.parse(['--port', '1'], { from: 'user' });
++    assert.strictEqual(p2.opts().port, '1');
++  });
++
++  test('own .env() is kept, short-only option ignored', () => {
++    process.env.MYAPP_PORT = '80';
++    process.env.OWN_VAR = 'own';
++    process.env.MYAPP_X = '1';
++    const program = new commander.Command();
++    program
++      .option('-x <v>')
++      .addOption(new commander.Option('--port <n>').env('OWN_VAR'));
++    program.envPrefix('MYAPP');
++    program.parse([], { from: 'user' });
++    assert.strictEqual(program.opts().port, 'own');
++    assert.strictEqual(program.opts().x, undefined);
++  });
++
++  test('returns command, help shows env, prefix can be changed', () => {
++    const program = new commander.Command();
++    program.option('--dry-run', 'desc');
++    assert.strictEqual(program.envPrefix('A'), program);
++    assert.match(program.helpInformation(), /desc \(env: A_DRY_RUN\)/);
++    program.envPrefix('MYAPP');
++    assert.match(program.helpInformation(), /\(env: MYAPP_DRY_RUN\)/);
++  });
++
++  test('not inherited by subcommands, version flag not affected', () => {
++    process.env.MYAPP_VERSION = '1';
++    process.env.MYAPP_FOO = '1';
++    const program = new commander.Command();
++    program.envPrefix('MYAPP').version('1.0.0');
++    const sub = program
++      .command('sub')
++      .option('--foo')
++      .action(() => {});
++    program.parse(['sub'], { from: 'user' });
++    assert.strictEqual(sub.opts().foo, undefined);
++  });
++});
+diff --git a/typings/index.d.ts b/typings/index.d.ts
+index 1b33aaa..11b62b9 100644
+--- a/typings/index.d.ts
++++ b/typings/index.d.ts
+@@ -597,6 +597,15 @@ export class Command {
+    */
+   copyInheritedSettings(sourceCommand: Command): this;
+ 
++  /**
++   * Read options with a long flag and no `.env()` from `PREFIX_LONG_NAME`
++   * (upper case, dashes as underscores). Not inherited by subcommands.
++   *
++   * @example
++   * program.envPrefix('MYAPP'); // --dry-run reads MYAPP_DRY_RUN
++   */
++  envPrefix(prefix: string): this;
++
+   /**
+    * Display the help or a custom message after an error occurs.
+    */

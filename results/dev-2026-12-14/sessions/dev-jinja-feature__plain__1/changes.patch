@@ -1,0 +1,204 @@
+diff --git a/CHANGES.rst b/CHANGES.rst
+index 2844c4c..d1bdd60 100644
+--- a/CHANGES.rst
++++ b/CHANGES.rst
+@@ -1,5 +1,16 @@
+ .. currentmodule:: jinja2
+ 
++Version 3.2.0
++-------------
++
++Unreleased
++
++-   Add a ``median`` filter that returns the median of a sequence of
++    numbers, optionally of an ``attribute``, with a ``default`` for an
++    empty sequence. It supports async iterables.
++-   Add a ``between`` test that checks ``low <= value <= high``.
++
++
+ Version 3.1.6
+ -------------
+ 
+diff --git a/src/jinja2/filters.py b/src/jinja2/filters.py
+index 2bcba4f..75aee79 100644
+--- a/src/jinja2/filters.py
++++ b/src/jinja2/filters.py
+@@ -1309,6 +1309,65 @@ async def do_groupby(
+     return out
+ 
+ 
++@pass_environment
++def sync_do_median(
++    environment: "Environment",
++    value: "t.Iterable[V]",
++    attribute: t.Optional[t.Union[str, int]] = None,
++    default: t.Optional[t.Any] = None,
++) -> t.Any:
++    """Returns the median of a sequence of numbers. For an odd count this
++    is the middle value, for an even count it is the arithmetic mean of
++    the two middle values. When the sequence is empty it returns
++    ``default``.
++
++    .. sourcecode:: jinja
++
++        {{ [4, 1, 3, 2]|median }}
++            -> 2.5
++
++    It is also possible to take the median of only certain attributes:
++
++    .. sourcecode:: jinja
++
++        Median price: {{ items|median(attribute='price') }}
++
++    .. versionadded:: 3.2
++    """
++    if attribute is not None:
++        value = map(make_attrgetter(environment, attribute), value)
++
++    return _median(list(value), default)
++
++
++@async_variant(sync_do_median)  # type: ignore
++async def do_median(
++    environment: "Environment",
++    value: "t.Union[t.AsyncIterable[V], t.Iterable[V]]",
++    attribute: t.Optional[t.Union[str, int]] = None,
++    default: t.Optional[t.Any] = None,
++) -> t.Any:
++    values = await auto_to_list(value)
++
++    if attribute is not None:
++        values = list(map(make_attrgetter(environment, attribute), values))
++
++    return _median(values, default)
++
++
++def _median(values: "t.List[t.Any]", default: t.Optional[t.Any]) -> t.Any:
++    if not values:
++        return default
++
++    values.sort()
++    mid, odd = divmod(len(values), 2)
++
++    if odd:
++        return values[mid]
++
++    return (values[mid - 1] + values[mid]) / 2
++
++
+ @pass_environment
+ def sync_do_sum(
+     environment: "Environment",
+@@ -1842,6 +1901,7 @@ FILTERS = {
+     "lower": do_lower,
+     "items": do_items,
+     "map": do_map,
++    "median": do_median,
+     "min": do_min,
+     "max": do_max,
+     "pprint": do_pprint,
+diff --git a/src/jinja2/tests.py b/src/jinja2/tests.py
+index 1a59e37..0112bf5 100644
+--- a/src/jinja2/tests.py
++++ b/src/jinja2/tests.py
+@@ -213,6 +213,18 @@ def test_in(value: t.Any, seq: t.Container[t.Any]) -> bool:
+     return value in seq
+ 
+ 
++def test_between(value: t.Any, low: t.Any, high: t.Any) -> bool:
++    """Check if value is between low and high, both ends included.
++
++    .. sourcecode:: jinja
++
++        {% if n is between(1, 5) %}...{% endif %}
++
++    .. versionadded:: 3.2
++    """
++    return bool(low <= value <= high)
++
++
+ TESTS = {
+     "odd": test_odd,
+     "even": test_even,
+@@ -238,6 +250,7 @@ TESTS = {
+     "sameas": test_sameas,
+     "escaped": test_escaped,
+     "in": test_in,
++    "between": test_between,
+     "==": operator.eq,
+     "eq": operator.eq,
+     "equalto": operator.eq,
+diff --git a/tests/test_async_filters.py b/tests/test_async_filters.py
+index e9892f1..716c65a 100644
+--- a/tests/test_async_filters.py
++++ b/tests/test_async_filters.py
+@@ -319,3 +319,21 @@ def test_custom_async_iteratable_filter(env_async, items, run_async_fn):
+ 
+     out = run_async_fn(test)
+     assert out == "0,1,2 .. 3,4,5"
++
++
++@mark_dualiter("items", lambda: [4, 1, 3, 2])
++def test_median(env_async, items):
++    tmpl = env_async.from_string("{{ items()|median }}")
++    assert tmpl.render(items=items) == "2.5"
++
++
++@mark_dualiter("items", lambda: [{"v": 3}, {"v": 1}, {"v": 2}])
++def test_median_attribute(env_async, items):
++    tmpl = env_async.from_string("{{ items()|median('v') }}")
++    assert tmpl.render(items=items) == "2"
++
++
++@mark_dualiter("items", lambda: [])
++def test_median_empty(env_async, items):
++    tmpl = env_async.from_string("{{ items()|median(default='none') }}")
++    assert tmpl.render(items=items) == "none"
+diff --git a/tests/test_filters.py b/tests/test_filters.py
+index 2cb53ac..26700fc 100644
+--- a/tests/test_filters.py
++++ b/tests/test_filters.py
+@@ -419,6 +419,24 @@ class TestFilter:
+         tmpl = env.from_string("""{{ ['<foo>', '<bar>']|first|upper|escape }}""")
+         assert tmpl.render() == "&lt;FOO&gt;"
+ 
++    def test_median(self, env):
++        tmpl = env.from_string(
++            "{{ [3, 1, 2]|median }}|{{ [4, 1, 3, 2]|median }}|{{ [5]|median }}"
++        )
++        assert tmpl.render() == "2|2.5|5"
++
++    def test_median_generator_and_default(self, env):
++        tmpl = env.from_string("{{ gen()|median }}|{{ []|median(default='x') }}")
++        assert tmpl.render(gen=lambda: (i for i in [9, 1, 5])) == "5|x"
++        assert env.from_string("{{ []|median is none }}").render() == "True"
++
++    def test_median_attribute(self, env):
++        tmpl = env.from_string(
++            "{{ items|median('v') }}|{{ items|median(attribute='d.v') }}"
++        )
++        items = [{"v": 4, "d": {"v": 1}}, {"v": 1, "d": {"v": 1}}, {"v": 2, "d": {"v": 9}}]
++        assert tmpl.render(items=items) == "2|1"
++
+     def test_sum(self, env):
+         tmpl = env.from_string("""{{ [1, 2, 3, 4, 5, 6]|sum }}""")
+         assert tmpl.render() == "21"
+diff --git a/tests/test_tests.py b/tests/test_tests.py
+index 75178d6..cd829a6 100644
+--- a/tests/test_tests.py
++++ b/tests/test_tests.py
+@@ -15,6 +15,14 @@ class TestTestsCase:
+         tmpl = env.from_string("{{ missing is defined }}|{{ true is defined }}")
+         assert tmpl.render() == "False|True"
+ 
++    def test_between(self, env):
++        tmpl = env.from_string(
++            "{{ 0 is between(1, 5) }}|{{ 1 is between(1, 5) }}|"
++            "{{ 3 is between(1, 5) }}|{{ 5 is between(1, 5) }}|"
++            "{{ 6 is between(1, 5) }}"
++        )
++        assert tmpl.render() == "False|True|True|True|False"
++
+     def test_even(self, env):
+         tmpl = env.from_string("""{{ 1 is even }}|{{ 2 is even }}""")
+         assert tmpl.render() == "False|True"

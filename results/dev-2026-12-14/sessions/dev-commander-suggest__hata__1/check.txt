@@ -1,0 +1,57 @@
+n FORCE_COLOR=true then returns true
+        ok 1 - when FORCE_COLOR=true then returns true
+          ---
+          duration_ms: 0.111334
+          type: 'test'
+          ...
+        # Subtest: when FORCE_COLOR=false then returns false
+        ok 2 - when FORCE_COLOR=false then returns false
+          ---
+          duration_ms: 0.050416
+          type: 'test'
+          ...
+        # Subtest: when FORCE_COLOR=0 then returns false
+        ok 3 - when FORCE_COLOR=0 then returns false
+          ---
+          duration_ms: 0.297417
+          type: 'test'
+          ...
+        # Subtest: when FORCE_COLOR=1 then returns true
+        ok 4 - when FORCE_COLOR=1 then returns true
+          ---
+          duration_ms: 0.186958
+          type: 'test'
+          ...
+        # Subtest: when FORCE_COLOR=2 then returns true
+        ok 5 - when FORCE_COLOR=2 then returns true
+          ---
+          duration_ms: 0.052792
+          type: 'test'
+          ...
+        # Subtest: when FORCE_COLOR=3 then returns true
+        ok 6 - when FORCE_COLOR=3 then returns true
+          ---
+          duration_ms: 0.042208
+          type: 'test'
+          ...
+        1..6
+    ok 7 - FORCE_COLOR environment variable tests
+      ---
+      duration_ms: 0.970833
+      type: 'suite'
+      ...
+    1..7
+ok 136 - internal useColor environment variable support
+  ---
+  duration_ms: 2.895
+  type: 'suite'
+  ...
+1..136
+# tests 1430
+# suites 191
+# pass 1430
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1814.5155

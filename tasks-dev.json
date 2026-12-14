@@ -109,7 +109,10 @@
     "replace": "    result = s[:length].rsplit(\" \", 1)[0]"
    }
   ],
-  "check": ".venv/bin/python -m pytest -q -p no:cacheprovider"
+  "check": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+  "after": {
+   "tests/test_bench_truncate.py": "from jinja2 import Environment\n\n\ndef render(source):\n    return Environment().from_string(source).render()\n\n\ndef test_the_end_counts_in_the_length():\n    # As the documentation says: the result is at most the length asked for, its end included\n    assert render('{{ \"foo bar baz qux\"|truncate(9) }}') == \"foo...\"\n    assert render('{{ \"Joel is a slug and more text\"|truncate(12) }}') == \"Joel is...\"\n    assert render('{{ \"a b c d e f g h i j k l m n\"|truncate(10, leeway=0) }}') == \"a b c...\"\n"
+  }
  },
  {
   "id": "dev-jinja-ask",

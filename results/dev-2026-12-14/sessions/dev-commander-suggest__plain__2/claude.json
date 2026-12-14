@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 8409,
+ "stop_reason": "end_turn",
+ "session_id": "18132d5b-6c34-412c-bd50-e28db47c84e4",
+ "total_cost_usd": 0.07048839999999999,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 12667,
+  "cache_read_input_tokens": 93544,
+  "output_tokens": 1045,
+  "output_tokens_details": {
+   "thinking_tokens": 92
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12667,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 284,
+    "cache_read_input_tokens": 27864,
+    "cache_creation_input_tokens": 826,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 826
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 1045,
+   "cacheReadInputTokens": 93544,
+   "cacheCreationInputTokens": 12667,
+   "webSearchRequests": 0,
+   "costUSD": 0.07048839999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 92,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 12667,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Fixed. A mistyped `--colour` now suggests `(Did you mean --color?)` instead of `---color`. The full suite passes: 1430 tests, 0 failures.\n\n**Cause:** in `suggestSimilar` (`lib/suggestSimilar.js:64`), when the typed word starts with `--`, the code strips the two dashes from it and one character from each candidate. The candidates are long flags like `--color`, so one character leaves `-color`. The output step then adds `--` back, which gives `---color`.\n\n**Fix:** I changed `candidate.slice(1)` to `candidate.slice(2)`, so both sides lose the same two dashes. This also corrects the edit-distance comparison, which had been comparing `colour` against `-color`.\n\nI did not add a regression test, and I did not run `--colour` end to end. The change is a single character in one line.",
+ "ttft_ms": 1318,
+ "type": "result",
+ "duration_ms": 11644,
+ "uuid": "c791ed01-e58c-4225-8662-748590e83a73",
+ "ttft_stream_ms": 842,
+ "time_to_request_ms": 187,
+ "first_content_frame_ms": 842,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

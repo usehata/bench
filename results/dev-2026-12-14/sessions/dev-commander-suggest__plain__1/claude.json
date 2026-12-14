@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 6312,
+ "stop_reason": "end_turn",
+ "session_id": "0611126f-9a11-474f-831c-e2e7e57d3470",
+ "total_cost_usd": 0.0584399,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 10927,
+  "cache_read_input_tokens": 66899,
+  "output_tokens": 803,
+  "output_tokens_details": {
+   "thinking_tokens": 89
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10927,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 274,
+    "cache_read_input_tokens": 26232,
+    "cache_creation_input_tokens": 718,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 718
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 803,
+   "cacheReadInputTokens": 66899,
+   "cacheCreationInputTokens": 10927,
+   "webSearchRequests": 0,
+   "costUSD": 0.0584399,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 89,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10927,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Fixed: the hint now prints `(Did you mean --color?)` instead of `---color`.\n\n**Cause:** in `lib/suggestSimilar.js`, when the mistyped word starts with `--`, the code removes those two dashes from it. It also removes a prefix from each candidate so the two can be compared, and for the candidates it removed only one character (`slice(1)`). Candidates are full flags like `--color`, so that left `-color`. The output step then added `--` back, giving `---color`. The comparison itself was slightly off too, because it was matching `colour` against `-color`.\n\n**Fix:** I changed `candidate.slice(1)` to `candidate.slice(2)`.\n\nI ran the whole suite with `node --test`: 1430 tests, 1430 pass, 0 fail. I didn't add a regression test for this case.",
+ "ttft_ms": 1525,
+ "type": "result",
+ "duration_ms": 9375,
+ "uuid": "d835de26-882d-41eb-b54c-986f6b988bd3",
+ "ttft_stream_ms": 928,
+ "time_to_request_ms": 350,
+ "first_content_frame_ms": 928,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

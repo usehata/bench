@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 23152,
+ "stop_reason": "end_turn",
+ "session_id": "24544f7e-b410-484e-bb94-5b511e21c9ec",
+ "total_cost_usd": 0.10830300000000001,
+ "usage": {
+  "input_tokens": 16,
+  "cache_creation_input_tokens": 16422,
+  "cache_read_input_tokens": 220130,
+  "output_tokens": 2057,
+  "output_tokens_details": {
+   "thinking_tokens": 324
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16422,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 308,
+    "cache_read_input_tokens": 31816,
+    "cache_creation_input_tokens": 629,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 629
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 16,
+   "outputTokens": 2057,
+   "cacheReadInputTokens": 220130,
+   "cacheCreationInputTokens": 16422,
+   "webSearchRequests": 0,
+   "costUSD": 0.10830300000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 324,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16422,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 9,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The full suite now passes: 909 tests, 0 failures. Before the fixes, 8 tests failed. They came from 4 bugs in `src/`, and I didn't touch the tests.\n\n- **`runtime.py`:** the sync `LoopContext.revindex` returned `length - index` instead of `length - index0`. That is why `loop.revindex` was off by one. The async version already had the right formula.\n- **`filters.py`:** `do_batch` filled the last batch one item short (`linecount - len(tmp) - 1`). It now fills it completely.\n- **`loaders.py`:** `split_template_path` kept `.` segments in the path. It now drops them.\n- **`utils.py`:** `LRUCache.__setitem__` evicted only when the cache was over capacity (`>`). It now evicts when the cache is full (`>=`). This one change fixed the three `LRUCache` tests and `test_limited_size_cache`.",
+ "ttft_ms": 1862,
+ "type": "result",
+ "duration_ms": 29017,
+ "uuid": "ba7f0025-3899-4156-a534-1e0751343abd",
+ "ttft_stream_ms": 1334,
+ "time_to_request_ms": 225,
+ "first_content_frame_ms": 1334,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

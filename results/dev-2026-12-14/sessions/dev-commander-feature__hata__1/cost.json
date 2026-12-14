@@ -1,0 +1,123 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/5df822d1-9c95-4eef-b5f5-5c6f10c7b40e.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 35898,
+ "input": 14,
+ "cache_write": 17387,
+ "cache_read": 209685,
+ "output": 4032,
+ "price": 75917.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 20062,
+   "price": 36311.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 3918,
+   "price": 15243.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8143.0
+  },
+  {
+   "what": "hata · code_read",
+   "calls": 1,
+   "tokens": 2257,
+   "price": 3967.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3678.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1638,
+   "price": 2965.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 574,
+   "price": 2908.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 310,
+   "price": 1146.0
+  },
+  {
+   "what": "hata · code_search",
+   "calls": 1,
+   "tokens": 476,
+   "price": 941.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 248,
+   "price": 450.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 165.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · code_read",
+   "about": "",
+   "tokens": 2202,
+   "sent": 5,
+   "price": 3679.0
+  },
+  {
+   "what": "Bash",
+   "about": "git status --short; node --test 2>&1 | grep -B3 -A15 \"^not ok\\|    not ok\" | head -40; ls …",
+   "tokens": 563,
+   "sent": 2,
+   "price": 824.0
+  },
+  {
+   "what": "hata · code_search",
+   "about": "lib",
+   "tokens": 444,
+   "sent": 6,
+   "price": 774.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 314,
+   "sent": 4,
+   "price": 504.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 264,
+   "sent": 3,
+   "price": 405.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 102,
+   "sent": 1,
+   "price": 142.0
+  }
+ ]
+}

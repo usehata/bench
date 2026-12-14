@@ -1,0 +1,116 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/a63abf62-9915-4990-b0ec-2e5add813f33.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 27248,
+ "input": 8,
+ "cache_write": 11223,
+ "cache_read": 93312,
+ "output": 1126,
+ "price": 37415.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17965,
+   "price": 23715.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5939.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2682.0
+  },
+  {
+   "what": "Grep",
+   "calls": 2,
+   "tokens": 1443,
+   "price": 2141.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 254,
+   "price": 835.0
+  },
+  {
+   "what": "Bash",
+   "calls": 1,
+   "tokens": 353,
+   "price": 650.0
+  },
+  {
+   "what": "Edit",
+   "calls": 1,
+   "tokens": 152,
+   "price": 478.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 213,
+   "price": 406.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 86,
+   "price": 346.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 120.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 78,
+   "price": 104.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Grep",
+   "about": "def do_truncate",
+   "tokens": 1268,
+   "sent": 3,
+   "price": 1602.0
+  },
+  {
+   "what": "Bash",
+   "about": ".venv/bin/python -c \"",
+   "tokens": 268,
+   "sent": 1,
+   "price": 308.0
+  },
+  {
+   "what": "Read",
+   "about": "src/jinja2/filters.py",
+   "tokens": 161,
+   "sent": 2,
+   "price": 194.0
+  },
+  {
+   "what": "Grep",
+   "about": "truncate.leeway",
+   "tokens": 63,
+   "sent": 2,
+   "price": 76.0
+  },
+  {
+   "what": "Edit",
+   "about": "src/jinja2/filters.py",
+   "tokens": 47,
+   "sent": 1,
+   "price": 55.0
+  }
+ ]
+}

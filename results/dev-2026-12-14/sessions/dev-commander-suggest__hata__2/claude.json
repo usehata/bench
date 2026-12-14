@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 5504,
+ "stop_reason": "end_turn",
+ "session_id": "d80f87c8-cbb1-41fb-9827-cf49361f61b7",
+ "total_cost_usd": 0.0653198,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 12065,
+  "cache_read_input_tokens": 105338,
+  "output_tokens": 651,
+  "output_tokens_details": {
+   "thinking_tokens": 41
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12065,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 210,
+    "cache_read_input_tokens": 29979,
+    "cache_creation_input_tokens": 595,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 595
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 651,
+   "cacheReadInputTokens": 105338,
+   "cacheCreationInputTokens": 12065,
+   "webSearchRequests": 0,
+   "costUSD": 0.0653198,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 41,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 12065,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The triple dash came from `lib/suggestSimilar.js`. Before comparing, the code strips the leading `--` from the typed word. It also stripped one character from each candidate, but candidates are stored as `--color`, so `slice(1)` left `-color`. When the suggestion was rebuilt with `--` prepended, you got `---color`.\n\nI changed the candidate strip to `slice(2)`, which is `lib/suggestSimilar.js:64`.\n\nThe full suite passes with `node --test`: 1430 tests, 0 failures. I didn't add a regression test for the `---color` case, and I didn't run `--colour` by hand.",
+ "ttft_ms": 1056,
+ "type": "result",
+ "duration_ms": 8733,
+ "uuid": "c9eb8e1a-eb7a-44b7-a877-b4ebda1b2692",
+ "ttft_stream_ms": 771,
+ "time_to_request_ms": 134,
+ "first_content_frame_ms": 771,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

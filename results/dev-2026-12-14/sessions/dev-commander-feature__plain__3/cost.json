@@ -1,0 +1,159 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/b5f27320-473e-472f-aab8-de9b97262bb3.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 34961,
+ "input": 18,
+ "cache_write": 18936,
+ "cache_read": 260599,
+ "output": 5124,
+ "price": 89570.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18014,
+   "price": 39052.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 4953,
+   "price": 19983.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9753.0
+  },
+  {
+   "what": "Read",
+   "calls": 4,
+   "tokens": 2595,
+   "price": 5937.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4405.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 707,
+   "price": 4093.0
+  },
+  {
+   "what": "Grep",
+   "calls": 2,
+   "tokens": 1722,
+   "price": 4025.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 388,
+   "price": 1585.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 248,
+   "price": 539.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 197.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Grep",
+   "about": "envVar|_env|\\benv\\b",
+   "tokens": 1005,
+   "sent": 8,
+   "price": 2102.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/help.js",
+   "tokens": 742,
+   "sent": 7,
+   "price": 1495.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 684,
+   "sent": 7,
+   "price": 1379.0
+  },
+  {
+   "what": "Grep",
+   "about": "optionDescription|envVar",
+   "tokens": 596,
+   "sent": 7,
+   "price": 1200.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 522,
+   "sent": 7,
+   "price": 1051.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -B5 -A25 \"^not ok\\|# Subtest.*\\n*not ok\" | head -60; git stash -q;…",
+   "tokens": 603,
+   "sent": 3,
+   "price": 1028.0
+  },
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 466,
+   "sent": 7,
+   "price": 938.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 491,
+   "sent": 4,
+   "price": 875.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"  addOption(option) {\" -A12 lib/command.js && grep -n \"_optionValueSources = {}\" …",
+   "tokens": 387,
+   "sent": 6,
+   "price": 751.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 397,
+   "sent": 5,
+   "price": 738.0
+  },
+  {
+   "what": "Bash",
+   "about": "git status --short; node --test tests/command.envPrefix.test.js 2>&1 | grep -E \"Error|erro…",
+   "tokens": 101,
+   "sent": 2,
+   "price": 164.0
+  },
+  {
+   "what": "Bash",
+   "about": "head -5 tests/command.action.test.js | head -5; python3 - <<'E'",
+   "tokens": 100,
+   "sent": 1,
+   "price": 155.0
+  }
+ ]
+}

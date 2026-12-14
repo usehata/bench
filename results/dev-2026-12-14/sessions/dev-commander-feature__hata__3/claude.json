@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 41656,
+ "stop_reason": "end_turn",
+ "session_id": "7c9c1586-95ca-49ba-bc7e-037e251b9ea4",
+ "total_cost_usd": 0.1894366,
+ "usage": {
+  "input_tokens": 24,
+  "cache_creation_input_tokens": 22249,
+  "cache_read_input_tokens": 408626,
+  "output_tokens": 5953,
+  "output_tokens_details": {
+   "thinking_tokens": 1025
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 22249,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 700,
+    "cache_read_input_tokens": 40491,
+    "cache_creation_input_tokens": 267,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 267
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 24,
+   "outputTokens": 5953,
+   "cacheReadInputTokens": 408626,
+   "cacheCreationInputTokens": 22249,
+   "webSearchRequests": 0,
+   "costUSD": 0.1894366,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 1025,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 22249,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 13,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`Command.envPrefix(prefix)` is in, and the full suite passes: 1434 tests, 0 failures. I couldn't run eslint or `tsc`: eslint is missing its `globals` package and `tsc` isn't installed here.\n\n- **Behaviour:**\n  - **Variable name:** `program.envPrefix('MYAPP')` makes every option with a long flag read `MYAPP_<LONG_NAME>`. Dashes become underscores and the name is uppercased, so `--dry-run` reads `MYAPP_DRY_RUN`.\n  - **Precedence and `.env()`:** it follows `.env()` rules: the command line beats the variable, the variable beats a default, and a boolean flag is set when its variable is defined. An option with its own `.env()` keeps that variable, and short-only options are ignored.\n  - **Order and chaining:** it covers options added before or after the call and returns the command.\n- **Help and errors:** help shows `(env: MYAPP_DRY_RUN)` for prefixed options. The \"invalid value from env\" error and the \"cannot be used with\" conflict error name the effective variable.\n- **Code changes:**\n  - **`lib/command.js`:** adds `envPrefix()` and always registers the env listener, since an option can gain its variable later.\n  - **`lib/option.js`:** adds `prefixedEnvVar` and `effectiveEnvVar()`.\n  - **`lib/help.js`:** uses `effectiveEnvVar()` for the `(env: …)` text.\n  - **`typings/index.d.ts`:** adds the `envPrefix` declaration.\n- **Tests:** `tests/command.envPrefix.test.js` covers options added before and after, chaining, command line over variable over default, an option's own `.env()`, short-only options, and the help text.\n- **Not inherited:** the prefix applies only to the command it's set on, so subcommands don't pick it up.\n- **Shared `Option` objects:** the prefixed variable is stored on the `Option` itself. If you add one `Option` object to two commands with different prefixes, the last one added wins.",
+ "ttft_ms": 1235,
+ "type": "result",
+ "duration_ms": 50799,
+ "uuid": "39b12767-8583-4869-b472-0117a1f4b8c3",
+ "ttft_stream_ms": 872,
+ "time_to_request_ms": 201,
+ "first_content_frame_ms": 872,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

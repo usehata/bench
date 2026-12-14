@@ -1,0 +1,99 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/9e68b92e-04d9-4ca3-a193-50de4143f7ab.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 29266,
+ "input": 14,
+ "cache_write": 13241,
+ "cache_read": 177219,
+ "output": 1564,
+ "price": 52038.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17938,
+   "price": 30743.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 4146,
+   "price": 8887.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7710.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3482.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 254,
+   "price": 947.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 156.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 65,
+   "price": 112.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "grep -n \"camelcase\" -A12 lib/option.js | head -40; grep -n \"variadic\" lib/*.js | head -30;…",
+   "tokens": 1279,
+   "sent": 5,
+   "price": 2024.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 901,
+   "sent": 3,
+   "price": 1307.0
+  },
+  {
+   "what": "Bash",
+   "about": "node --test 2>&1 | grep -E \"^# (tests|pass|fail)|not ok\" | head -50",
+   "tokens": 542,
+   "sent": 6,
+   "price": 894.0
+  },
+  {
+   "what": "Bash",
+   "about": "sed -i 's/return str + word\\[0\\] + word.slice(1);/return str + word[0].toUpperCase() + wor…",
+   "tokens": 557,
+   "sent": 4,
+   "price": 845.0
+  },
+  {
+   "what": "Bash",
+   "about": "grep -n \"function humanReadableArgName\" -A12 lib/argument.js",
+   "tokens": 86,
+   "sent": 2,
+   "price": 119.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 - <<'E'",
+   "tokens": 10,
+   "sent": 1,
+   "price": 13.0
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 3934,
+ "stop_reason": "end_turn",
+ "session_id": "ad76007a-9555-435e-ab80-9681e391121a",
+ "total_cost_usd": 0.053324199999999995,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 10498,
+  "cache_read_input_tokens": 75402,
+  "output_tokens": 378,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10498,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 188,
+    "cache_read_input_tokens": 28586,
+    "cache_creation_input_tokens": 421,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 421
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 378,
+   "cacheReadInputTokens": 75402,
+   "cacheCreationInputTokens": 10498,
+   "webSearchRequests": 0,
+   "costUSD": 0.053324199999999995,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10498,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 3,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The **command-line value wins**. The method that decides is `Command._parseOptionsEnv()` in `lib/command.js:1978`.\n\n`_parseCommand` calls it after the command line has been parsed (`lib/command.js:1564`). For each option with an env var that is set, it only emits the `optionEnv:*` event, which applies the env value, if the option's current value is `undefined` or its source is `default`, `config` or `env`. If the source is `cli`, or anything else such as client code, the env var is ignored. So an env var overrides defaults but never a value given on the command line.",
+ "ttft_ms": 1275,
+ "type": "result",
+ "duration_ms": 4246,
+ "uuid": "9686309f-8b05-455e-8781-0a5d85ebab27",
+ "ttft_stream_ms": 858,
+ "time_to_request_ms": 232,
+ "first_content_frame_ms": 858,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

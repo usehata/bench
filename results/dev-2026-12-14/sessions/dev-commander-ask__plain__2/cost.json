@@ -1,0 +1,77 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/18ebebd9-4129-456d-b6da-f9f0775f40c2.jsonl",
+ "requests": 3,
+ "compactions": 0,
+ "context": 25818,
+ "input": 6,
+ "cache_write": 9793,
+ "cache_read": 65894,
+ "output": 440,
+ "price": 28381.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17929,
+   "price": 19397.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 4867.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2198.0
+  },
+  {
+   "what": "Grep",
+   "calls": 1,
+   "tokens": 566,
+   "price": 768.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 564,
+   "price": 660.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 128,
+   "price": 316.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 98.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 70,
+   "price": 76.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "lib/command.js",
+   "tokens": 522,
+   "sent": 1,
+   "price": 514.0
+  },
+  {
+   "what": "Grep",
+   "about": "envVar|_parseOptionsEnv|getOptionValueSource",
+   "tokens": 492,
+   "sent": 2,
+   "price": 508.0
+  }
+ ]
+}

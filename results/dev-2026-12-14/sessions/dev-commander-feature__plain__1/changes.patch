@@ -1,0 +1,191 @@
+diff --git a/lib/command.js b/lib/command.js
+index c57ea3a..131d7a3 100644
+--- a/lib/command.js
++++ b/lib/command.js
+@@ -47,6 +47,7 @@ export class Command extends EventEmitter {
+     this._exitCallback = null;
+     this._aliases = [];
+     this._combineFlagAndOptionalValue = true;
++    this._envPrefix = undefined;
+     this._description = '';
+     this._summary = '';
+     this._argsDescription = undefined; // legacy
+@@ -670,6 +671,7 @@ Expecting one of '${allowedValues.join("', '")}'`);
+    */
+   addOption(option) {
+     this._registerOption(option);
++    this._applyEnvPrefix(option);
+ 
+     const oname = option.name();
+     const name = option.attributeName();
+@@ -713,16 +715,47 @@ Expecting one of '${allowedValues.join("', '")}'`);
+       handleOptionValue(val, invalidValueMessage, 'cli');
+     });
+ 
+-    if (option.envVar) {
+-      this.on('optionEnv:' + oname, (val) => {
+-        const invalidValueMessage = `error: option '${option.flags}' value '${val}' from env '${option.envVar}' is invalid.`;
+-        handleOptionValue(val, invalidValueMessage, 'env');
+-      });
+-    }
++    // Always listen, as the env var may be set later by .env() or envPrefix().
++    this.on('optionEnv:' + oname, (val) => {
++      const invalidValueMessage = `error: option '${option.flags}' value '${val}' from env '${option.envVar}' is invalid.`;
++      handleOptionValue(val, invalidValueMessage, 'env');
++    });
+ 
+     return this;
+   }
+ 
++  /**
++   * Read options without their own environment variable from variables named
++   * by `prefix`, an underscore, and the long option name in capitals with
++   * dashes turned into underscores. Options with only a short flag are not read.
++   *
++   * @example
++   * program.envPrefix('MYAPP'); // --dry-run reads MYAPP_DRY_RUN
++   *
++   * @param {string} prefix
++   * @return {Command} `this` command for chaining
++   */
++  envPrefix(prefix) {
++    this._envPrefix = prefix;
++    this.options.forEach((option) => this._applyEnvPrefix(option));
++    return this;
++  }
++
++  /**
++   * @param {Option} option
++   * @private
++   */
++  _applyEnvPrefix(option) {
++    if (this._envPrefix === undefined) return;
++    if (option.envVar !== undefined && !option._envVarFromPrefix) return;
++    if (!option.long) return;
++    option.envVar = `${this._envPrefix}_${option.long
++      .replace(/^--/, '')
++      .replace(/-/g, '_')
++      .toUpperCase()}`;
++    option._envVarFromPrefix = true;
++  }
++
+   /**
+    * Internal implementation shared by .option() and .requiredOption()
+    *
+diff --git a/lib/option.js b/lib/option.js
+index ff8886a..bcfa26f 100644
+--- a/lib/option.js
++++ b/lib/option.js
+@@ -28,6 +28,7 @@ export class Option {
+     this.defaultValueDescription = undefined;
+     this.presetArg = undefined;
+     this.envVar = undefined;
++    this._envVarFromPrefix = false;
+     this.parseArg = undefined;
+     this.hidden = false;
+     this.argChoices = undefined;
+@@ -119,6 +120,7 @@ export class Option {
+ 
+   env(name) {
+     this.envVar = name;
++    this._envVarFromPrefix = false;
+     return this;
+   }
+ 
+diff --git a/tests/command.envPrefix.test.js b/tests/command.envPrefix.test.js
+new file mode 100644
+index 0000000..c9d8cec
+--- /dev/null
++++ b/tests/command.envPrefix.test.js
+@@ -0,0 +1,74 @@
++import { test, afterEach } from 'node:test';
++import assert from 'node:assert';
++import { Command, Option, InvalidArgumentError } from '../index.js';
++
++afterEach(() => {
++  for (const k of Object.keys(process.env)) {
++    if (k.startsWith('MYAPP_') || k.startsWith('OTHER_')) delete process.env[k];
++  }
++});
++
++test('envPrefix returns the command', () => {
++  const p = new Command();
++  assert.strictEqual(p.envPrefix('MYAPP'), p);
++});
++
++test('boolean and value options read from prefixed env, before and after', () => {
++  process.env.MYAPP_DRY_RUN = '';
++  process.env.MYAPP_PORT = '80';
++  process.env.MYAPP_LATE_ONE = 'x';
++  const p = new Command()
++    .option('--port <n>')
++    .option('--dry-run')
++    .envPrefix('MYAPP')
++    .option('--late-one <v>');
++  p.parse([], { from: 'user' });
++  assert.strictEqual(p.opts().dryRun, true);
++  assert.strictEqual(p.opts().port, '80');
++  assert.strictEqual(p.opts().lateOne, 'x');
++});
++
++test('cli beats env, env beats default', () => {
++  process.env.MYAPP_PORT = '80';
++  const p = new Command().envPrefix('MYAPP').option('--port <n>', 'd', '1');
++  p.parse([], { from: 'user' });
++  assert.strictEqual(p.opts().port, '80');
++  const q = new Command().envPrefix('MYAPP').option('--port <n>', 'd', '1');
++  q.parse(['--port', '9'], { from: 'user' });
++  assert.strictEqual(q.opts().port, '9');
++});
++
++test('own env() is kept; short-only option is not read', () => {
++  process.env.MYAPP_PORT = 'prefixed';
++  process.env.OTHER_P = 'own';
++  process.env.MYAPP_Q = 'short';
++  const p = new Command()
++    .addOption(new Option('--port <n>').env('OTHER_P'))
++    .option('-q <v>')
++    .envPrefix('MYAPP');
++  p.parse([], { from: 'user' });
++  assert.strictEqual(p.opts().port, 'own');
++  assert.strictEqual(p.opts().q, undefined);
++});
++
++test('help shows prefixed variable, own variable keeps its own', () => {
++  const p = new Command()
++    .option('--dry-run', 'dry')
++    .addOption(new Option('--port <n>').env('OTHER_P'))
++    .option('-q <v>')
++    .envPrefix('MYAPP');
++  const h = p.helpInformation();
++  assert.match(h, /\(env: MYAPP_DRY_RUN\)/);
++  assert.match(h, /\(env: OTHER_P\)/);
++  assert.doesNotMatch(h, /MYAPP_Q/);
++});
++
++test('invalid env value error names the variable', () => {
++  process.env.MYAPP_PORT = 'abc';
++  const p = new Command().exitOverride().configureOutput({ writeErr() {} });
++  p.envPrefix('MYAPP').option('--port <n>', '', (v) => {
++    if (v === 'abc') throw new InvalidArgumentError('bad');
++    return v;
++  });
++  assert.throws(() => p.parse([], { from: 'user' }), /MYAPP_PORT/);
++});
+diff --git a/typings/index.d.ts b/typings/index.d.ts
+index 1b33aaa..f8428a3 100644
+--- a/typings/index.d.ts
++++ b/typings/index.d.ts
+@@ -704,6 +704,12 @@ export class Command {
+    */
+   addOption(option: Option): this;
+ 
++  /**
++   * Read options that have a long flag and no `.env()` of their own from
++   * environment variables named `<prefix>_<LONG_NAME>`, e.g. `--dry-run` reads `MYAPP_DRY_RUN`.
++   */
++  envPrefix(prefix: string): this;
++
+   /**
+    * Whether to store option values as properties on command object,
+    * or store separately (specify false). In both cases the option values can be accessed using .opts().

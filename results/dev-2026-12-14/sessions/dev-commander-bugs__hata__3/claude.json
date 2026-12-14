@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 10263,
+ "stop_reason": "end_turn",
+ "session_id": "e87f30fe-5881-42d0-8deb-f9c0678df5d7",
+ "total_cost_usd": 0.0945612,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 15929,
+  "cache_read_input_tokens": 175412,
+  "output_tokens": 1328,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15929,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 250,
+    "cache_read_input_tokens": 34031,
+    "cache_creation_input_tokens": 407,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 407
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 1328,
+   "cacheReadInputTokens": 175412,
+   "cacheCreationInputTokens": 15929,
+   "webSearchRequests": 0,
+   "costUSD": 0.0945612,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15929,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "All tests now pass (1430 pass, 0 fail). There were three causes, all fixed under `lib/`:\n\n1. **`lib/argument.js`**: `humanReadableArgName` dropped the `...` for variadic arguments, so usage showed `[args]` instead of `[args...]`. It now appends it.\n2. **`lib/help.js`**: `padWidth` left out `longestArgumentTermLength`, so argument terms didn't count toward the column width. I added it.\n3. **`lib/option.js`**: `camelcase` didn't uppercase the first letter of each word after the first, so `--word-word` became `wordword`. It now uppercases it. This also cleared the `-no-` regression and the `requiredOption` failures, which came from the same function.",
+ "ttft_ms": 1326,
+ "type": "result",
+ "duration_ms": 18017,
+ "uuid": "5576f881-f91f-479b-9fbf-c65097d7bd26",
+ "ttft_stream_ms": 763,
+ "time_to_request_ms": 199,
+ "first_content_frame_ms": 763,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

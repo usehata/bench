@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 35068,
+ "stop_reason": "end_turn",
+ "session_id": "b5f27320-473e-472f-aab8-de9b97262bb3",
+ "total_cost_usd": 0.1530799,
+ "usage": {
+  "input_tokens": 18,
+  "cache_creation_input_tokens": 18936,
+  "cache_read_input_tokens": 260599,
+  "output_tokens": 5124,
+  "output_tokens_details": {
+   "thinking_tokens": 707
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18936,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 501,
+    "cache_read_input_tokens": 34576,
+    "cache_creation_input_tokens": 383,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 383
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 18,
+   "outputTokens": 5124,
+   "cacheReadInputTokens": 260599,
+   "cacheCreationInputTokens": 18936,
+   "webSearchRequests": 0,
+   "costUSD": 0.1530799,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 707,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 18936,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 13,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`Command.envPrefix(prefix)` is added, and the full suite passes (1434 tests, 0 failures), including 4 new ones in `tests/command.envPrefix.test.js`. I couldn't run the TypeScript check or the linter: `tsc` isn't installed and ESLint is missing the `globals` package.\n\n- **Prefix handling:** `envPrefix` stores the prefix and sets each option's `envVar` to `PREFIX_LONG_NAME`. It does this for options already on the command and for ones added afterwards.\n- **Skipped options:** An option with its own `.env()` keeps that variable, and a short-flag-only option is skipped.\n- **Existing env code:** Commander's existing env code reads `option.envVar`, so precedence, boolean handling and the `(env: MYAPP_DRY_RUN)` help text work as they do for `.env()`.\n- **Listener change:** I had to make the env listener register for every option. Before, it only registered when `envVar` was set at the moment the option was added, which would have missed options added before `envPrefix`.\n- **Re-calling `envPrefix`:** Calling it again with a new prefix updates the variables it set earlier. It leaves alone any set with `.env()`.\n- **Typings:** I added the declaration to `typings/index.d.ts`.\n\nI didn't make subcommands inherit the prefix, since you only asked for it on the command it's called on.\n\nThe change is in `lib/command.js` (plus small edits in `lib/option.js` and the typings).",
+ "ttft_ms": 1484,
+ "type": "result",
+ "duration_ms": 48149,
+ "uuid": "461c0920-7191-4912-8d2a-bc34bc1ba3c3",
+ "ttft_stream_ms": 970,
+ "time_to_request_ms": 216,
+ "first_content_frame_ms": 971,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

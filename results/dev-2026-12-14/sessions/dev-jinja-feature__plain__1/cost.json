@@ -1,0 +1,117 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/e75bc4ab-0e8a-409b-bb62-7438e1032130.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 32160,
+ "input": 8,
+ "cache_write": 16135,
+ "cache_read": 96527,
+ "output": 3574,
+ "price": 59801.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 18023,
+   "price": 28585.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 4617,
+   "price": 14765.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7135.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3223.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 1874,
+   "price": 3044.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 291,
+   "price": 1005.0
+  },
+  {
+   "what": "Grep",
+   "calls": 1,
+   "tokens": 353,
+   "price": 869.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 117,
+   "price": 565.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 293,
+   "price": 466.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 144.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; sed -n 1,40p src/jinja2/filters.py; sed -n …",
+   "tokens": 1658,
+   "sent": 2,
+   "price": 2401.0
+  },
+  {
+   "what": "Read",
+   "about": "src/jinja2/filters.py",
+   "tokens": 1052,
+   "sent": 2,
+   "price": 1524.0
+  },
+  {
+   "what": "Read",
+   "about": "src/jinja2/tests.py",
+   "tokens": 729,
+   "sent": 2,
+   "price": 1057.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; head -20 CHANGES.rst; git log -1 --format=%…",
+   "tokens": 305,
+   "sent": 3,
+   "price": 463.0
+  },
+  {
+   "what": "Grep",
+   "about": "def (do_sum|sync_do_sum|do_min|test_in|test_eq)\\b|^FILTERS|^TESTS|\"sum…",
+   "tokens": 257,
+   "sent": 3,
+   "price": 390.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; python3 - <<'EOF'",
+   "tokens": 271,
+   "sent": 1,
+   "price": 375.0
+  }
+ ]
+}

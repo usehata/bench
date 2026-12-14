@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 3886,
+ "stop_reason": "end_turn",
+ "session_id": "b72ef274-ef82-4b60-8748-702f00ac94d9",
+ "total_cost_usd": 0.049881800000000004,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 9750,
+  "cache_read_input_tokens": 65898,
+  "output_tokens": 428,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 9750,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 159,
+    "cache_read_input_tokens": 25253,
+    "cache_creation_input_tokens": 520,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 520
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 428,
+   "cacheReadInputTokens": 65898,
+   "cacheCreationInputTokens": 9750,
+   "webSearchRequests": 0,
+   "costUSD": 0.049881800000000004,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 9750,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 3,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The command-line value wins. The method that decides it is `Command._parseOptionsEnv()` in `lib/command.js:1978`.\n\nIt is called at `lib/command.js:1564`, after the command line has been parsed. For each option with an `envVar` that is set in `process.env`, it applies the env value only if the option has no value yet, or its value source is `default`, `config` or `env`. If the source is `cli` (or client code), it skips the option, so the env var never overwrites what the user typed.",
+ "ttft_ms": 1307,
+ "type": "result",
+ "duration_ms": 4140,
+ "uuid": "048e14a5-3db2-4683-8e98-e2bc5729c6ff",
+ "ttft_stream_ms": 637,
+ "time_to_request_ms": 215,
+ "first_content_frame_ms": 637,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

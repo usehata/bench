@@ -1,0 +1,39 @@
+{
+ "started": "2026-12-14 17:25:34 +0200",
+ "command": "./run.py --model claude-sonnet-5-5 --binary /Users/USER/CodeProjects/matsur-code/build/Hata.app/Contents/MacOS/hata --socket /Users/USER/.cache/hata-bench/web-profile/tools.sock --tasks tasks-dev.json --ways plain,hata --runs 3 --into /Users/USER/.cache/hata-bench/results/dev-2026-12-14",
+ "model": "claude-sonnet-5-5",
+ "claude_code": "2.1.346 (Claude Code)",
+ "bench_commit": "072ddcbd86ad1545f24e673494c60593fd90b9fa",
+ "bench_uncommitted": [
+  "tasks-dev.json"
+ ],
+ "hata_version": "Hata 0.1.0",
+ "hata_commit": "",
+ "hata_uncommitted": [],
+ "hata_binary_sha256": "75dc17cd97974fb781da738f20a1ce028e976697f54a8780e01eb320caca3730",
+ "playwright_mcp": "@playwright/mcp@0.0.87",
+ "aside_cli": "2.26.1210.2014",
+ "orca_cli": "1.4.308",
+ "node": "v22.22.2",
+ "python": "3.10.8",
+ "macos": "27.0.1",
+ "machine": "Apple M2 Pro",
+ "tasks_file": "tasks-dev.json",
+ "tasks_sha256": "1023ebc67affe0c3a1b07c1009ffe16a2742c3217e48def0ec081b72aba3cc3e",
+ "tasks": [
+  "dev-commander-suggest",
+  "dev-commander-bugs",
+  "dev-commander-feature",
+  "dev-commander-ask",
+  "dev-jinja-bugs",
+  "dev-jinja-feature",
+  "dev-jinja-truncate",
+  "dev-jinja-ask"
+ ],
+ "ways": [
+  "plain",
+  "hata"
+ ],
+ "runs": 3,
+ "price_unit": "one fresh input token; a cache write costs 1.25 (kept 5 minutes) or 2 (an hour), a cache read 0.1, an output token 5"
+}

@@ -1,0 +1,38 @@
+diff --git a/lib/argument.js b/lib/argument.js
+index de666a4..6da521d 100644
+--- a/lib/argument.js
++++ b/lib/argument.js
+@@ -141,7 +141,7 @@ export class Argument {
+  */
+ 
+ export function humanReadableArgName(arg) {
+-  const nameOutput = arg.name();
++  const nameOutput = arg.name() + (arg.variadic === true ? '...' : '');
+ 
+   return arg.required ? '<' + nameOutput + '>' : '[' + nameOutput + ']';
+ }
+diff --git a/lib/help.js b/lib/help.js
+index d67d300..52dbe13 100644
+--- a/lib/help.js
++++ b/lib/help.js
+@@ -623,6 +623,7 @@ export class Help {
+   padWidth(cmd, helper) {
+     return Math.max(
+       helper.longestOptionTermLength(cmd, helper),
++      helper.longestArgumentTermLength(cmd, helper),
+       helper.longestGlobalOptionTermLength(cmd, helper),
+       helper.longestSubcommandTermLength(cmd, helper),
+     );
+diff --git a/lib/option.js b/lib/option.js
+index a445df8..ff8886a 100644
+--- a/lib/option.js
++++ b/lib/option.js
+@@ -315,7 +315,7 @@ export class DualOptions {
+ 
+ function camelcase(str) {
+   return str.split('-').reduce((str, word) => {
+-    return str + word[0] + word.slice(1);
++    return str + word[0].toUpperCase() + word.slice(1);
+   });
+ }
+ 

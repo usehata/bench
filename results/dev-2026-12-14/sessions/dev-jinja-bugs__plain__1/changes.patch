@@ -1,0 +1,52 @@
+diff --git a/src/jinja2/filters.py b/src/jinja2/filters.py
+index e150139..2bcba4f 100644
+--- a/src/jinja2/filters.py
++++ b/src/jinja2/filters.py
+@@ -1140,7 +1140,7 @@ def do_batch(
+ 
+     if tmp:
+         if fill_with is not None and len(tmp) < linecount:
+-            tmp += [fill_with] * (linecount - len(tmp) - 1)
++            tmp += [fill_with] * (linecount - len(tmp))
+ 
+         yield tmp
+ 
+diff --git a/src/jinja2/loaders.py b/src/jinja2/loaders.py
+index e11efa1..3913ee5 100644
+--- a/src/jinja2/loaders.py
++++ b/src/jinja2/loaders.py
+@@ -34,7 +34,7 @@ def split_template_path(template: str) -> t.List[str]:
+             or piece == os.path.pardir
+         ):
+             raise TemplateNotFound(template)
+-        elif piece:
++        elif piece and piece != ".":
+             pieces.append(piece)
+     return pieces
+ 
+diff --git a/src/jinja2/runtime.py b/src/jinja2/runtime.py
+index 09dc2a9..09119e2 100644
+--- a/src/jinja2/runtime.py
++++ b/src/jinja2/runtime.py
+@@ -477,7 +477,7 @@ class LoopContext:
+ 
+         Requires calculating :attr:`length`.
+         """
+-        return self.length - self.index
++        return self.length - self.index0
+ 
+     @property
+     def first(self) -> bool:
+diff --git a/src/jinja2/utils.py b/src/jinja2/utils.py
+index ab534e0..290a656 100644
+--- a/src/jinja2/utils.py
++++ b/src/jinja2/utils.py
+@@ -534,7 +534,7 @@ class LRUCache:
+         with self._wlock:
+             if key in self._mapping:
+                 self._remove(key)
+-            elif len(self._mapping) > self.capacity:
++            elif len(self._mapping) >= self.capacity:
+                 del self._mapping[self._popleft()]
+ 
+             self._append(key)

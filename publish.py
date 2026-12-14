@@ -56,8 +56,13 @@ def cleaned(value, ids):
 def clean_file(path, ids):
     text = path.read_text(errors="replace")
     if path.suffix == ".jsonl":
-        rows = [json.loads(line) for line in text.splitlines() if line.strip()]
-        new = "\n".join(json.dumps(cleaned(row, ids), ensure_ascii=False) for row in rows) + "\n"
+        def one(line):
+            # A line the log wrote that is not quite JSON (an escape it does not know) is cleaned as text
+            try:
+                return json.dumps(cleaned(json.loads(line), ids), ensure_ascii=False)
+            except ValueError:
+                return cleaned(line, ids)
+        new = "\n".join(one(line) for line in text.splitlines() if line.strip()) + "\n"
     elif path.suffix == ".json":
         new = json.dumps(cleaned(json.loads(text), ids), indent=1, ensure_ascii=False) + "\n"
     else:
@@ -94,7 +99,12 @@ def answer_text(content):
 
 def page(folder, row, task):
     """The session as a page: what it was asked, every step it took, what it answered, what the check said"""
-    rows = [json.loads(line) for line in (folder / "transcript.jsonl").read_text().splitlines() if line.strip()]
+    rows = []
+    for line in (folder / "transcript.jsonl").read_text().splitlines():
+        try:
+            rows.append(json.loads(line))
+        except ValueError:
+            pass  # a line the log wrote that is not quite JSON is kept in the file, not shown on the page
     way = NAMES.get(row["way"], row["way"])
     out = [f"# `{row['task']}` {way}, run {row['run']}", "",
            f"**{'Done' if row['passed'] else 'Not done'}** · ${row['dollars']:.3f} as Claude Code reports it · "

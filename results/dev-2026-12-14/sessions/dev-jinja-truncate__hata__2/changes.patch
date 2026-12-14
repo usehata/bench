@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/filters.py b/src/jinja2/filters.py
+index 2eb81b2..2bcba4f 100644
+--- a/src/jinja2/filters.py
++++ b/src/jinja2/filters.py
+@@ -914,7 +914,7 @@ def do_truncate(
+     if killwords:
+         return s[: length - len(end)] + end
+ 
+-    result = s[:length].rsplit(" ", 1)[0]
++    result = s[: length - len(end)].rsplit(" ", 1)[0]
+     return result + end
+ 
+ 
