@@ -1,0 +1,128 @@
+/* The list of orders and what stands in its cells. */
+.orders {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.orders th,
+.orders td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  /* A name with no spaces in it breaks where it must, and never widens the table */
+  overflow-wrap: anywhere;
+}
+
+.orders thead th {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.orders th:first-child {
+  width: 76px;
+}
+
+.orders th:nth-child(4) {
+  width: 108px;
+}
+
+.orders th:last-child,
+.orders td:last-child {
+  width: 104px;
+  text-align: right;
+}
+
+.orders tbody tr {
+  cursor: pointer;
+}
+
+.orders tbody tr:nth-child(even) {
+  background: var(--row-alt);
+}
+
+.orders tbody tr[aria-selected="true"] {
+  background: var(--row-chosen);
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.badge-shipped {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.badge-cancelled {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.empty {
+  padding: 24px;
+  margin: 0;
+  text-align: center;
+}
+
+.details .who,
+.details .meta {
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.items {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.items li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.item-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 12px;
+}
+
+.moves {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 720px) {
+  .orders thead {
+    display: none;
+  }
+
+  .orders th:nth-child(4),
+  .orders th:first-child {
+    width: auto;
+  }
+
+  .orders .cell-items {
+    display: none;
+  }
+}

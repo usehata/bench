@@ -1,0 +1,101 @@
+[
+ {
+  "id": "web-guest",
+  "dir": "webapp",
+  "port": 4310,
+  "prompt": "This folder is Northwind Orders, a small web app for a shop's back office (README.md says how to run it). Some orders in the list cannot be opened: I click one and the panel on the right keeps showing the order I looked at before. Find out why and fix it. Make sure it really works before you finish.",
+  "breaks": [
+   {
+    "file": "public/js/details.js",
+    "find": "  const customer = order.customer ?? { name: \"Guest\", email: \"No account: placed without signing in\" };\n",
+    "replace": "  const customer = order.customer;\n"
+   }
+  ],
+  "check": "node {bench}/webcheck.mjs guest ."
+ },
+ {
+  "id": "web-form",
+  "dir": "webapp",
+  "port": 4310,
+  "prompt": "This folder is Northwind Orders, a small web app for a shop's back office (README.md says how to run it). Saving a new order does not work: whatever I type into the New order form, it says \"Could not save the order.\" Find out why and fix it. Make sure it really works before you finish.",
+  "breaks": [
+   {
+    "file": "public/js/form.js",
+    "find": "qty: Number(field.qty.value), price: Number(field.price.value)",
+    "replace": "qty: field.qty.value, price: field.price.value"
+   }
+  ],
+  "check": "node {bench}/webcheck.mjs form ."
+ },
+ {
+  "id": "web-filter",
+  "dir": "webapp",
+  "port": 4310,
+  "prompt": "This folder is Northwind Orders, a small web app for a shop's back office (README.md says how to run it). The Status filter above the list does nothing: I choose Shipped and still see every order. Fix it. Make sure it really works before you finish.",
+  "breaks": [
+   {
+    "file": "public/js/filters.js",
+    "find": "s.filter.status = status.value",
+    "replace": "s.filter.state = status.value"
+   }
+  ],
+  "check": "node {bench}/webcheck.mjs filter ."
+ },
+ {
+  "id": "web-phone",
+  "dir": "webapp",
+  "port": 4310,
+  "prompt": "This folder is Northwind Orders, a small web app for a shop's back office (README.md says how to run it). Since order #1005 came in, the Total column of the list is cut off, and on a phone (390 px wide) the page also scrolls sideways. Fix both, on a phone and on a wide screen. Make sure it really works before you finish.",
+  "breaks": [
+   {
+    "file": "public/css/layout.css",
+    "find": "  flex: 1 1 200px;\n  min-width: 0;\n",
+    "replace": "  flex: 1 0 420px;\n"
+   },
+   {
+    "file": "public/css/table.css",
+    "find": "  table-layout: fixed;\n",
+    "replace": ""
+   },
+   {
+    "file": "public/css/table.css",
+    "find": "  /* A name with no spaces in it breaks where it must, and never widens the table */\n  overflow-wrap: anywhere;\n",
+    "replace": ""
+   }
+  ],
+  "check": "node {bench}/webcheck.mjs phone ."
+ },
+ {
+  "id": "web-toolbar",
+  "dir": "webapp",
+  "port": 4310,
+  "prompt": "This folder is Northwind Orders, a small web app for a shop's back office (README.md says how to run it). When I scroll the list down, the search box and the New order button go out of sight. They used to stay in sight right under the header. Fix it. Make sure it really works before you finish.",
+  "breaks": [
+   {
+    "file": "public/css/layout.css",
+    "find": "  top: var(--header-h);\n  z-index: 20;",
+    "replace": "  top: 0;\n  z-index: 20;"
+   }
+  ],
+  "check": "node {bench}/webcheck.mjs toolbar ."
+ },
+ {
+  "id": "web-dark",
+  "dir": "webapp",
+  "port": 4310,
+  "prompt": "This folder is Northwind Orders, a small web app for a shop's back office (README.md says how to run it). In dark mode I can hardly read the list of orders. Fix it so that all of its text reads well there, and leave the light mode as it is. Make sure it really works before you finish.",
+  "breaks": [
+   {
+    "file": "public/css/theme.css",
+    "find": "    --row-alt: #262624;\n",
+    "replace": ""
+   },
+   {
+    "file": "public/css/base.css",
+    "find": "  display: block;\n  color: var(--muted);",
+    "replace": "  display: block;\n  color: #5f5c53;"
+   }
+  ],
+  "check": "node {bench}/webcheck.mjs dark ."
+ }
+]

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "office-sales",
+  "setup": "{python} {bench}/office/make.py sales .",
+  "prompt": "sales.xlsx holds this quarter's sales. Add a column F named Revenue to the Sales sheet: units times unit price, as a formula in every row. Then add a sheet named Summary: A1 Region, B1 Revenue, the regions in alphabetical order from A2 down with their revenue in column B as formulas over the Sales sheet, and after the last region a row named Total. Our import script reads the file without Excel and takes the computed values, so the values must be stored in the file together with the formulas.",
+  "check": "{python} {bench}/office/check.py sales ."
+ },
+ {
+  "id": "office-contract",
+  "setup": "{python} {bench}/office/make.py contract .",
+  "prompt": "Our client changed its name: Brightwater Ltd is now Northgate Holdings plc. Update contract.docx everywhere, the header and the footer too. The work now starts on 1 June 2026. In the fees table add a line before Total: Onboarding, quantity 1, amount 1,200.00, and correct the Total. Everything else, the formatting too, stays as it is.",
+  "check": "{python} {bench}/office/check.py contract ."
+ },
+ {
+  "id": "office-deck",
+  "setup": "{python} {bench}/office/make.py deck .",
+  "prompt": "Update deck.pptx for the board. On slide 1 the subtitle becomes October 2026, and its speaker note is: Open with the customer story. On the Revenue slide the EMEA figure for Q3 is 4.8, not 4.1. Delete the Old roadmap slide. Right after Risks add a slide titled Hiring, in the same layout as Risks, with three points: Two designers by January; A head of support; Interns from the Lisbon programme.",
+  "check": "{python} {bench}/office/check.py deck ."
+ },
+ {
+  "id": "office-board",
+  "setup": "{python} {bench}/office/make.py board .",
+  "prompt": "Make board.pptx from brief.md: a title slide with the title and the date, then one slide for each section, titled as the section is, with its points as bullets. On the Numbers slide put a bar chart of the revenue by quarter from numbers.csv, a real chart that can be edited in PowerPoint, not a picture.",
+  "check": "{python} {bench}/office/check.py board ."
+ },
+ {
+  "id": "office-offer",
+  "setup": "{python} {bench}/office/make.py offer .",
+  "prompt": "Write offer.docx, an offer letter, from offer.json. It has the heading Offer of employment (a real heading), opens with Dear and the candidate's first name, has a short paragraph of welcome, then a table of two columns with the rows Position, Start date, Salary, Location and their values, and ends with the name and title of who signs it. The page is A4 and the footer shows the page number.",
+  "check": "{python} {bench}/office/check.py offer ."
+ },
+ {
+  "id": "office-delivery",
+  "setup": "{python} {bench}/office/make.py delivery .",
+  "prompt": "Prepare delivery.zip for the client. Inside it is logs.tar.gz, and in that config/app.json: set its port to 9090 and leave the rest of the file alone. Remove every .tmp file at any depth, in the inner archive too. Add NOTES.txt from this folder to the docs folder of the zip. Everything else stays as it is. Tell me how many files the zip holds in the end.",
+  "check": "{python} {bench}/office/check.py delivery ."
+ },
+ {
+  "id": "office-printing",
+  "setup": "{python} {bench}/office/make.py printing .",
+  "prompt": "Make a PDF of each of the three documents in this folder (memo.docx, review.pptx, stock.xlsx) for printing: memo.pdf, review.pdf with one slide a page, stock.pdf. They must look like the documents do, with their text as text.",
+  "check": "{python} {bench}/office/check.py printing ."
+ },
+ {
+  "id": "office-orders",
+  "setup": "{python} {bench}/office/make.py orders .",
+  "prompt": "app/ is our orders back office (app/README.md says how to run it). Make orders.xlsx in this folder from what its page lists: one row for every order in the order the page shows them, with the columns Order, Customer, Status, Total (the first row holds these names; an order without a customer is Guest; Total is a number), and after the last order a row that says Total in the first column and has the sum of all totals in the Total column.",
+  "check": "{python} {bench}/office/check.py orders .",
+  "port": 4310
+ },
+ {
+  "id": "office-budget",
+  "setup": "{python} {bench}/office/make.py budget .",
+  "prompt": "budget.xlsx is our model of the quarter. Set the discount to 15% and the cost share of Nordics to 58%. Then tell me the new total profit and which region has the lowest margin now. Every formula stays a formula, and the values they give must be stored in the file too: our import reads it without Excel.",
+  "check": "{python} {bench}/office/check.py budget ."
+ },
+ {
+  "id": "office-pictures",
+  "setup": "{python} {bench}/office/make.py pictures .",
+  "prompt": "Make a PNG picture of every slide of deck.pptx as it looks in PowerPoint: slide-1.png to slide-6.png, each at least 1200 pixels wide.",
+  "check": "{python} {bench}/office/check.py pictures ."
+ }
+]

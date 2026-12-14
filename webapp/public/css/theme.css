@@ -1,0 +1,31 @@
+/* The colours of the page, light and dark. Everything else takes its colours from here. */
+:root {
+  color-scheme: light dark;
+  --page: #f6f5f1;
+  --surface: #ffffff;
+  --row-alt: #f1efe8;
+  --row-chosen: #e2ecff;
+  --line: #d9d6cc;
+  --text: #1d1c19;
+  --muted: #5f5c53;
+  --accent: #1f4fd8;
+  --on-accent: #ffffff;
+  --danger: #b3261e;
+  --header-h: 56px;
+  --toolbar-h: 64px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #151515;
+    --surface: #1f1f1e;
+    --row-alt: #262624;
+    --row-chosen: #1e2c4d;
+    --line: #3a3936;
+    --text: #ecebe6;
+    --muted: #a9a69b;
+    --accent: #8fb0ff;
+    --on-accent: #10203f;
+    --danger: #ffb4ab;
+  }
+}

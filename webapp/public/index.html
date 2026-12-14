@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northwind Orders</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/table.css" />
+    <link rel="stylesheet" href="css/form.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Northwind <span>Orders</span></a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="/" aria-current="page">Orders</a>
+        <a href="#customers">Customers</a>
+        <a href="#reports">Reports</a>
+      </nav>
+    </header>
+
+    <section class="toolbar" aria-label="Find and add">
+      <label class="field field-search">
+        <span>Search</span>
+        <input id="search" type="search" placeholder="Customer or product" autocomplete="off" />
+      </label>
+      <label class="field">
+        <span>Status</span>
+        <select id="status-filter">
+          <option value="">All</option>
+          <option value="pending">Pending</option>
+          <option value="paid">Paid</option>
+          <option value="shipped">Shipped</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+      </label>
+      <button id="new-order" class="button primary" type="button">New order</button>
+    </section>
+
+    <main class="board">
+      <section class="list" aria-label="Orders">
+        <table class="orders">
+          <thead>
+            <tr>
+              <th scope="col">Order</th>
+              <th scope="col">Customer</th>
+              <th scope="col">Items</th>
+              <th scope="col">Status</th>
+              <th scope="col" class="num">Total</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p id="empty" class="empty" hidden>No orders match.</p>
+      </section>
+
+      <aside id="details" class="details" aria-live="polite">
+        <p class="hint">Choose an order to see what is in it.</p>
+      </aside>
+    </main>
+
+    <footer class="summary" id="summary" aria-live="polite"></footer>
+
+    <dialog id="order-dialog" class="dialog">
+      <form id="order-form" method="dialog" novalidate>
+        <h2>New order</h2>
+        <label class="field"><span>Customer name</span><input name="name" required /></label>
+        <label class="field"><span>Email</span><input name="email" type="email" required /></label>
+        <label class="field"><span>Product</span><input name="product" required /></label>
+        <div class="pair">
+          <label class="field"><span>Quantity</span><input name="qty" type="number" min="1" step="1" value="1" required /></label>
+          <label class="field"><span>Price</span><input name="price" type="number" min="0" step="0.01" required /></label>
+        </div>
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <div class="actions">
+          <button class="button" type="button" id="cancel-order">Cancel</button>
+          <button class="button primary" type="submit" id="save-order">Save order</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

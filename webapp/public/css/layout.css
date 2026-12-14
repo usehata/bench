@@ -1,0 +1,120 @@
+/* Where things stand: the header, the toolbar under it, the list with the details beside it. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 0 20px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+.site-nav {
+  display: flex;
+  gap: 16px;
+}
+
+.site-nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Stays in sight under the header while the list scrolls */
+.toolbar {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 20;
+  min-height: var(--toolbar-h);
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  padding: 10px 20px;
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+}
+
+.toolbar .field-search {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+  gap: 20px;
+  align-items: start;
+  padding: 20px;
+}
+
+.list {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.details {
+  position: sticky;
+  top: calc(var(--header-h) + var(--toolbar-h) + 20px);
+  min-width: 0;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 20px 24px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .site-nav a:not([aria-current]) {
+    display: none;
+  }
+
+  .toolbar {
+    flex-wrap: wrap;
+    padding: 10px 12px;
+  }
+
+  .board {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px;
+  }
+
+  .details {
+    position: static;
+  }
+
+  .summary {
+    margin: 0 12px 16px;
+  }
+}

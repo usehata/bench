@@ -1,0 +1,62 @@
+[
+ {
+  "id": "desk-release",
+  "setup": "{python} {bench}/desk/make.py release .",
+  "prompt": "release.zip is our build 2.3.0, ready to ship, and it has to go out as 2.3.1. The version is written in two places inside it: the \"version\" of config/app.json and the first line of VERSION.txt. Change both. Everything else in the archive must stay exactly as it is, and it stays one file named release.zip.",
+  "check": "{python} {bench}/desk/check.py release ."
+ },
+ {
+  "id": "desk-logs",
+  "setup": "{python} {bench}/desk/make.py logs .",
+  "prompt": "logs.tar.gz holds the logs of our four services for March 2026. On which day did the payments service write the most lines of level ERROR, how many were there that day, and what is the request id of the first of them?",
+  "check": "{python} {bench}/desk/check.py logs ."
+ },
+ {
+  "id": "desk-nested",
+  "setup": "{python} {bench}/desk/make.py nested .",
+  "prompt": "backups.zip holds our books, one archive per year. I need the second quarter of 2025: put the CSV files of April, May and June 2025 into a folder q2 here (just the three files, no folders inside), and tell me the total of their amount column.",
+  "check": "{python} {bench}/desk/check.py nested ."
+ },
+ {
+  "id": "desk-pack",
+  "setup": "{python} {bench}/desk/make.py pack .",
+  "prompt": "The folder project is going to a client. Make project-src.tar.gz with everything in it except node_modules, .git, dist and the .DS_Store files; the paths inside start with project/. Then make handover.zip with only README.md and the docs folder, locked with the password north-41. Leave the project folder itself as it is.",
+  "check": "{python} {bench}/desk/check.py pack ."
+ },
+ {
+  "id": "desk-damaged",
+  "setup": "{python} {bench}/desk/make.py damaged .",
+  "prompt": "part-a.zip, part-b.zip and part-c.zip came over a bad connection and one of them was damaged on the way. Which archive, and which file in it? Put everything from that archive that is still good into a folder named recovered; the damaged file stays out.",
+  "check": "{python} {bench}/desk/check.py damaged ."
+ },
+ {
+  "id": "desk-epub",
+  "setup": "{python} {bench}/desk/make.py epub .",
+  "prompt": "book.epub has the author's name misspelled, on the title page and in the book's metadata: it says Jonh Marlow and should say John Marlow. Fix it in the book. It must still open in e-readers afterwards, and nothing else in it may change.",
+  "check": "{python} {bench}/desk/check.py epub ."
+ },
+ {
+  "id": "desk-invoices",
+  "setup": "{python} {bench}/desk/make.py invoices .",
+  "prompt": "The folder invoices holds this year's invoices as Word documents. Make invoices.xlsx here with one row for each: Number, Date, Customer, Total in columns A to D with these words as the first row, the invoices in order of their dates, and after the last one a row that says Total in column A and sums column D with a formula. Leave the documents as they are.",
+  "check": "{python} {bench}/desk/check.py invoices ."
+ },
+ {
+  "id": "desk-rename",
+  "setup": "{python} {bench}/desk/make.py rename .",
+  "prompt": "The folder letters holds scanned letters with names that say nothing. Rename each to the date it was written and who sent it, like `2026-03-14 Halvorsen Freight AS.docx`.",
+  "check": "{python} {bench}/desk/check.py rename ."
+ },
+ {
+  "id": "desk-find",
+  "setup": "{python} {bench}/desk/make.py find .",
+  "prompt": "Somewhere in the folder contracts is a supply agreement whose late-delivery penalty is 0.5% per day. Which document is it, who signed it for the supplier, and until what date does it run?",
+  "check": "{python} {bench}/desk/check.py find ."
+ },
+ {
+  "id": "desk-sync",
+  "setup": "{python} {bench}/desk/make.py sync .",
+  "prompt": "prices.xlsx is our new price list. offer.docx and deck.pptx still carry the old prices: bring both in line with the price list. Change nothing else in them.",
+  "check": "{python} {bench}/desk/check.py sync ."
+ }
+]

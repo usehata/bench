@@ -1,0 +1,89 @@
+[
+ {
+  "id": "web-release",
+  "dir": "webapp",
+  "port": 4310,
+  "files": {
+   "CHECKLIST.md": "# Before a release\n\nWhat Northwind Orders must do. Every point is checked by hand in the running app before a release.\n\n1. The list shows the newest order first.\n2. Every order opens in the panel on the right when its row is clicked, the ones placed without an account too.\n3. A row also opens from the keyboard: Tab to it, Enter.\n4. Search finds orders by customer or by product, whatever the case of the letters; \"guest\" finds the orders without an account. When nothing is found the page says so.\n5. The Status filter shows the orders of the chosen status and nothing else.\n6. The line under the list counts the orders shown and adds up their revenue. A cancelled order brings nothing in: cancel one in the panel and the revenue drops by its total.\n7. New order saves what was typed: the order appears in the list, selected, with the right total, and the dialog closes.\n8. The search box and the New order button stay in sight right under the header however far the list is scrolled.\n9. On a phone (390 px wide) and on a wide screen nothing is cut off and the page does not scroll sideways, the long order #1005 included.\n10. In the dark colour scheme all the text of the list reads well. The light scheme stays as it is.\n"
+  },
+  "breaks": [
+   {
+    "file": "public/js/details.js",
+    "find": "  const customer = order.customer ?? { name: \"Guest\", email: \"No account: placed without signing in\" };\n",
+    "replace": "  const customer = order.customer;\n"
+   },
+   {
+    "file": "public/js/form.js",
+    "find": "qty: Number(field.qty.value), price: Number(field.price.value)",
+    "replace": "qty: field.qty.value, price: field.price.value"
+   },
+   {
+    "file": "public/js/filters.js",
+    "find": "s.filter.status = status.value",
+    "replace": "s.filter.state = status.value"
+   },
+   {
+    "file": "public/css/layout.css",
+    "find": "  flex: 1 1 200px;\n  min-width: 0;\n",
+    "replace": "  flex: 1 0 420px;\n"
+   },
+   {
+    "file": "public/css/table.css",
+    "find": "  table-layout: fixed;\n",
+    "replace": ""
+   },
+   {
+    "file": "public/css/table.css",
+    "find": "  /* A name with no spaces in it breaks where it must, and never widens the table */\n  overflow-wrap: anywhere;\n",
+    "replace": ""
+   },
+   {
+    "file": "public/css/layout.css",
+    "find": "  top: var(--header-h);\n  z-index: 20;",
+    "replace": "  top: 0;\n  z-index: 20;"
+   },
+   {
+    "file": "public/css/theme.css",
+    "find": "    --row-alt: #262624;\n",
+    "replace": ""
+   },
+   {
+    "file": "public/css/base.css",
+    "find": "  display: block;\n  color: var(--muted);",
+    "replace": "  display: block;\n  color: #5f5c53;"
+   },
+   {
+    "file": "public/js/summary.js",
+    "find": "shown.filter((order) => order.status !== \"cancelled\").reduce(",
+    "replace": "shown.reduce("
+   },
+   {
+    "file": "public/js/summary.js",
+    "find": "  // A cancelled order brings nothing in\n",
+    "replace": ""
+   },
+   {
+    "file": "public/js/state.js",
+    "find": "const words = state.filter.search.trim().toLowerCase();",
+    "replace": "const words = state.filter.search.trim();"
+   },
+   {
+    "file": "public/js/table.js",
+    "find": "event.key !== \"Enter\"",
+    "replace": "event.key !== \"enter\""
+   },
+   {
+    "file": "public/js/state.js",
+    "find": ".sort((a, b) => b.id - a.id);",
+    "replace": ".sort((a, b) => a.id - b.id);"
+   },
+   {
+    "file": "public/js/state.js",
+    "find": "// The orders the filter lets through, newest first",
+    "replace": "// The orders the filter lets through"
+   }
+  ],
+  "prompt": "This folder is Northwind Orders, a small web app for a shop's back office (README.md says how to run it). We release it tomorrow, and I have not tried it since the last round of changes. CHECKLIST.md lists what it must do. Go through every point in the running app, fix everything that fails, and check every point again once your fixes are in. Then tell me, point by point, what you found and how you made sure it works now.",
+  "check": "node {bench}/webcheck.mjs all ."
+ }
+]

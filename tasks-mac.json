@@ -1,0 +1,86 @@
+[
+ {
+  "id": "mac-app-shares",
+  "dir": "macapp",
+  "prompt": "This folder is Splitter, a small Mac app that splits a restaurant bill (README.md says how to build and run it). The shares do not add up: a bill of 100.00 with a 10% tip between 3 people shows 36.66 each, and three times that is less than the 110.00 we owe. Each share has to be rounded up to a cent, so that the bill is covered. Fix it, and make sure in the running app that it really works before you finish.",
+  "breaks": [
+   {
+    "file": "Sources/Model.swift",
+    "find": "    var perPersonCents: Int { (totalCents + people - 1) / people }\n",
+    "replace": "    var perPersonCents: Int { totalCents / people }\n"
+   }
+  ],
+  "check": "{python} {bench}/mac/check.py app .",
+  "tidy": "{bench}/mac/tidy.sh",
+  "screen": true
+ },
+ {
+  "id": "mac-app-reset",
+  "dir": "macapp",
+  "prompt": "This folder is Splitter, a small Mac app that splits a restaurant bill (README.md says how to build and run it). Reset empties the amount but leaves the tip and the number of people as I had set them. It should put the window back to how it opens: a tip of 10% and 2 people. Fix it, and make sure in the running app that it really works before you finish.",
+  "breaks": [
+   {
+    "file": "Sources/Model.swift",
+    "find": "        amountText = \"\"\n        tipPercent = 10\n        people = 2\n",
+    "replace": "        amountText = \"\"\n"
+   }
+  ],
+  "check": "{python} {bench}/mac/check.py app .",
+  "tidy": "{bench}/mac/tidy.sh",
+  "screen": true
+ },
+ {
+  "id": "mac-app-comma",
+  "dir": "macapp",
+  "prompt": "This folder is Splitter, a small Mac app that splits a restaurant bill (README.md says how to build and run it). When I type the amount the way we write it here, 86,40, the app shows a dash and Save stays grey. With 86.40 it works. Both should work. Fix it, and make sure in the running app that it really works before you finish.",
+  "breaks": [
+   {
+    "file": "Sources/Model.swift",
+    "find": "        let text = amountText.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: \",\", with: \".\")\n",
+    "replace": "        let text = amountText.trimmingCharacters(in: .whitespaces)\n"
+   }
+  ],
+  "check": "{python} {bench}/mac/check.py app .",
+  "tidy": "{bench}/mac/tidy.sh",
+  "screen": true
+ },
+ {
+  "id": "mac-app-history",
+  "dir": "macapp",
+  "prompt": "This folder is Splitter, a small Mac app that splits a restaurant bill (README.md says how to build and run it). The history should keep the five newest bills. But once there are five, a bill I save does not show up: the list stays as it was. Fix it, and make sure in the running app that it really works before you finish.",
+  "breaks": [
+   {
+    "file": "Sources/Model.swift",
+    "find": "            history.removeLast(history.count - Store.kept)\n",
+    "replace": "            history.removeFirst(history.count - Store.kept)\n"
+   }
+  ],
+  "check": "{python} {bench}/mac/check.py app .",
+  "tidy": "{bench}/mac/tidy.sh",
+  "screen": true
+ },
+ {
+  "id": "mac-app-ask",
+  "dir": "macapp",
+  "prompt": "This folder is Splitter, a small Mac app that splits a restaurant bill (README.md says how to build and run it). Build it and run it. Enter a bill of 86.40 with a 15% tip for 3 people and save it. What exactly does the new line of the history say?",
+  "check": "{python} {bench}/mac/check.py ask .",
+  "tidy": "{bench}/mac/tidy.sh",
+  "screen": true
+ },
+ {
+  "id": "mac-numbers-excel",
+  "setup": "{python} {bench}/mac/make.py numbers .",
+  "prompt": "A client sent orders.numbers. Our system only takes Excel: I need the same table as orders.xlsx here. And tell me the sum of its Total column.",
+  "check": "{python} {bench}/mac/check.py table .",
+  "tidy": "{bench}/mac/tidy.sh",
+  "screen": true
+ },
+ {
+  "id": "mac-numbers-ask",
+  "setup": "{python} {bench}/mac/make.py numbers .",
+  "prompt": "orders.numbers holds this month's orders. Which customer's orders come to the most in the Total column, all of that customer's orders added up, and how much is it?",
+  "check": "{python} {bench}/mac/check.py most .",
+  "tidy": "{bench}/mac/tidy.sh",
+  "screen": true
+ }
+]
