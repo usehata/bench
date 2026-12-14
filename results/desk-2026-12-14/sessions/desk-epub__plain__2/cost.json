@@ -1,0 +1,77 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/5293d6a2-e37c-4992-9ce7-bb7f8dc1b65c.jsonl",
+ "requests": 3,
+ "compactions": 0,
+ "context": 29193,
+ "input": 6,
+ "cache_write": 13168,
+ "cache_read": 66518,
+ "output": 1166,
+ "price": 38824.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17940,
+   "price": 22808.0
+  },
+  {
+   "what": "Bash",
+   "calls": 2,
+   "tokens": 4091,
+   "price": 6544.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5720.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2583.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 175,
+   "price": 587.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 135,
+   "price": 392.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 116.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 59,
+   "price": 75.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/scripts && cat > /tmp/scripts/fix.py <<'EOF'",
+   "tokens": 2625,
+   "sent": 1,
+   "price": 3034.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && unzip -lv book.epub && mkdir -p /tmp/ex1 && cd /tmp/ex1 && unzip -o -q /Users/USER…",
+   "tokens": 858,
+   "sent": 2,
+   "price": 1042.0
+  }
+ ]
+}

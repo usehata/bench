@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 9227,
+ "stop_reason": "end_turn",
+ "session_id": "8ec8ed70-3aa5-4690-9643-a467b409f024",
+ "total_cost_usd": 0.0944871,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 17452,
+  "cache_read_input_tokens": 90871,
+  "output_tokens": 1558,
+  "output_tokens_details": {
+   "thinking_tokens": 688
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17452,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 169,
+    "cache_read_input_tokens": 37214,
+    "cache_creation_input_tokens": 2150,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2150
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 1558,
+   "cacheReadInputTokens": 90871,
+   "cacheCreationInputTokens": 17452,
+   "webSearchRequests": 0,
+   "costUSD": 0.0944871,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 688,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17452,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 4,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made `invoices.xlsx` with one row for each of the 14 invoices, sorted by date from 11 January to 26 October 2026. The columns are Number, Date, Customer and Total. Row 16 has \"Total\" in column A and `=SUM(D2:D15)` in column D, which comes to 114,691.75. The Word documents are unchanged.\n\nDates are real date values shown as yyyy-mm-dd. All the invoices are in EUR. I added up each invoice's line items and they match the stated totals.",
+ "ttft_ms": 1124,
+ "type": "result",
+ "duration_ms": 9580,
+ "uuid": "578f0408-949a-40d4-8188-8e5ee0805490",
+ "ttft_stream_ms": 921,
+ "time_to_request_ms": 281,
+ "first_content_frame_ms": 921,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

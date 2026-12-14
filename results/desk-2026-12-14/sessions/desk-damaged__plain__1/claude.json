@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 5090,
+ "stop_reason": "end_turn",
+ "session_id": "358dd6f9-0628-4752-a57d-77ae994043f4",
+ "total_cost_usd": 0.05592649999999999,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 10997,
+  "cache_read_input_tokens": 67165,
+  "output_tokens": 521,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10997,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 257,
+    "cache_read_input_tokens": 26519,
+    "cache_creation_input_tokens": 501,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 501
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 521,
+   "cacheReadInputTokens": 67165,
+   "cacheCreationInputTokens": 10997,
+   "webSearchRequests": 0,
+   "costUSD": 0.05592649999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10997,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 3,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The damaged archive is **part-b.zip**, and the damaged file in it is **`data/batch-13.bin`**. Its CRC check failed: the stored CRC is `aec17c50`, but the extracted data gives `b25ec4eb`. The other 25 entries in part-b.zip passed. All entries in part-a.zip and part-c.zip passed too.\n\nI extracted everything else from part-b.zip into `recovered/`:\n- `data/batch-01.bin` to `data/batch-25.bin`, without `batch-13.bin` (24 files)\n- `index.txt`\n\n`index.txt` still lists `batch-13`, so it doesn't match the folder contents. You'll need to re-download `batch-13.bin` or the whole of part-b.zip to complete the set.",
+ "ttft_ms": 1354,
+ "type": "result",
+ "duration_ms": 6286,
+ "uuid": "b1b5bbd7-4369-4ae2-9993-8370e760ad52",
+ "ttft_stream_ms": 898,
+ "time_to_request_ms": 205,
+ "first_content_frame_ms": 898,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

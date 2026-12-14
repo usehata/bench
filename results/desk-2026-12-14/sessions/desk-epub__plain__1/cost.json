@@ -1,0 +1,97 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/28727806-fc2d-4318-b4e4-849045c9f8db.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 27720,
+ "input": 8,
+ "cache_write": 11695,
+ "cache_read": 93618,
+ "output": 1247,
+ "price": 38995.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17941,
+   "price": 24091.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6041.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 2343,
+   "price": 4740.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2729.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 118,
+   "price": 487.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 159,
+   "price": 466.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 148,
+   "price": 240.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 122.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 59,
+   "price": 79.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "ls -la && mkdir -p /tmp/ex && cd /tmp/ex && unzip -o -q /Users/USER/.cache/hata-be…",
+   "tokens": 864,
+   "sent": 3,
+   "price": 1110.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/ex && grep -rn \"Jonh\" OEBPS; grep -rn \"Marlow\" OEBPS | grep -v Jonh | head",
+   "tokens": 794,
+   "sent": 2,
+   "price": 973.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/ex/OEBPS/cover.png",
+   "tokens": 129,
+   "sent": 2,
+   "price": 159.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/scripts && cat > /tmp/scripts/fix.py <<'E'",
+   "tokens": 55,
+   "sent": 1,
+   "price": 64.0
+  }
+ ]
+}

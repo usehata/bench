@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 16699,
+ "stop_reason": "end_turn",
+ "session_id": "8837beba-a05e-4a02-aaed-dd08cbdab71a",
+ "total_cost_usd": 0.096299,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 14470,
+  "cache_read_input_tokens": 152250,
+  "output_tokens": 2317,
+  "output_tokens_details": {
+   "thinking_tokens": 319
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14470,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 393,
+    "cache_read_input_tokens": 29510,
+    "cache_creation_input_tokens": 983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 983
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 2317,
+   "cacheReadInputTokens": 152250,
+   "cacheCreationInputTokens": 14470,
+   "webSearchRequests": 0,
+   "costUSD": 0.096299,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 319,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14470,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made `invoices.xlsx` in `/Users/USER/.cache/hata-bench/copy/`, next to the `invoices` folder. I haven't opened it in Excel or run the sum. The Word documents were only read, not changed.\n\n- **Contents:** the header row is Number, Date, Customer, Total in A to D, followed by the 14 invoices in date order, from 11 Jan to 26 Oct 2026.\n- **Total row:** row 16 has \"Total\" in A and `=SUM(D2:D15)` in D. By my arithmetic from the figures above it comes to 114,690.75.\n- **Dates:** they are real date cells, formatted yyyy-mm-dd.\n- **Currency:** every invoice is in EUR, so the Total column is plain numbers with no currency label.\n- **Source of the totals:** each figure is the \"Total due\" line from the document. I didn't re-add the line items.",
+ "ttft_ms": 1386,
+ "type": "result",
+ "duration_ms": 18618,
+ "uuid": "067762ee-6954-4a61-a97d-70bea2000b57",
+ "ttft_stream_ms": 906,
+ "time_to_request_ms": 272,
+ "first_content_frame_ms": 907,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

@@ -1,0 +1,112 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/e014206c-0b12-4753-8f3e-5da9de832ff8.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 28993,
+ "input": 16,
+ "cache_write": 12968,
+ "cache_read": 202764,
+ "output": 1510,
+ "price": 53778.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17939,
+   "price": 32756.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8215.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 3107,
+   "price": 7298.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3710.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 319,
+   "price": 1374.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 166.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 30,
+   "price": 150.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 60,
+   "price": 110.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "ls -laR /tmp/w | head -40",
+   "tokens": 1187,
+   "sent": 5,
+   "price": 1927.0
+  },
+  {
+   "what": "Bash",
+   "about": "B=$(mktemp -d) && echo $B && mkdir $B/outer $B/y25 && cd $B/outer && unzip -q /Users/USER…",
+   "tokens": 371,
+   "sent": 4,
+   "price": 578.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && unzip -l backups.zip",
+   "tokens": 269,
+   "sent": 7,
+   "price": 473.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /var/folders/2f/rwwc0_3d4x153n88psr1cyy00000gq/T/tmp.y9dU3kOw7E/y25 && cat notes/handov…",
+   "tokens": 299,
+   "sent": 3,
+   "price": 445.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /var/folders/2f/rwwc0_3d4x153n88psr1cyy00000gq/T/tmp.y9dU3kOw7E/y25/months && python3 -…",
+   "tokens": 194,
+   "sent": 2,
+   "price": 276.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/w/outer && cd /tmp/w/outer && unzip -q /Users/USER/.cache/hata-bench…",
+   "tokens": 60,
+   "sent": 6,
+   "price": 102.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir q2 && cp /var/folders/2f/rwwc0_3d4x153n88psr1cyy00000gq/T/tmp.y9dU3kOw7E/y25/months/…",
+   "tokens": 17,
+   "sent": 1,
+   "price": 24.0
+  }
+ ]
+}

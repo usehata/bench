@@ -1,0 +1,269 @@
+# `desk-damaged` Claude Code alone, run 3
+
+**Done** · $0.058 as Claude Code reports it · 10 s · 4 requests · price in tokens 34k
+
+The files of this session: [transcript.jsonl](transcript.jsonl) (the whole session as Claude Code logged it), [claude.json](claude.json), [cost.json](cost.json), [changes.patch](changes.patch), [check.txt](check.txt).
+
+## The task
+
+```
+part-a.zip, part-b.zip and part-c.zip came over a bad connection and one of them was damaged on the way. Which archive, and which file in it? Put everything from that archive that is still good into a folder named recovered; the damaged file stays out.
+```
+
+## What it did
+
+**1. Bash**
+
+```
+ls -la && for z in part-a part-b part-c; do echo "== $z"; unzip -tq $z.zip; done
+```
+
+<details><summary>its answer</summary>
+
+```
+total 896
+drwxr-xr-x@  6 USER  staff     192 Dec 14 17:02 .
+drwxr-xr-x@ 35 USER  staff    1120 Dec 14 17:02 ..
+drwxr-xr-x@ 12 USER  staff     384 Dec 14 17:02 .git
+-rw-r--r--@  1 USER  staff  151825 Dec 14 17:02 part-a.zip
+-rw-r--r--@  1 USER  staff  156107 Dec 14 17:02 part-b.zip
+-rw-r--r--@  1 USER  staff  140993 Dec 14 17:02 part-c.zip
+== part-a
+No errors detected in compressed data of part-a.zip.
+== part-b
+data/batch-13.bin       bad CRC b25ec4eb  (should be aec17c50)
+At least one error was detected in part-b.zip.
+== part-c
+No errors detected in compressed data of part-c.zip.
+```
+
+</details>
+
+**2. Bash**
+
+```
+T=$(mktemp -d) && unzip -q -o part-b.zip -d "$T/x" ; mkdir recovered && (cd "$T/x" && find . -type f ! -path './data/batch-13.bin' | cpio -pdm /Users/USER/.cache/hata-bench/copy/recovered 2>&1); unzip -l part-b.zip | tail -3; find recovered -type f | wc -l; ls recovered/data | head -30
+```
+
+<details><summary>its answer</summary>
+
+```
+/private/var/folders/2f/rwwc0_3d4x153n88psr1cyy00000gq/T/tmp.fO4gg4gN8i/x/data/batch-13.bin  bad CRC b25ec4eb  (should be aec17c50)
+285 blocks
+      225  11-30-2026 09:00   index.txt
+---------                     -------
+   153399                     26 files
+      25
+batch-01.bin
+batch-02.bin
+batch-03.bin
+batch-04.bin
+batch-05.bin
+batch-06.bin
+batch-07.bin
+batch-08.bin
+batch-09.bin
+batch-10.bin
+batch-11.bin
+batch-12.bin
+batch-14.bin
+batch-15.bin
+batch-16.bin
+batch-17.bin
+batch-18.bin
+batch-19.bin
+batch-20.bin
+batch-21.bin
+batch-22.bin
+batch-23.bin
+batch-24.bin
+batch-25.bin
+```
+
+</details>
+
+**3. Bash**
+
+```
+cat recovered/index.txt; cd recovered && ls
+```
+
+<details><summary>its answer</summary>
+
+```
+batch-01
+batch-02
+batch-03
+batch-04
+batch-05
+batch-06
+batch-07
+batch-08
+batch-09
+batch-10
+batch-11
+batch-12
+batch-13
+batch-14
+batch-15
+batch-16
+batch-17
+batch-18
+batch-19
+batch-20
+batch-21
+batch-22
+batch-23
+batch-24
+batch-25
+data
+index.txt
+```
+
+</details>
+
+> The damaged archive is **part-b.zip**, and the damaged file is **`data/batch-13.bin`**. Its CRC is `b25ec4eb`, but the archive records `aec17c50`. `part-a.zip` and `part-c.zip` both tested clean.
+>
+> `recovered/` now holds the 25 intact files from part-b.zip: `data/batch-01.bin` through `data/batch-25.bin` except batch-13, plus `index.txt`. `batch-13.bin` is left out.
+>
+> `index.txt` still lists `batch-13` because I didn't edit it. You'll need to re-download part-b.zip to get that file back.
+>
+> I extracted the archive in a temporary directory and copied the good files from there.
+
+## What the check said
+
+```
+ok
+```
+
+## What it changed
+
+```diff
+diff --git a/recovered/data/batch-01.bin b/recovered/data/batch-01.bin
+new file mode 100644
+index 0000000..0bc8e33
+Binary files /dev/null and b/recovered/data/batch-01.bin differ
+diff --git a/recovered/data/batch-02.bin b/recovered/data/batch-02.bin
+new file mode 100644
+index 0000000..12fabe0
+Binary files /dev/null and b/recovered/data/batch-02.bin differ
+diff --git a/recovered/data/batch-03.bin b/recovered/data/batch-03.bin
+new file mode 100644
+index 0000000..7863a41
+Binary files /dev/null and b/recovered/data/batch-03.bin differ
+diff --git a/recovered/data/batch-04.bin b/recovered/data/batch-04.bin
+new file mode 100644
+index 0000000..d5db002
+Binary files /dev/null and b/recovered/data/batch-04.bin differ
+diff --git a/recovered/data/batch-05.bin b/recovered/data/batch-05.bin
+new file mode 100644
+index 0000000..15a53f3
+Binary files /dev/null and b/recovered/data/batch-05.bin differ
+diff --git a/recovered/data/batch-06.bin b/recovered/data/batch-06.bin
+new file mode 100644
+index 0000000..c1149cd
+Binary files /dev/null and b/recovered/data/batch-06.bin differ
+diff --git a/recovered/data/batch-07.bin b/recovered/data/batch-07.bin
+new file mode 100644
+index 0000000..7848bff
+Binary files /dev/null and b/recovered/data/batch-07.bin differ
+diff --git a/recovered/data/batch-08.bin b/recovered/data/batch-08.bin
+new file mode 100644
+index 0000000..08b3f47
+Binary files /dev/null and b/recovered/data/batch-08.bin differ
+diff --git a/recovered/data/batch-09.bin b/recovered/data/batch-09.bin
+new file mode 100644
+index 0000000..f99e487
+Binary files /dev/null and b/recovered/data/batch-09.bin differ
+diff --git a/recovered/data/batch-10.bin b/recovered/data/batch-10.bin
+new file mode 100644
+index 0000000..0259280
+Binary files /dev/null and b/recovered/data/batch-10.bin differ
+diff --git a/recovered/data/batch-11.bin b/recovered/data/batch-11.bin
+new file mode 100644
+index 0000000..8c63f21
+Binary files /dev/null and b/recovered/data/batch-11.bin differ
+diff --git a/recovered/data/batch-12.bin b/recovered/data/batch-12.bin
+new file mode 100644
+index 0000000..9138a99
+Binary files /dev/null and b/recovered/data/batch-12.bin differ
+diff --git a/recovered/data/batch-14.bin b/recovered/data/batch-14.bin
+new file mode 100644
+index 0000000..c0df70b
+Binary files /dev/null and b/recovered/data/batch-14.bin differ
+diff --git a/recovered/data/batch-15.bin b/recovered/data/batch-15.bin
+new file mode 100644
+index 0000000..5bb5981
+Binary files /dev/null and b/recovered/data/batch-15.bin differ
+diff --git a/recovered/data/batch-16.bin b/recovered/data/batch-16.bin
+new file mode 100644
+index 0000000..e2e523b
+Binary files /dev/null and b/recovered/data/batch-16.bin differ
+diff --git a/recovered/data/batch-17.bin b/recovered/data/batch-17.bin
+new file mode 100644
+index 0000000..b527256
+Binary files /dev/null and b/recovered/data/batch-17.bin differ
+diff --git a/recovered/data/batch-18.bin b/recovered/data/batch-18.bin
+new file mode 100644
+index 0000000..35c35ca
+Binary files /dev/null and b/recovered/data/batch-18.bin differ
+diff --git a/recovered/data/batch-19.bin b/recovered/data/batch-19.bin
+new file mode 100644
+index 0000000..f184d39
+Binary files /dev/null and b/recovered/data/batch-19.bin differ
+diff --git a/recovered/data/batch-20.bin b/recovered/data/batch-20.bin
+new file mode 100644
+index 0000000..d399718
+Binary files /dev/null and b/recovered/data/batch-20.bin differ
+diff --git a/recovered/data/batch-21.bin b/recovered/data/batch-21.bin
+new file mode 100644
+index 0000000..58063e0
+Binary files /dev/null and b/recovered/data/batch-21.bin differ
+diff --git a/recovered/data/batch-22.bin b/recovered/data/batch-22.bin
+new file mode 100644
+index 0000000..369fa13
+Binary files /dev/null and b/recovered/data/batch-22.bin differ
+diff --git a/recovered/data/batch-23.bin b/recovered/data/batch-23.bin
+new file mode 100644
+index 0000000..c0b0ea6
+Binary files /dev/null and b/recovered/data/batch-23.bin differ
+diff --git a/recovered/data/batch-24.bin b/recovered/data/batch-24.bin
+new file mode 100644
+index 0000000..ecbe67f
+Binary files /dev/null and b/recovered/data/batch-24.bin differ
+diff --git a/recovered/data/batch-25.bin b/recovered/data/batch-25.bin
+new file mode 100644
+index 0000000..f242d3f
+Binary files /dev/null and b/recovered/data/batch-25.bin differ
+diff --git a/recovered/index.txt b/recovered/index.txt
+new file mode 100644
+index 0000000..c834dca
+--- /dev/null
++++ b/recovered/index.txt
+@@ -0,0 +1,25 @@
++batch-01
++batch-02
++batch-03
++batch-04
++batch-05
++batch-06
++batch-07
++batch-08
++batch-09
++batch-10
++batch-11
++batch-12
++batch-13
++batch-14
++batch-15
++batch-16
++batch-17
++batch-18
++batch-19
++batch-20
++batch-21
++batch-22
++batch-23
++batch-24
++batch-25
+```

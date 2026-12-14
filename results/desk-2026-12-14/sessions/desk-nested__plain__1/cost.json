@@ -1,0 +1,105 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/0b8eca08-2584-4104-81eb-1d7d57ad997c.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 30987,
+ "input": 14,
+ "cache_write": 14962,
+ "cache_read": 175385,
+ "output": 1357,
+ "price": 54262.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17939,
+   "price": 31874.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 4915,
+   "price": 9498.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7994.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3610.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 225,
+   "price": 877.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 162.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 28,
+   "price": 140.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 60,
+   "price": 107.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd $(cat /tmp/bdir.txt)/y25 && cat notes/handover.txt; for m in 04 05 06; do echo \"== $m\";…",
+   "tokens": 2566,
+   "sent": 2,
+   "price": 3683.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -laR /tmp/w | head -30",
+   "tokens": 942,
+   "sent": 4,
+   "price": 1481.0
+  },
+  {
+   "what": "Bash",
+   "about": "B=$(mktemp -d) && echo $B > /tmp/bdir.txt && mkdir $B/outer $B/y25 && cd $B/outer && unzip…",
+   "tokens": 339,
+   "sent": 3,
+   "price": 510.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && unzip -l backups.zip",
+   "tokens": 269,
+   "sent": 6,
+   "price": 460.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd $(cat /tmp/bdir.txt)/y25/months && for m in 04 05 06; do f=2025-$m.csv; echo \"$f lines=…",
+   "tokens": 99,
+   "sent": 1,
+   "price": 135.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/w/outer && cd /tmp/w/outer && unzip -q /Users/USER/.cache/hata-bench…",
+   "tokens": 60,
+   "sent": 5,
+   "price": 99.0
+  }
+ ]
+}

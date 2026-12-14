@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 5354,
+ "stop_reason": "end_turn",
+ "session_id": "44e6f59e-dc55-46b4-87aa-92f5db40a3c3",
+ "total_cost_usd": 0.07724550000000001,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 14786,
+  "cache_read_input_tokens": 117055,
+  "output_tokens": 638,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14786,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 217,
+    "cache_read_input_tokens": 34141,
+    "cache_creation_input_tokens": 223,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 223
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 638,
+   "cacheReadInputTokens": 117055,
+   "cacheCreationInputTokens": 14786,
+   "webSearchRequests": 0,
+   "costUSD": 0.07724550000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14786,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I changed the version to 2.3.1 in both places inside `release.zip`, and it is still a single file with the same name.\n\n- **`config/app.json`:** `\"version\"` is now `\"2.3.1\"`.\n- **`VERSION.txt`:** the first line is now `2.3.1`. The second line, `built 2026-11-30`, is unchanged.\n\nI read both files back and they show the new version. The archive still has 144 files, and the edit touched only those two. The pre-edit archive is kept in its history if you want to revert.\n\nI didn't touch `CHANGELOG.md`, which is in the archive. If you list releases there, it may need a 2.3.1 entry.",
+ "ttft_ms": 1110,
+ "type": "result",
+ "duration_ms": 5567,
+ "uuid": "0e429371-b452-4c0f-bd61-655ee8a41170",
+ "ttft_stream_ms": 761,
+ "time_to_request_ms": 172,
+ "first_content_frame_ms": 761,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

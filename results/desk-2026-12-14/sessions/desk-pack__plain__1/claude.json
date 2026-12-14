@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 6667,
+ "stop_reason": "end_turn",
+ "session_id": "aa2093c7-dcc1-4bd6-b6d1-8e121860af8f",
+ "total_cost_usd": 0.058944800000000006,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 10387,
+  "cache_read_input_tokens": 91308,
+  "output_tokens": 825,
+  "output_tokens_details": {
+   "thinking_tokens": 150
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10387,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 239,
+    "cache_read_input_tokens": 25640,
+    "cache_creation_input_tokens": 770,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 770
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 825,
+   "cacheReadInputTokens": 91308,
+   "cacheCreationInputTokens": 10387,
+   "webSearchRequests": 0,
+   "costUSD": 0.058944800000000006,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 150,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10387,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 4,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made both archives. They're in `/Users/USER/.cache/hata-bench/copy/`, next to the `project` folder, so that folder is unchanged.\n\n- **`project-src.tar.gz`**: all paths start with `project/`. I checked the listing and it has no `node_modules`, `.git`, `dist` or `.DS_Store` entries. I also set `COPYFILE_DISABLE=1` so macOS doesn't add `._*` metadata files.\n- **`handover.zip`**: contains only `README.md` and the `docs/` folder (5 files). It's password-protected with `north-41`, and an integrity test with that password passed.\n\nBoth files show up as untracked in git. I haven't committed them.",
+ "ttft_ms": 888,
+ "type": "result",
+ "duration_ms": 7939,
+ "uuid": "d39bd0fb-8020-445d-8a09-7e4693232243",
+ "ttft_stream_ms": 623,
+ "time_to_request_ms": 192,
+ "first_content_frame_ms": 624,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

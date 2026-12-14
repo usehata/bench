@@ -1,0 +1,96 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/32dc283b-bb2a-475b-a0e8-e2e72b8f5c2d.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 35747,
+ "input": 8,
+ "cache_write": 13833,
+ "cache_read": 120967,
+ "output": 1076,
+ "price": 45151.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23393,
+   "price": 28979.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5573.0
+  },
+  {
+   "what": "hata · doc_read",
+   "calls": 1,
+   "tokens": 2547,
+   "price": 2957.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2517.0
+  },
+  {
+   "what": "Bash",
+   "calls": 2,
+   "tokens": 1093,
+   "price": 2324.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1643,
+   "price": 2036.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 179,
+   "price": 483.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 31,
+   "price": 117.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 113.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 42,
+   "price": 53.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · doc_read",
+   "about": "/Users/USER/.cache/hata-bench/copy/letters",
+   "tokens": 2520,
+   "sent": 2,
+   "price": 2851.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la letters",
+   "tokens": 482,
+   "sent": 3,
+   "price": 571.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/letters && mv scan_0001.docx \"2026-09-19 Oak…",
+   "tokens": 205,
+   "sent": 1,
+   "price": 221.0
+  }
+ ]
+}

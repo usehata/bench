@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 16755,
+ "stop_reason": "end_turn",
+ "session_id": "eef0a5b9-f139-49e6-8763-984e894e01d8",
+ "total_cost_usd": 0.09653469999999999,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 17112,
+  "cache_read_input_tokens": 137367,
+  "output_tokens": 1433,
+  "output_tokens_details": {
+   "thinking_tokens": 105
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 17112,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 260,
+    "cache_read_input_tokens": 32936,
+    "cache_creation_input_tokens": 199,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 199
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1433,
+   "cacheReadInputTokens": 137367,
+   "cacheCreationInputTokens": 17112,
+   "webSearchRequests": 0,
+   "costUSD": 0.09653469999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 105,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 17112,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`release.zip` now says 2.3.1 in both places. It's still a single file with the same name.\n\n- **`VERSION.txt`:** the first line is `2.3.1`. The second line, `built 2026-11-30`, is unchanged.\n- **`config/app.json`:** `\"version\"` is `\"2.3.1\"`.\n\nI rebuilt the archive with the same entry order, compression, timestamps and permissions. I then compared the new and old archives entry by entry, and only those two files differ. The archive passes its integrity check.\n\n`CHANGELOG.md` still tops out at 2.3.0, with no 2.3.1 entry. I left it alone because you said everything else must stay as is. If you want an entry added, tell me what it should say.\n\nThe change shows as modified in git, but I haven't committed it.",
+ "ttft_ms": 2210,
+ "type": "result",
+ "duration_ms": 18178,
+ "uuid": "b4a645a2-5b6e-4454-ac73-19038a544793",
+ "ttft_stream_ms": 1921,
+ "time_to_request_ms": 198,
+ "first_content_frame_ms": 1921,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

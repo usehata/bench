@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 10933,
+ "stop_reason": "end_turn",
+ "session_id": "3d0bdbfa-f534-4355-943c-1b7e278bf769",
+ "total_cost_usd": 0.0788924,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 13855,
+  "cache_read_input_tokens": 120964,
+  "output_tokens": 1136,
+  "output_tokens_details": {
+   "thinking_tokens": 30
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13855,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 425,
+    "cache_read_input_tokens": 34951,
+    "cache_creation_input_tokens": 816,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 816
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 1136,
+   "cacheReadInputTokens": 120964,
+   "cacheCreationInputTokens": 13855,
+   "webSearchRequests": 0,
+   "costUSD": 0.0788924,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 30,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13855,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 4,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I renamed all 12 letters in `letters` to the format `YYYY-MM-DD Sender.docx`. I took the date and sender from the header of each letter. I used `mv -n`, so nothing was overwritten. No two letters shared a sender and date, so there were no name clashes.\n\n| Old name | New name |\n|---|---|\n| scan_0001 | 2026-09-19 Oakline Furniture |\n| scan_0002 | 2026-08-23 Oakline Furniture |\n| scan_0003 | 2026-06-25 Northgate Schools |\n| scan_0004 | 2026-10-15 Oakline Furniture |\n| scan_0005 | 2026-10-02 Brightwater Clinics |\n| scan_0006 | 2026-07-18 Oakline Furniture |\n| scan_0007 | 2026-09-05 Northgate Schools |\n| scan_0008 | 2026-01-11 Brightwater Clinics |\n| scan_0009 | 2026-03-25 Castell & Rowe |\n| scan_0010 | 2026-03-20 Halvorsen Freight AS |\n| scan_0011 | 2026-08-21 Brightwater Clinics |\n| scan_0012 | 2026-01-03 Castell & Rowe |",
+ "ttft_ms": 1917,
+ "type": "result",
+ "duration_ms": 12398,
+ "uuid": "4a2c601f-b962-411f-85e1-425be1ce9a59",
+ "ttft_stream_ms": 1637,
+ "time_to_request_ms": 310,
+ "first_content_frame_ms": 1637,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

@@ -1,0 +1,84 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/b6877ed5-785a-4342-bc62-dc48c9a592b5.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 30689,
+ "input": 8,
+ "cache_write": 14664,
+ "cache_read": 95991,
+ "output": 1199,
+ "price": 44930.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17941,
+   "price": 25744.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 5609,
+   "price": 8809.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6456.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2916.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 216,
+   "price": 675.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 32,
+   "price": 140.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 131.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 42,
+   "price": 61.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/letters && for f in scan_*.docx; do echo \"==…",
+   "tokens": 4454,
+   "sent": 2,
+   "price": 5836.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la letters | head -100",
+   "tokens": 482,
+   "sent": 3,
+   "price": 662.0
+  },
+  {
+   "what": "Bash",
+   "about": "while IFS='|' read o n; do mv -n \"$o\" \"$n\"; done <<'EOF'",
+   "tokens": 205,
+   "sent": 1,
+   "price": 256.0
+  }
+ ]
+}

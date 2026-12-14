@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 4821,
+ "stop_reason": "end_turn",
+ "session_id": "71eb0258-b186-44f9-b055-466c4b26525f",
+ "total_cost_usd": 0.05733359999999999,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 10459,
+  "cache_read_input_tokens": 108716,
+  "output_tokens": 461,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10459,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 122,
+    "cache_read_input_tokens": 29947,
+    "cache_creation_input_tokens": 90,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 90
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 461,
+   "cacheReadInputTokens": 108716,
+   "cacheCreationInputTokens": 10459,
+   "webSearchRequests": 0,
+   "costUSD": 0.05733359999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10459,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "The damaged archive is **part-b.zip**, and the damaged file is `data/batch-13.bin`. Its checksum doesn't match. part-a.zip and part-c.zip both passed the check with all 26 files intact.\n\nI extracted the other 25 files from part-b.zip into `recovered/`. I counted them there, and `batch-13.bin` is not among them.",
+ "ttft_ms": 1170,
+ "type": "result",
+ "duration_ms": 5966,
+ "uuid": "b0b3c812-625c-4cae-8bc8-7e755d9fd285",
+ "ttft_stream_ms": 922,
+ "time_to_request_ms": 200,
+ "first_content_frame_ms": 922,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

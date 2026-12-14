@@ -1,0 +1,98 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/8f2fc1b0-58ca-43a8-b360-cf4126ab05d4.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 30683,
+ "input": 12,
+ "cache_write": 14658,
+ "cache_read": 154917,
+ "output": 1338,
+ "price": 51510.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17929,
+   "price": 30507.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 4164,
+   "price": 8569.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7655.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3457.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 113,
+   "price": 542.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 156,
+   "price": 533.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 155.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 54,
+   "price": 92.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "D=$(mktemp -d) && tar -xzf /Users/USER/.cache/hata-bench/copy/logs.tar.gz -C \"$D\" …",
+   "tokens": 2222,
+   "sent": 4,
+   "price": 3478.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && find / -name logs.tar.gz -not -path \"*/proc/*\" 2>/dev/null | head",
+   "tokens": 607,
+   "sent": 5,
+   "price": 991.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /var/folders/2f/rwwc0_3d4x153n88psr1cyy00000gq/T/tmp.ITXSpIzuTJ/logs && ls | tr '\\n' ' …",
+   "tokens": 331,
+   "sent": 2,
+   "price": 474.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /var/folders/2f/rwwc0_3d4x153n88psr1cyy00000gq/T/tmp.ITXSpIzuTJ/logs && ls | wc -l; fin…",
+   "tokens": 225,
+   "sent": 3,
+   "price": 338.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /var/folders/2f/rwwc0_3d4x153n88psr1cyy00000gq/T/tmp.ITXSpIzuTJ/logs && awk '$3==\"ERROR…",
+   "tokens": 144,
+   "sent": 1,
+   "price": 196.0
+  }
+ ]
+}

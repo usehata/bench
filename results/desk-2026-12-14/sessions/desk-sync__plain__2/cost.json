@@ -1,0 +1,105 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/e3bec124-162f-4e92-b803-80df79c24cca.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 29256,
+ "input": 14,
+ "cache_write": 13231,
+ "cache_read": 176080,
+ "output": 3052,
+ "price": 59344.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17935,
+   "price": 32716.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 3333,
+   "price": 10847.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8207.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3707.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 578,
+   "price": 2677.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 247,
+   "price": 952.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 166.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 39,
+   "price": 71.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x && cat p/xl/sharedStrings.xml; echo; cat p/xl/worksheets/sheet1.xml; echo; ls o/…",
+   "tokens": 1026,
+   "sent": 5,
+   "price": 1728.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && mkdir -p /tmp/x/{p,o,d} && unzip -oq offer.docx -d /tmp/x/o && unzip -oq deck.pp…",
+   "tokens": 251,
+   "sent": 6,
+   "price": 441.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x && grep -rlE '184\\.5|34\\.25|249|410' o d | head;",
+   "tokens": 142,
+   "sent": 4,
+   "price": 230.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x/d && rm -rf word && rm /tmp/x/deck.pptx && zip -qrX -D /tmp/x/deck.pptx '[Conten…",
+   "tokens": 123,
+   "sent": 2,
+   "price": 181.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x/d && rm -rf customXml && rm -f /tmp/x/deck.pptx && zip -qrX -D /tmp/x/deck.pptx …",
+   "tokens": 121,
+   "sent": 1,
+   "price": 170.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x && ls d d/word; grep -c . d/word/document.xml; unzip -Z1 /Users/USER/.ca…",
+   "tokens": 100,
+   "sent": 3,
+   "price": 154.0
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/fa60f967-8a60-4802-9f30-4a28430f78f6.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 27372,
+ "input": 10,
+ "cache_write": 11347,
+ "cache_read": 119621,
+ "output": 1369,
+ "price": 41511.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17938,
+   "price": 26011.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6524.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 1655,
+   "price": 3589.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2946.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 253,
+   "price": 1080.0
+  },
+  {
+   "what": "Glob",
+   "calls": 1,
+   "tokens": 303,
+   "price": 543.0
+  },
+  {
+   "what": "Grep",
+   "calls": 1,
+   "tokens": 80,
+   "price": 329.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 96,
+   "price": 290.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 132.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 46,
+   "price": 68.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/contracts; for f in *; do t=$(unzip -p \"$f\" …",
+   "tokens": 1114,
+   "sent": 3,
+   "price": 1482.0
+  },
+  {
+   "what": "Glob",
+   "about": "contracts/**/*",
+   "tokens": 263,
+   "sent": 4,
+   "price": 366.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/contracts; export LC_ALL=C; for f in *; do u…",
+   "tokens": 61,
+   "sent": 2,
+   "price": 78.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/contracts; export LC_ALL=C; for f in *; do u…",
+   "tokens": 12,
+   "sent": 1,
+   "price": 15.0
+  },
+  {
+   "what": "Grep",
+   "about": "0\\.5\\s?%|half a percent|0,5\\s?%",
+   "tokens": 8,
+   "sent": 4,
+   "price": 11.0
+  }
+ ]
+}

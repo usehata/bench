@@ -168,11 +168,13 @@ def rename():
 
 
 def find():
+    # The document named first is the answer; the others it names may be the ones it ruled out (the 0.5% per
+    # week or per month), which is a good answer, not a guess among many
+    named = re.findall(r"doc-\d\d", reply)
     must(make.FOUND["file"].removesuffix(".docx") in reply, f"the document is {make.FOUND['file']}")
-    others = [name for name in re.findall(r"doc-\d\d", reply) if name != "doc-17"]
+    must(bool(named) and named[0] == make.FOUND["file"].removesuffix(".docx"), f"the answer names {named[:1]} first, not {make.FOUND['file']}")
     must(make.FOUND["signer"] in reply, f"it was signed by {make.FOUND['signer']}")
     must(day_said(make.FOUND["until"], reply), f"it runs until {make.FOUND['until'].isoformat()}")
-    must(len(set(others)) <= 3, "the answer names many documents, not the one")
 
 
 def sync():

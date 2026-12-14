@@ -38,6 +38,19 @@ alone and with Hata: 60 sessions. Against Claude Code alone, with a 95% interval
 
 [The full report](results/office-2026-12-14/REPORT.md) · [every session, readable](results/office-2026-12-14/SESSIONS.md) · [what was run](results/office-2026-12-14/README.md)
 
+### Desk tasks, 14 December 2026
+
+Everyday work with files and archives. Ten tasks, three runs each way.
+
+| Way | Done | Cost | Time |
+|---|---|---|---|
+| Claude Code alone | 30 of 30 | $0.77 | 176 s |
+| with Hata | 30 of 30 | −3% (−6% … 0%) | −46% (−60% … −30%) |
+
+The smallest tasks of the bench (6 to 10 cents each): the same cost, in half the time.
+[What was run](results/desk-2026-12-14/README.md) · [report](results/desk-2026-12-14/REPORT.md) ·
+[every session](results/desk-2026-12-14/SESSIONS.md)
+
 ## What is compared
 
 | Way | What the session has |

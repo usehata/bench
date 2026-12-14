@@ -1,0 +1,122 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/9891c5fa-a3da-4757-86b7-eade4b070eab.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 31130,
+ "input": 8,
+ "cache_write": 11550,
+ "cache_read": 110080,
+ "output": 706,
+ "price": 37646.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 21078,
+   "price": 25318.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5404.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2441.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1651,
+   "price": 1984.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 180,
+   "price": 514.0
+  },
+  {
+   "what": "hata · archive_list",
+   "calls": 1,
+   "tokens": 407,
+   "price": 494.0
+  },
+  {
+   "what": "Bash",
+   "calls": 1,
+   "tokens": 260,
+   "price": 444.0
+  },
+  {
+   "what": "hata · archive_edit",
+   "calls": 1,
+   "tokens": 152,
+   "price": 402.0
+  },
+  {
+   "what": "hata · archive_read",
+   "calls": 1,
+   "tokens": 307,
+   "price": 398.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 109.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 59,
+   "price": 71.0
+  },
+  {
+   "what": "hata · archive_test",
+   "calls": 1,
+   "tokens": 39,
+   "price": 67.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · archive_list",
+   "about": "book.epub",
+   "tokens": 397,
+   "sent": 3,
+   "price": 457.0
+  },
+  {
+   "what": "hata · archive_read",
+   "about": "book.epub",
+   "tokens": 290,
+   "sent": 3,
+   "price": 334.0
+  },
+  {
+   "what": "Bash",
+   "about": "unzip -v book.epub | head -6; unzip -p book.epub OEBPS/content.opf OEBPS/title.xhtml | gre…",
+   "tokens": 195,
+   "sent": 1,
+   "price": 204.0
+  },
+  {
+   "what": "hata · archive_edit",
+   "about": "book.epub",
+   "tokens": 62,
+   "sent": 2,
+   "price": 69.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "book.epub",
+   "tokens": 29,
+   "sent": 1,
+   "price": 31.0
+  }
+ ]
+}

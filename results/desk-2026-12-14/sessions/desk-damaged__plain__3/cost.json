@@ -1,0 +1,84 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/208fc83a-93ce-4459-9335-c4a54b672b3c.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 26197,
+ "input": 8,
+ "cache_write": 10172,
+ "cache_read": 91629,
+ "output": 827,
+ "price": 33650.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17939,
+   "price": 22521.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5648.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2551.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 958,
+   "price": 1746.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 155,
+   "price": 596.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 144,
+   "price": 394.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 114.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 63,
+   "price": 79.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "ls -la && for z in part-a part-b part-c; do echo \"== $z\"; unzip -tq $z.zip; done",
+   "tokens": 317,
+   "sent": 3,
+   "price": 381.0
+  },
+  {
+   "what": "Bash",
+   "about": "T=$(mktemp -d) && unzip -q -o part-b.zip -d \"$T/x\" ; mkdir recovered && (cd \"$T/x\" && find…",
+   "tokens": 290,
+   "sent": 2,
+   "price": 332.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat recovered/index.txt; cd recovered && ls",
+   "tokens": 119,
+   "sent": 1,
+   "price": 130.0
+  }
+ ]
+}

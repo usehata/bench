@@ -1,0 +1,98 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/8837beba-a05e-4a02-aaed-dd08cbdab71a.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 30495,
+ "input": 12,
+ "cache_write": 14470,
+ "cache_read": 152250,
+ "output": 2317,
+ "price": 55762.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17941,
+   "price": 30849.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 4580,
+   "price": 11178.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7735.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3494.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 319,
+   "price": 1425.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 212,
+   "price": 771.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 156.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 89,
+   "price": 153.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "ls -la invoices | head -50; python3 -c \"import docx, openpyxl; print('ok')\"",
+   "tokens": 1422,
+   "sent": 5,
+   "price": 2348.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > /tmp/s/p.py <<'E'",
+   "tokens": 762,
+   "sent": 3,
+   "price": 1153.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 /tmp/s/m.py && ls ..",
+   "tokens": 623,
+   "sent": 1,
+   "price": 858.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/invoices && python3 -I -c \"import openpyxl;p…",
+   "tokens": 477,
+   "sent": 4,
+   "price": 755.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > /tmp/s/m.py <<'E'",
+   "tokens": 95,
+   "sent": 2,
+   "price": 137.0
+  }
+ ]
+}

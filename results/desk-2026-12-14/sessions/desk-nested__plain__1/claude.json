@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 11220,
+ "stop_reason": "end_turn",
+ "session_id": "0b8eca08-2584-4104-81eb-1d7d57ad997c",
+ "total_cost_usd": 0.09098450000000001,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 14962,
+  "cache_read_input_tokens": 175385,
+  "output_tokens": 1357,
+  "output_tokens_details": {
+   "thinking_tokens": 28
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14962,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 257,
+    "cache_read_input_tokens": 30361,
+    "cache_creation_input_tokens": 624,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 624
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1357,
+   "cacheReadInputTokens": 175385,
+   "cacheCreationInputTokens": 14962,
+   "webSearchRequests": 0,
+   "costUSD": 0.09098450000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 28,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14962,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I put the three CSVs in `q2/` as `2025-04.csv`, `2025-05.csv` and `2025-06.csv`, with no subfolders. I took them from the nested `2025.zip` inside `backups.zip`.\n\nThe total of the amount column for Q2 2025 is **590,526.53**:\n\n| Month | Total |\n|---|---|\n| April | 243,641.70 |\n| May | 169,062.14 |\n| June | 177,822.69 |\n\nThe files looked clean. Every row has three fields, a date in the right month and a numeric amount, and I found no duplicate header rows.\n\nMy first extraction attempt hit an existing `/tmp/w` folder of unrelated files and stopped. I redid it in a fresh temp directory and left `/tmp/w` untouched.",
+ "ttft_ms": 1195,
+ "type": "result",
+ "duration_ms": 12778,
+ "uuid": "ad6284e1-fb34-45a5-bafd-45017255563a",
+ "ttft_stream_ms": 847,
+ "time_to_request_ms": 222,
+ "first_content_frame_ms": 848,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

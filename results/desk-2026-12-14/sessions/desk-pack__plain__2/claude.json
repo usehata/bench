@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 10166,
+ "stop_reason": "end_turn",
+ "session_id": "301c9a09-b5e3-4d38-bb53-dbfe8091b5ca",
+ "total_cost_usd": 0.057864,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 10274,
+  "cache_read_input_tokens": 91020,
+  "output_tokens": 765,
+  "output_tokens_details": {
+   "thinking_tokens": 110
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 10274,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 305,
+    "cache_read_input_tokens": 25320,
+    "cache_creation_input_tokens": 977,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 977
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 765,
+   "cacheReadInputTokens": 91020,
+   "cacheCreationInputTokens": 10274,
+   "webSearchRequests": 0,
+   "costUSD": 0.057864,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 110,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 10274,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 4,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made both archives in `/Users/USER/.cache/hata-bench/copy/`, next to the `project` folder. I didn't change `project` itself.\n\n- **`project-src.tar.gz`** holds everything under `project/` except `node_modules`, `.git`, `dist` and the `.DS_Store` files. That includes the nested `project/src/ui/.DS_Store`. I listed the contents afterwards, and every path starts with `project/`. I also set `COPYFILE_DISABLE=1` so macOS doesn't add `._*` metadata files.\n- **`handover.zip`** holds only `README.md` and `docs/` (five files), protected with the password `north-41`. The paths inside are `README.md` and `docs/...`, with no `project/` prefix. You didn't specify a prefix for the zip, so say if you want one.\n\nI only listed the zip's contents and didn't test the password by extracting it.",
+ "ttft_ms": 1926,
+ "type": "result",
+ "duration_ms": 11553,
+ "uuid": "2a9b41a6-7fc4-4f10-9bbb-3c63084e5f86",
+ "ttft_stream_ms": 1616,
+ "time_to_request_ms": 204,
+ "first_content_frame_ms": 1616,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

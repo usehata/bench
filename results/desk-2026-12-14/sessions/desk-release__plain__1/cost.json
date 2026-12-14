@@ -1,0 +1,98 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/25b7b811-5d05-469f-bf4b-343bb9cdc222.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 27746,
+ "input": 12,
+ "cache_write": 11721,
+ "cache_read": 147458,
+ "output": 1514,
+ "price": 45770.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17946,
+   "price": 27776.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6963.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 2806,
+   "price": 6951.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3145.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 140,
+   "price": 434.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 55,
+   "price": 242.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 141.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 76,
+   "price": 118.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "ls -la && unzip -Z -v release.zip | head -80",
+   "tokens": 1384,
+   "sent": 5,
+   "price": 2057.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/rel_x && od -c VERSION.txt; cat config/app.json; unzip -Z -1 /Users/USER/.…",
+   "tokens": 208,
+   "sent": 3,
+   "price": 284.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/rel_scripts && cat > /tmp/rel_scripts/patch.py <<'EOF'",
+   "tokens": 123,
+   "sent": 2,
+   "price": 160.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/rel_x && cd /tmp/rel_x && unzip -o -q /Users/USER/.cache/hata-bench/…",
+   "tokens": 94,
+   "sent": 4,
+   "price": 135.0
+  },
+  {
+   "what": "Bash",
+   "about": "cp /tmp/rel_new.zip release.zip && unzip -tq release.zip && git status --short",
+   "tokens": 34,
+   "sent": 1,
+   "price": 42.0
+  }
+ ]
+}

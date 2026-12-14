@@ -1,0 +1,110 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/ec5a490d-47a0-469b-bdbc-8e20359d9dd3.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 31097,
+ "input": 8,
+ "cache_write": 11517,
+ "cache_read": 109428,
+ "output": 841,
+ "price": 38190.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 21078,
+   "price": 25510.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5445.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2459.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1651,
+   "price": 1999.0
+  },
+  {
+   "what": "hata · archive_extract",
+   "calls": 1,
+   "tokens": 312,
+   "price": 1042.0
+  },
+  {
+   "what": "hata · archive_list",
+   "calls": 1,
+   "tokens": 739,
+   "price": 845.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 166,
+   "price": 463.0
+  },
+  {
+   "what": "hata · archive_test",
+   "calls": 3,
+   "tokens": 136,
+   "price": 242.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 110.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 63,
+   "price": 76.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · archive_list",
+   "about": "part-b.zip",
+   "tokens": 729,
+   "sent": 2,
+   "price": 806.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "part-b.zip",
+   "tokens": 48,
+   "sent": 3,
+   "price": 56.0
+  },
+  {
+   "what": "hata · archive_extract",
+   "about": "part-b.zip",
+   "tokens": 41,
+   "sent": 1,
+   "price": 44.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "part-a.zip",
+   "tokens": 29,
+   "sent": 3,
+   "price": 34.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "part-c.zip",
+   "tokens": 29,
+   "sent": 3,
+   "price": 34.0
+  }
+ ]
+}

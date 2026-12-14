@@ -1,0 +1,102 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/8ec8ed70-3aa5-4690-9643-a467b409f024.jsonl",
+ "requests": 3,
+ "compactions": 0,
+ "context": 39366,
+ "input": 6,
+ "cache_write": 17452,
+ "cache_read": 90871,
+ "output": 1558,
+ "price": 51787.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23392,
+   "price": 29854.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5742.0
+  },
+  {
+   "what": "hata · doc_read",
+   "calls": 1,
+   "tokens": 4508,
+   "price": 5520.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 688,
+   "price": 2794.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2593.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1643,
+   "price": 2097.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "calls": 1,
+   "tokens": 535,
+   "price": 1967.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "calls": 1,
+   "tokens": 527,
+   "price": 673.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 109,
+   "price": 318.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 116.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 89,
+   "price": 114.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · doc_read",
+   "about": "invoices",
+   "tokens": 4499,
+   "sent": 2,
+   "price": 5481.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "about": "invoices.xlsx",
+   "tokens": 506,
+   "sent": 1,
+   "price": 588.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "about": "invoices.xlsx",
+   "tokens": 71,
+   "sent": 1,
+   "price": 83.0
+  }
+ ]
+}

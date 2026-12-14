@@ -1,0 +1,97 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/b038e815-1423-4377-9fba-7d6947b63969.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 27117,
+ "input": 10,
+ "cache_write": 11092,
+ "cache_read": 117871,
+ "output": 891,
+ "price": 38436.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17931,
+   "price": 25066.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6289.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 1761,
+   "price": 3086.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2840.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 196,
+   "price": 571.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 77,
+   "price": 314.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 127.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 54,
+   "price": 76.0
+  },
+  {
+   "what": "Glob",
+   "calls": 1,
+   "tokens": 19,
+   "price": 67.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/logs_x && tar -xzf logs.tar.gz -C /tmp/logs_x && find /tmp/logs_x | head -50",
+   "tokens": 890,
+   "sent": 3,
+   "price": 1140.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/logs_x/logs; for d in *; do echo \"$d $(awk '$3==\"ERROR\"' $d/payments.log | wc -l)\"…",
+   "tokens": 325,
+   "sent": 1,
+   "price": 379.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/logs_x/logs; ls | wc -l; find . -type f | grep -v -E '/(api|payments|search|mailer…",
+   "tokens": 237,
+   "sent": 2,
+   "price": 290.0
+  },
+  {
+   "what": "Glob",
+   "about": "**/logs.tar.gz",
+   "tokens": 5,
+   "sent": 4,
+   "price": 7.0
+  }
+ ]
+}

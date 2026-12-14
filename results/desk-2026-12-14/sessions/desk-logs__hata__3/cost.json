@@ -1,0 +1,135 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/61e4b12a-87c9-4b3a-b3e6-99d07cdf8c18.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 35690,
+ "input": 12,
+ "cache_write": 16110,
+ "cache_read": 182718,
+ "output": 1016,
+ "price": 55584.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 21067,
+   "price": 33107.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7070.0
+  },
+  {
+   "what": "hata · archive_list",
+   "calls": 1,
+   "tokens": 3843,
+   "price": 5591.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3193.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1651,
+   "price": 2595.0
+  },
+  {
+   "what": "Bash",
+   "calls": 2,
+   "tokens": 457,
+   "price": 1535.0
+  },
+  {
+   "what": "hata · archive_read",
+   "calls": 1,
+   "tokens": 830,
+   "price": 1271.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 132,
+   "price": 438.0
+  },
+  {
+   "what": "hata · archive_extract",
+   "calls": 1,
+   "tokens": 146,
+   "price": 397.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 143.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 19,
+   "price": 86.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 54,
+   "price": 85.0
+  },
+  {
+   "what": "Glob",
+   "calls": 1,
+   "tokens": 19,
+   "price": 73.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · archive_list",
+   "about": "logs.tar.gz",
+   "tokens": 3832,
+   "sent": 4,
+   "price": 5540.0
+  },
+  {
+   "what": "hata · archive_read",
+   "about": "logs.tar.gz",
+   "tokens": 791,
+   "sent": 3,
+   "price": 1095.0
+  },
+  {
+   "what": "hata · archive_extract",
+   "about": "logs.tar.gz",
+   "tokens": 85,
+   "sent": 3,
+   "price": 118.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/x2/logs/2026-03-17 && grep ' ERROR ' payments.log…",
+   "tokens": 94,
+   "sent": 1,
+   "price": 118.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /Users/USER/.cache/hata-bench/x2 && tar -xzf /Users/USER/.cache/h…",
+   "tokens": 63,
+   "sent": 2,
+   "price": 83.0
+  },
+  {
+   "what": "Glob",
+   "about": "**/logs.tar.gz",
+   "tokens": 5,
+   "sent": 5,
+   "price": 8.0
+  }
+ ]
+}

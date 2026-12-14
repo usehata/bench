@@ -1,0 +1,84 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/4cbb5121-7769-4133-9d6c-e483dd765f5c.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 30740,
+ "input": 8,
+ "cache_write": 14715,
+ "cache_read": 96010,
+ "output": 1307,
+ "price": 45574.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17943,
+   "price": 25934.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 5648,
+   "price": 9035.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6502.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2937.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 245,
+   "price": 771.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 46,
+   "price": 202.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 132.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 42,
+   "price": 61.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/letters && for f in *.docx; do echo \"=== $f\"…",
+   "tokens": 4458,
+   "sent": 2,
+   "price": 5883.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la letters | head -100",
+   "tokens": 482,
+   "sent": 3,
+   "price": 666.0
+  },
+  {
+   "what": "Bash",
+   "about": "mv -n scan_0001.docx \"2026-09-19 Oakline Furniture.docx\"",
+   "tokens": 205,
+   "sent": 1,
+   "price": 258.0
+  }
+ ]
+}

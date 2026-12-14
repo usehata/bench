@@ -1,0 +1,110 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/71eb0258-b186-44f9-b055-466c4b26525f.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 30039,
+ "input": 8,
+ "cache_write": 10459,
+ "cache_read": 108716,
+ "output": 461,
+ "price": 34103.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 21076,
+   "price": 23913.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5104.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2305.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1651,
+   "price": 1874.0
+  },
+  {
+   "what": "hata · archive_test",
+   "calls": 3,
+   "tokens": 136,
+   "price": 227.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 78,
+   "price": 192.0
+  },
+  {
+   "what": "Bash",
+   "calls": 1,
+   "tokens": 49,
+   "price": 157.0
+  },
+  {
+   "what": "hata · archive_extract",
+   "calls": 1,
+   "tokens": 104,
+   "price": 155.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 103.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 63,
+   "price": 71.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · archive_extract",
+   "about": "part-b.zip",
+   "tokens": 85,
+   "sent": 2,
+   "price": 89.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "part-b.zip",
+   "tokens": 48,
+   "sent": 3,
+   "price": 52.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "part-a.zip",
+   "tokens": 29,
+   "sent": 3,
+   "price": 31.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "part-c.zip",
+   "tokens": 29,
+   "sent": 3,
+   "price": 31.0
+  },
+  {
+   "what": "Bash",
+   "about": "find recovered -type f | wc -l; ls recovered/data | grep -c 'batch-13.bin'",
+   "tokens": 5,
+   "sent": 1,
+   "price": 5.0
+  }
+ ]
+}

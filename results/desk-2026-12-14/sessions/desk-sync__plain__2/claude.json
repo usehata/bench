@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 22056,
+ "stop_reason": "end_turn",
+ "session_id": "e3bec124-162f-4e92-b803-80df79c24cca",
+ "total_cost_usd": 0.10108,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 13231,
+  "cache_read_input_tokens": 176080,
+  "output_tokens": 3052,
+  "output_tokens_details": {
+   "thinking_tokens": 578
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13231,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 480,
+    "cache_read_input_tokens": 28518,
+    "cache_creation_input_tokens": 736,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 736
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 3052,
+   "cacheReadInputTokens": 176080,
+   "cacheCreationInputTokens": 13231,
+   "webSearchRequests": 0,
+   "costUSD": 0.10108,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 578,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13231,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "Both files now match the price list. The only part that differs from the originals in each is the price text, and the archive contents are otherwise identical.\n\n| Product | Old | New |\n|---|---|---|\n| Kestrel 40 Backpack | 184.50 | 199.00 |\n| Summit Stove | 79.90 | 79.90 (unchanged) |\n| Headlamp 300 | 34.25 | 36.50 |\n| Down Jacket | 249.00 | 265.00 |\n| Trail Socks | 12.00 | 12.00 (unchanged) |\n| Ridge Tent 2 | 410.00 | 389.00 |\n\n- **offer.docx:** the price table in `word/document.xml` is updated.\n- **deck.pptx:** the \"Prices\" table on slide 2 is updated.\n- **Formatting:** I kept the two-decimal format both files already use.\n- **Not checked:** I didn't open either file in Word or PowerPoint.\n\nThe changes are uncommitted in the working tree.",
+ "ttft_ms": 1786,
+ "type": "result",
+ "duration_ms": 23656,
+ "uuid": "8235f1e3-e1fb-44ef-a2ec-257119d2353a",
+ "ttft_stream_ms": 844,
+ "time_to_request_ms": 226,
+ "first_content_frame_ms": 845,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 15341,
+ "stop_reason": "end_turn",
+ "session_id": "1ddd5f00-e0dd-4aae-b454-15f4f4e1b5bd",
+ "total_cost_usd": 0.08244209999999999,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 13316,
+  "cache_read_input_tokens": 122281,
+  "output_tokens": 1693,
+  "output_tokens_details": {
+   "thinking_tokens": 130
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13316,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 291,
+    "cache_read_input_tokens": 28390,
+    "cache_creation_input_tokens": 949,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 949
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1693,
+   "cacheReadInputTokens": 122281,
+   "cacheCreationInputTokens": 13316,
+   "webSearchRequests": 0,
+   "costUSD": 0.08244209999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 130,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13316,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I've made `invoices.xlsx` in `/Users/USER/.cache/hata-bench/copy`, with all 14 invoices in it. I haven't opened it in Excel, and I haven't recalculated the total formula.\n\n- **Layout:** Row 1 is Number, Date, Customer, Total. Rows 2–15 are the invoices, sorted by date from 2026-01-11 to 2026-10-26. Row 16 has Total in column A and `=SUM(D2:D15)` in column D.\n- **Amounts:** The Total column holds the \"Total due\" figure from each document. All of them are in EUR. I didn't add up the line items to check them against those totals, except for the first invoice, which matched.\n- **Formatting:** Dates show as yyyy-mm-dd, and the header and total rows are bold.\n- **Documents:** The Word files are untouched.",
+ "ttft_ms": 1866,
+ "type": "result",
+ "duration_ms": 17201,
+ "uuid": "f8485b8c-d42a-4625-b132-06abd0bce62f",
+ "ttft_stream_ms": 1353,
+ "time_to_request_ms": 214,
+ "first_content_frame_ms": 1353,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

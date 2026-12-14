@@ -1,0 +1,36 @@
+{
+ "started": "2026-12-14 16:49:22 +0200",
+ "command": "bench/run.py --model claude-sonnet-5-5 --binary /Users/USER/CodeProjects/matsur-code/build/Hata.app/Contents/MacOS/hata --socket /Users/USER/.cache/hata-bench/web-profile/tools.sock --tasks bench/tasks-desk.json --ways plain,hata --runs 3 --into /Users/USER/.cache/hata-bench/results/desk-final-2026-12-14",
+ "model": "claude-sonnet-5-5",
+ "claude_code": "2.1.346 (Claude Code)",
+ "hata_commit": "2a7bb34ababe243e573214cf24f1fda5b6a9c41f",
+ "hata_uncommitted": [],
+ "hata_binary_sha256": "951bafee567f87a28d7aa0c2b5124b7282c8741a320f08849b7699f1d70909bc",
+ "playwright_mcp": "@playwright/mcp@0.0.87",
+ "aside_cli": "2.26.1210.2014",
+ "orca_cli": "1.4.308",
+ "node": "v22.22.2",
+ "python": "3.10.8",
+ "macos": "27.0.1",
+ "machine": "Apple M2 Pro",
+ "tasks_file": "tasks-desk.json",
+ "tasks_sha256": "4ab1f9af7a87e498da19999a07d5fc00def12a9c9a0488beaed474c80d6c199e",
+ "tasks": [
+  "desk-release",
+  "desk-logs",
+  "desk-nested",
+  "desk-pack",
+  "desk-damaged",
+  "desk-epub",
+  "desk-invoices",
+  "desk-rename",
+  "desk-find",
+  "desk-sync"
+ ],
+ "ways": [
+  "plain",
+  "hata"
+ ],
+ "runs": 3,
+ "price_unit": "one fresh input token; a cache write costs 1.25 (kept 5 minutes) or 2 (an hour), a cache read 0.1, an output token 5"
+}

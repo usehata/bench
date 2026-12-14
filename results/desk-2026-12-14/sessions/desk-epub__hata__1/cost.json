@@ -1,0 +1,116 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/cd6bf204-57d5-4d01-8783-e1e045aabd07.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 31028,
+ "input": 8,
+ "cache_write": 11448,
+ "cache_read": 110050,
+ "output": 610,
+ "price": 36959.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 21077,
+   "price": 25136.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5365.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2423.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1651,
+   "price": 1969.0
+  },
+  {
+   "what": "hata · archive_list",
+   "calls": 2,
+   "tokens": 585,
+   "price": 712.0
+  },
+  {
+   "what": "hata · archive_edit",
+   "calls": 1,
+   "tokens": 152,
+   "price": 399.0
+  },
+  {
+   "what": "hata · archive_read",
+   "calls": 1,
+   "tokens": 307,
+   "price": 395.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 121,
+   "price": 314.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 109.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 59,
+   "price": 70.0
+  },
+  {
+   "what": "hata · archive_test",
+   "calls": 1,
+   "tokens": 39,
+   "price": 67.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · archive_list",
+   "about": "book.epub",
+   "tokens": 397,
+   "sent": 3,
+   "price": 453.0
+  },
+  {
+   "what": "hata · archive_read",
+   "about": "book.epub",
+   "tokens": 290,
+   "sent": 3,
+   "price": 331.0
+  },
+  {
+   "what": "hata · archive_list",
+   "about": "book.epub",
+   "tokens": 164,
+   "sent": 1,
+   "price": 170.0
+  },
+  {
+   "what": "hata · archive_edit",
+   "about": "book.epub",
+   "tokens": 62,
+   "sent": 2,
+   "price": 68.0
+  },
+  {
+   "what": "hata · archive_test",
+   "about": "book.epub",
+   "tokens": 29,
+   "sent": 1,
+   "price": 31.0
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 6699,
+ "stop_reason": "end_turn",
+ "session_id": "0c626397-ffcd-4770-b704-5859e4c4a3e1",
+ "total_cost_usd": 0.0858679,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 15603,
+  "cache_read_input_tokens": 149859,
+  "output_tokens": 845,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15603,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 170,
+    "cache_read_input_tokens": 34897,
+    "cache_creation_input_tokens": 284,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 284
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 845,
+   "cacheReadInputTokens": 149859,
+   "cacheCreationInputTokens": 15603,
+   "webSearchRequests": 0,
+   "costUSD": 0.0858679,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15603,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I put the three Q2 2025 CSVs in `q2/`: `2025-04.csv`, `2025-05.csv` and `2025-06.csv`. They are loose files with no subfolders. I took them from `2025.zip` inside `backups.zip`.\n\nThe amount column totals **590,526.53** across 137 rows:\n\n| Month | Total |\n|---|---|\n| April 2025 | 243,641.70 |\n| May 2025 | 169,062.14 |\n| June 2025 | 177,822.69 |",
+ "ttft_ms": 939,
+ "type": "result",
+ "duration_ms": 8286,
+ "uuid": "f9e55a1e-c9fa-48a5-a3be-25633191271c",
+ "ttft_stream_ms": 791,
+ "time_to_request_ms": 166,
+ "first_content_frame_ms": 791,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

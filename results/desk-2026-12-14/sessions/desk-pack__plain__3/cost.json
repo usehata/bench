@@ -1,0 +1,84 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/457a5c67-b5e6-40be-a933-c0d187390ab9.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 27007,
+ "input": 8,
+ "cache_write": 10982,
+ "cache_read": 91564,
+ "output": 872,
+ "price": 35488.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17940,
+   "price": 22864.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5734.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 1850,
+   "price": 2871.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2590.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 219,
+   "price": 609.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 154,
+   "price": 603.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 116.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 80,
+   "price": 103.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "find project \\( -name node_modules -o -name .git -o -name dist \\) -not -path 'project/node…",
+   "tokens": 847,
+   "sent": 1,
+   "price": 939.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la project project/docs; find project -name .DS_Store -not -path '*/node_modules/*'",
+   "tokens": 561,
+   "sent": 2,
+   "price": 653.0
+  },
+  {
+   "what": "Bash",
+   "about": "pwd; ls -la; ls project | head -50",
+   "tokens": 167,
+   "sent": 3,
+   "price": 204.0
+  }
+ ]
+}

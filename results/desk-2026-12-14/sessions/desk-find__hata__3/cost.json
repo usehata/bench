@@ -1,0 +1,90 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/37e42e7e-407c-43e8-99a0-04f89bf7093d.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 33225,
+ "input": 8,
+ "cache_write": 11311,
+ "cache_read": 118090,
+ "output": 425,
+ "price": 36564.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23391,
+   "price": 25631.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 4930.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2227.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1643,
+   "price": 1801.0
+  },
+  {
+   "what": "hata · doc_read",
+   "calls": 2,
+   "tokens": 1156,
+   "price": 1192.0
+  },
+  {
+   "what": "Glob",
+   "calls": 1,
+   "tokens": 277,
+   "price": 324.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 129,
+   "price": 308.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 100.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 46,
+   "price": 51.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · doc_read",
+   "about": "contracts/doc-17.docx",
+   "tokens": 792,
+   "sent": 1,
+   "price": 755.0
+  },
+  {
+   "what": "hata · doc_read",
+   "about": "contracts",
+   "tokens": 334,
+   "sent": 2,
+   "price": 335.0
+  },
+  {
+   "what": "Glob",
+   "about": "contracts/**/*",
+   "tokens": 263,
+   "sent": 3,
+   "price": 276.0
+  }
+ ]
+}

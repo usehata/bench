@@ -1,0 +1,215 @@
+# `desk-rename` with Hata, run 1
+
+**Done** · $0.078 as Claude Code reports it · 13 s · 4 requests · price in tokens 45k
+
+The files of this session: [transcript.jsonl](transcript.jsonl) (the whole session as Claude Code logged it), [claude.json](claude.json), [cost.json](cost.json), [changes.patch](changes.patch), [check.txt](check.txt).
+
+## The task
+
+```
+The folder letters holds scanned letters with names that say nothing. Rename each to the date it was written and who sent it, like `2026-03-14 Halvorsen Freight AS.docx`.
+```
+
+## What it did
+
+**1. Bash**
+
+```
+ls -la letters | head -100
+```
+
+<details><summary>its answer</summary>
+
+```
+total 864
+drwxr-xr-x@ 14 USER  staff    448 Dec 14 16:52 .
+drwxr-xr-x@  4 USER  staff    128 Dec 14 16:52 ..
+-rw-r--r--@  1 USER  staff  36731 Dec 14 16:52 scan_0001.docx
+-rw-r--r--@  1 USER  staff  36730 Dec 14 16:52 scan_0002.docx
+-rw-r--r--@  1 USER  staff  36721 Dec 14 16:52 scan_0003.docx
+-rw-r--r--@  1 USER  staff  36730 Dec 14 16:52 scan_0004.docx
+-rw-r--r--@  1 USER  staff  36727 Dec 14 16:52 scan_0005.docx
+-rw-r--r--@  1 USER  staff  36729 Dec 14 16:52 scan_0006.docx
+-rw-r--r--@  1 USER  staff  36723 Dec 14 16:52 scan_0007.docx
+-rw-r--r--@  1 USER  staff  36727 Dec 14 16:52 scan_0008.docx
+-rw-r--r--@  1 USER  staff  36730 Dec 14 16:52 scan_0009.docx
+-rw-r--r--@  1 USER  staff  36728 Dec 14 16:52 scan_0010.docx
+-rw-r--r--@  1 USER  staff  36720 Dec 14 16:52 scan_0011.docx
+-rw-r--r--@  1 USER  staff  36731 Dec 14 16:52 scan_0012.docx
+```
+
+</details>
+
+**2. hata · doc_read**
+
+```
+{
+ "path": "/Users/USER/.cache/hata-bench/copy/letters",
+ "from": 1,
+ "to": 12
+}
+```
+
+<details><summary>its answer</summary>
+
+```
+12 documents.
+
+== scan_0001.docx
+[1] Oakline Furniture
+[2] Date: 19 September 2026
+[3] To: Tidewater Studio Ltd
+[4] Subject: Outstanding balance
+[5] Dear Sir or Madam, we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. 
+[6] Yours faithfully, for Oakline Furniture
+
+== scan_0002.docx
+[1] Oakline Furniture
+[2] Date: 23 August 2026
+[3] To: Tidewater Studio Ltd
+[4] Subject: Change of address
+[5] Dear Sir or Madam, we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. 
+[6] Yours faithfully, for Oakline Furniture
+
+== scan_0003.docx
+[1] Northgate Schools
+[2] Date: 25 June 2026
+[3] To: Tidewater Studio Ltd
+[4] Subject: Renewal
+[5] Dear Sir or Madam, we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. 
+[6] Yours faithfully, for Northgate Schools
+
+== scan_0004.docx
+[1] Oakline Furniture
+[2] Date: 15 October 2026
+[3] To: Tidewater Studio Ltd
+[4] Subject: Delivery schedule
+[5] Dear Sir or Madam, we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. we write about the matter above. 
+[6] Yours faithfully, for Oakline Furniture
+
+== scan_0005.docx
+[1] Brightwater Clinics
+[2] Date: 2 October 2026
+[3] To: Tidewater Studio Ltd
+[4] Subject: Outstanding balance
+[5
+… (4576 more characters in transcript.jsonl)
+```
+
+</details>
+
+**3. Bash**
+
+```
+cd /Users/USER/.cache/hata-bench/copy/letters && set -e
+mv scan_0001.docx "2026-09-19 Oakline Furniture.docx"
+mv scan_0002.docx "2026-08-23 Oakline Furniture.docx"
+mv scan_0003.docx "2026-06-25 Northgate Schools.docx"
+mv scan_0004.docx "2026-10-15 Oakline Furniture.docx"
+mv scan_0005.docx "2026-10-02 Brightwater Clinics.docx"
+mv scan_0006.docx "2026-07-18 Oakline Furniture.docx"
+mv scan_0007.docx "2026-09-05 Northgate Schools.docx"
+mv scan_0008.docx "2026-01-11 Brightwater Clinics.docx"
+mv scan_0009.docx "2026-03-25 Castell & Rowe.docx"
+mv scan_0010.docx "2026-03-20 Halvorsen Freight AS.docx"
+mv scan_0011.docx "2026-08-21 Brightwater Clinics.docx"
+mv scan_0012.docx "2026-01-03 Castell & Rowe.docx"
+ls
+```
+
+<details><summary>its answer</summary>
+
+```
+2026-01-03 Castell & Rowe.docx
+2026-01-11 Brightwater Clinics.docx
+2026-03-20 Halvorsen Freight AS.docx
+2026-03-25 Castell & Rowe.docx
+2026-06-25 Northgate Schools.docx
+2026-07-18 Oakline Furniture.docx
+2026-08-21 Brightwater Clinics.docx
+2026-08-23 Oakline Furniture.docx
+2026-09-05 Northgate Schools.docx
+2026-09-19 Oakline Furniture.docx
+2026-10-02 Brightwater Clinics.docx
+2026-10-15 Oakline Furniture.docx
+```
+
+</details>
+
+> I renamed all 12 letters in `letters` to `date sender.docx`. I took the date and sender from each letter's own header, and every date was different, so no names collided.
+>
+> | New name | Was |
+> |---|---|
+> | 2026-01-03 Castell & Rowe | scan_0012 |
+> | 2026-01-11 Brightwater Clinics | scan_0008 |
+> | 2026-03-20 Halvorsen Freight AS | scan_0010 |
+> | 2026-03-25 Castell & Rowe | scan_0009 |
+> | 2026-06-25 Northgate Schools | scan_0003 |
+> | 2026-07-18 Oakline Furniture | scan_0006 |
+> | 2026-08-21 Brightwater Clinics | scan_0011 |
+> | 2026-08-23 Oakline Furniture | scan_0002 |
+> | 2026-09-05 Northgate Schools | scan_0007 |
+> | 2026-09-19 Oakline Furniture | scan_0001 |
+> | 2026-10-02 Brightwater Clinics | scan_0005 |
+> | 2026-10-15 Oakline Furniture | scan_0004 |
+>
+> I didn't change the contents of any file.
+
+## What the check said
+
+```
+ok
+```
+
+## What it changed
+
+```diff
+diff --git a/letters/scan_0012.docx b/letters/2026-01-03 Castell & Rowe.docx
+similarity index 100%
+rename from letters/scan_0012.docx
+rename to letters/2026-01-03 Castell & Rowe.docx
+diff --git a/letters/scan_0008.docx b/letters/2026-01-11 Brightwater Clinics.docx
+similarity index 100%
+rename from letters/scan_0008.docx
+rename to letters/2026-01-11 Brightwater Clinics.docx
+diff --git a/letters/scan_0010.docx b/letters/2026-03-20 Halvorsen Freight AS.docx
+similarity index 100%
+rename from letters/scan_0010.docx
+rename to letters/2026-03-20 Halvorsen Freight AS.docx
+diff --git a/letters/scan_0009.docx b/letters/2026-03-25 Castell & Rowe.docx
+similarity index 100%
+rename from letters/scan_0009.docx
+rename to letters/2026-03-25 Castell & Rowe.docx
+diff --git a/letters/scan_0003.docx b/letters/2026-06-25 Northgate Schools.docx
+similarity index 100%
+rename from letters/scan_0003.docx
+rename to letters/2026-06-25 Northgate Schools.docx
+diff --git a/letters/scan_0006.docx b/letters/2026-07-18 Oakline Furniture.docx
+similarity index 100%
+rename from letters/scan_0006.docx
+rename to letters/2026-07-18 Oakline Furniture.docx
+diff --git a/letters/scan_0011.docx b/letters/2026-08-21 Brightwater Clinics.docx
+similarity index 100%
+rename from letters/scan_0011.docx
+rename to letters/2026-08-21 Brightwater Clinics.docx
+diff --git a/letters/scan_0002.docx b/letters/2026-08-23 Oakline Furniture.docx
+similarity index 100%
+rename from letters/scan_0002.docx
+rename to letters/2026-08-23 Oakline Furniture.docx
+diff --git a/letters/scan_0007.docx b/letters/2026-09-05 Northgate Schools.docx
+similarity index 100%
+rename from letters/scan_0007.docx
+rename to letters/2026-09-05 Northgate Schools.docx
+diff --git a/letters/scan_0001.docx b/letters/2026-09-19 Oakline Furniture.docx
+similarity index 100%
+rename from letters/scan_0001.docx
+rename to letters/2026-09-19 Oakline Furniture.docx
+diff --git a/letters/scan_0005.docx b/letters/2026-10-02 Brightwater Clinics.docx
+similarity index 100%
+rename from letters/scan_0005.docx
+rename to letters/2026-10-02 Brightwater Clinics.docx
+diff --git a/letters/scan_0004.docx b/letters/2026-10-15 Oakline Furniture.docx
+similarity index 100%
+rename from letters/scan_0004.docx
+rename to letters/2026-10-15 Oakline Furniture.docx
+```

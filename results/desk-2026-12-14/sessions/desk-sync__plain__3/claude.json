@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 10970,
+ "stop_reason": "end_turn",
+ "session_id": "466522c5-22d0-4b37-8ef5-b4b7ac5480c4",
+ "total_cost_usd": 0.0735166,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 11728,
+  "cache_read_input_tokens": 119946,
+  "output_tokens": 1459,
+  "output_tokens_details": {
+   "thinking_tokens": 69
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 11728,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 282,
+    "cache_read_input_tokens": 27218,
+    "cache_creation_input_tokens": 533,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 533
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1459,
+   "cacheReadInputTokens": 119946,
+   "cacheCreationInputTokens": 11728,
+   "webSearchRequests": 0,
+   "costUSD": 0.0735166,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 69,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 11728,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I updated both files so their prices match `prices.xlsx`. I re-read the numbers after saving, and both files show the new values. I did not open either file in Word or PowerPoint.\n\n| Product | Old | New |\n|---|---|---|\n| Kestrel 40 Backpack | 184.50 | 199.00 |\n| Headlamp 300 | 34.25 | 36.50 |\n| Down Jacket | 249.00 | 265.00 |\n| Ridge Tent 2 | 410.00 | 389.00 |\n| Summit Stove | 79.90 | unchanged |\n| Trail Socks | 12.00 | unchanged |\n\nI replaced only those number values, in `offer.docx` and on the \"Prices\" slide of `deck.pptx`. Formatting, layout and all other text are as they were. I kept the two-decimal format the files already used.",
+ "ttft_ms": 1896,
+ "type": "result",
+ "duration_ms": 12389,
+ "uuid": "2102355b-e1bb-4dcd-9700-7f6aeb1acbca",
+ "ttft_stream_ms": 848,
+ "time_to_request_ms": 224,
+ "first_content_frame_ms": 848,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

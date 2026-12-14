@@ -1,0 +1,112 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/7b4f2971-fe6f-42f9-9c9c-7256aeddf036.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 29190,
+ "input": 16,
+ "cache_write": 13165,
+ "cache_read": 203963,
+ "output": 1331,
+ "price": 53397.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17939,
+   "price": 32761.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8216.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 3351,
+   "price": 7530.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3711.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 182,
+   "price": 703.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 40,
+   "price": 200.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 166.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 60,
+   "price": 110.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "ls -la /tmp/w /tmp/w/outer",
+   "tokens": 1446,
+   "sent": 5,
+   "price": 2347.0
+  },
+  {
+   "what": "Bash",
+   "about": "B=$(mktemp -d /tmp/q2work.XXXXXX) && echo $B && mkdir $B/outer $B/y25 && cd $B/outer && un…",
+   "tokens": 349,
+   "sent": 4,
+   "price": 543.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/q2work.kYiexp/y25 && cat notes/handover.txt; for m in 04 05 06; do echo == $m; hea…",
+   "tokens": 353,
+   "sent": 3,
+   "price": 526.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && unzip -l backups.zip | head -50",
+   "tokens": 269,
+   "sent": 7,
+   "price": 473.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/q2work.kYiexp/y25/months && python3 -I - <<'E'",
+   "tokens": 199,
+   "sent": 2,
+   "price": 283.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/w/outer && cd /tmp/w/outer && unzip -q /Users/USER/.cache/hata-bench…",
+   "tokens": 60,
+   "sent": 6,
+   "price": 102.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir q2 && cp /tmp/q2work.kYiexp/y25/months/2025-0{4,5,6}.csv q2/ && ls q2",
+   "tokens": 17,
+   "sent": 1,
+   "price": 24.0
+  }
+ ]
+}
