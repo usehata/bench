@@ -1,0 +1,146 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/40ca16c4-013c-4d70-a2e9-3561dd619553.jsonl",
+ "requests": 11,
+ "compactions": 0,
+ "context": 56302,
+ "input": 22,
+ "cache_write": 40277,
+ "cache_read": 482585,
+ "output": 7305,
+ "price": 165360.0,
+ "rows": [
+  {
+   "what": "Bash",
+   "calls": 10,
+   "tokens": 16736,
+   "price": 60602.0
+  },
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17969,
+   "price": 48772.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 11460,
+   "price": 30080.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 12211.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 893,
+   "price": 6057.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5515.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 343,
+   "price": 1740.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 247.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 28,
+   "price": 135.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x && cat ppt/presentation.xml | head -50; cat ppt/_rels/presentation.xml.rels; for…",
+   "tokens": 7458,
+   "sent": 9,
+   "price": 18893.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/u && S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 1302,
+   "sent": 7,
+   "price": 3064.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/u && python3 - <<'E'",
+   "tokens": 1190,
+   "sent": 3,
+   "price": 2370.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls && mkdir -p /tmp/x && cd /tmp/x && unzip -oq /Users/USER/.cache/hata-bench/copy…",
+   "tokens": 883,
+   "sent": 10,
+   "price": 2319.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/u && grep -o '<a:t>[^<]*</a:t>' ppt/slides/slide7.xml | tr '\\n' ' '; grep -c rId11…",
+   "tokens": 325,
+   "sent": 4,
+   "price": 676.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && for f in $(unzip -Z1 out.pptx | grep -E '\\.(xml|rels)$'); do unzip -p out.pptx …",
+   "tokens": 347,
+   "sent": 2,
+   "price": 659.0
+  },
+  {
+   "what": "Bash",
+   "about": "S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 185,
+   "sent": 8,
+   "price": 453.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/u && S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 164,
+   "sent": 6,
+   "price": 371.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/u && grep -o '<a:t>[0-9.]*</a:t>' ppt/slides/slide3.xml | tr '\\n' ' '; grep -o 'Oc…",
+   "tokens": 81,
+   "sent": 5,
+   "price": 177.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && unzip -p out.pptx '\\[Content_Types\\].xml' | xmllint --noout - && echo ok && cp …",
+   "tokens": 49,
+   "sent": 1,
+   "price": 89.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:pptx",
+   "tokens": 15,
+   "sent": 10,
+   "price": 40.0
+  }
+ ]
+}

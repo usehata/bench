@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 10669,
+ "stop_reason": "end_turn",
+ "session_id": "54655ac7-c15b-46ce-a1b6-fa3a9c139d57",
+ "total_cost_usd": 0.07893259999999999,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 12406,
+  "cache_read_input_tokens": 169446,
+  "output_tokens": 1234,
+  "output_tokens_details": {
+   "thinking_tokens": 45
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12406,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 343,
+    "cache_read_input_tokens": 30831,
+    "cache_creation_input_tokens": 793,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 793
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 1234,
+   "cacheReadInputTokens": 169446,
+   "cacheCreationInputTokens": 12406,
+   "webSearchRequests": 0,
+   "costUSD": 0.07893259999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 45,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 12406,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 11,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`delivery.zip` is done and now holds 5 files. The final listing and a re-read of the inner config confirm it.\n\n- **Port:** `config/app.json` inside `logs.tar.gz` now has `\"port\": 9090`, and the rest of the file is unchanged.\n- **`.tmp` files:** I removed `cache/a.tmp` and `cache/deep/b.tmp` from the zip, and `old/x.tmp` from `logs.tar.gz`.\n- **`NOTES.txt`:** it is now at `docs/NOTES.txt`.\n\nThe 5 files in the zip are:\n- `docs/readme.txt`\n- `docs/NOTES.txt`\n- `data/2026-q1.csv`\n- `data/2026-q2.csv`\n- `logs.tar.gz`\n\nI counted `logs.tar.gz` as one file, as the archive listing does. The files inside it (`app.log`, `old/keep.log`, `config/app.json`) are not counted separately. Counting those instead of the tarball would make 7.",
+ "ttft_ms": 1324,
+ "type": "result",
+ "duration_ms": 11964,
+ "uuid": "de2d989c-64e6-450f-8c16-4d31231eef4d",
+ "ttft_stream_ms": 1039,
+ "time_to_request_ms": 167,
+ "first_content_frame_ms": 1039,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

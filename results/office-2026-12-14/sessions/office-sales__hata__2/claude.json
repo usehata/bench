@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 9431,
+ "stop_reason": "end_turn",
+ "session_id": "596d630b-4aff-4e15-a730-11afc8f36d5d",
+ "total_cost_usd": 0.0915442,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 15546,
+  "cache_read_input_tokens": 164502,
+  "output_tokens": 1289,
+  "output_tokens_details": {
+   "thinking_tokens": 77
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15546,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 351,
+    "cache_read_input_tokens": 37387,
+    "cache_creation_input_tokens": 451,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 451
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1289,
+   "cacheReadInputTokens": 164502,
+   "cacheCreationInputTokens": 15546,
+   "webSearchRequests": 0,
+   "costUSD": 0.0915442,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 77,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15546,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I added the Revenue column to the Sales sheet and created the Summary sheet in `sales.xlsx`. I unzipped the saved file and checked that the formulas and their computed values are both stored in it, so your import script will get the values without Excel.\n\n- **Sales:** F1 is \"Revenue\" and F2:F121 each hold `=D*E` (units times unit price). F2, for example, stores 890.5.\n- **Summary:** A1 is \"Region\" and B1 is \"Revenue\". Rows 2–5 are the regions in alphabetical order, each with a `SUMIF` over Sales. Row 6 is \"Total\" and sums the four.\n\n| Region | Revenue |\n|---|---|\n| Americas | 77,188.30 |\n| APAC | 57,076.10 |\n| EMEA | 69,508.10 |\n| Nordics | 78,397.30 |\n| Total | 282,169.80 |\n\nI ordered the regions case-insensitively, so Americas comes before APAC. Sorting by raw character codes would put APAC first, so say so if you want that order.",
+ "ttft_ms": 918,
+ "type": "result",
+ "duration_ms": 10903,
+ "uuid": "28b30d47-422d-4655-b605-f75c8e439cce",
+ "ttft_stream_ms": 748,
+ "time_to_request_ms": 110,
+ "first_content_frame_ms": 748,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

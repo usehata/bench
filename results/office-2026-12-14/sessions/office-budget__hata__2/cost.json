@@ -1,0 +1,110 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/b68161b8-2e91-4729-9544-8cb2f9b961d0.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 33845,
+ "input": 8,
+ "cache_write": 11551,
+ "cache_read": 120297,
+ "output": 834,
+ "price": 39310.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23768,
+   "price": 27808.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5264.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2377.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1637,
+   "price": 1916.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "calls": 4,
+   "tokens": 779,
+   "price": 1094.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 148,
+   "price": 376.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "calls": 1,
+   "tokens": 78,
+   "price": 172.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 30,
+   "price": 107.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 106.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 89.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · sheet_read",
+   "about": "budget.xlsx",
+   "tokens": 273,
+   "sent": 2,
+   "price": 292.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "about": "budget.xlsx",
+   "tokens": 148,
+   "sent": 3,
+   "price": 166.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "about": "budget.xlsx",
+   "tokens": 149,
+   "sent": 2,
+   "price": 160.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "about": "budget.xlsx",
+   "tokens": 107,
+   "sent": 1,
+   "price": 109.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "about": "budget.xlsx",
+   "tokens": 44,
+   "sent": 2,
+   "price": 48.0
+  }
+ ]
+}

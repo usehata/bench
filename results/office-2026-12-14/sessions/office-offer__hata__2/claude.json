@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 19967,
+ "stop_reason": "end_turn",
+ "session_id": "9960930f-b04d-4a2e-9cf7-5d742ab31dac",
+ "total_cost_usd": 0.0981171,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 14032,
+  "cache_read_input_tokens": 74971,
+  "output_tokens": 3448,
+  "output_tokens_details": {
+   "thinking_tokens": 33
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14032,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 388,
+    "cache_read_input_tokens": 29060,
+    "cache_creation_input_tokens": 2965,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2965
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 3448,
+   "cacheReadInputTokens": 74971,
+   "cacheCreationInputTokens": 14032,
+   "webSearchRequests": 0,
+   "costUSD": 0.0981171,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 33,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14032,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 4,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `offer.docx` next to `offer.json`. I confirmed that all its XML parts parse, but I haven't opened it in Word or another viewer.\n\n- **Heading:** \"Offer of employment\" uses the real Heading 1 style.\n- **Salutation and welcome:** the letter opens \"Dear Imogen,\" and a short welcome paragraph follows.\n- **Table:** two columns with the rows Position, Start date, Salary and Location. The values are Senior Product Designer, 12 January 2027, USD 148,000 a year and Lisbon.\n- **Closing:** a short \"We look forward to welcoming you.\" line and \"Sincerely,\" come after the table. The letter ends with \"Rafael Oyelaran, Head of People\".\n- **Page setup:** the page is A4 with 2.54 cm margins. The footer shows the page number, centred, as a live field.\n\npython-docx wouldn't import here because of an lxml architecture mismatch, so a small script builds the file directly from OOXML. It's at `/tmp/gen/make.py`, outside the project, and you can re-run it with `python3 -I /tmp/gen/make.py offer.json offer.docx`.",
+ "ttft_ms": 1178,
+ "type": "result",
+ "duration_ms": 21386,
+ "uuid": "202553ed-ce0e-4788-8b41-6067cdc57691",
+ "ttft_stream_ms": 860,
+ "time_to_request_ms": 167,
+ "first_content_frame_ms": 860,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

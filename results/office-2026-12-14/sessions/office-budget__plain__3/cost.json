@@ -1,0 +1,104 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/dd2a17f3-95c4-4f3e-a66b-28f19e8409f8.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 33887,
+ "input": 10,
+ "cache_write": 17862,
+ "cache_read": 132292,
+ "output": 1529,
+ "price": 56608.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17944,
+   "price": 28934.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 4359,
+   "price": 9200.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7254.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 4229,
+   "price": 6542.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3277.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 144,
+   "price": 682.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 142,
+   "price": 479.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 147.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 30,
+   "price": 94.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /tmp && python3 - <<'E'",
+   "tokens": 2615,
+   "sent": 2,
+   "price": 3690.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 -I - <<'E'",
+   "tokens": 419,
+   "sent": 3,
+   "price": 619.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && python3 - <<'E'",
+   "tokens": 296,
+   "sent": 1,
+   "price": 398.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && which libreoffice soffice; python3 -c \"import openpyxl;print(openpyxl.__version_…",
+   "tokens": 129,
+   "sent": 4,
+   "price": 200.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:xlsx",
+   "tokens": 16,
+   "sent": 4,
+   "price": 25.0
+  }
+ ]
+}

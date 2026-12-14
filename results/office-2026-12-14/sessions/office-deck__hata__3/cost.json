@@ -1,0 +1,151 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/39e40cbf-ecfb-4b4f-b3a7-abe54cdbcd91.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 40089,
+ "input": 12,
+ "cache_write": 17795,
+ "cache_read": 194982,
+ "output": 1694,
+ "price": 63570.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23798,
+   "price": 37898.0
+  },
+  {
+   "what": "hata · slides_edit",
+   "calls": 3,
+   "tokens": 6557,
+   "price": 9387.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7164.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3236.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1637,
+   "price": 2607.0
+  },
+  {
+   "what": "hata · slides_read",
+   "calls": 4,
+   "tokens": 453,
+   "price": 1123.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 222,
+   "price": 796.0
+  },
+  {
+   "what": "hata · slides_manage",
+   "calls": 3,
+   "tokens": 277,
+   "price": 757.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 66,
+   "price": 298.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 99,
+   "price": 158.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 145.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · slides_edit",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 2126,
+   "sent": 3,
+   "price": 2980.0
+  },
+  {
+   "what": "hata · slides_edit",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 2094,
+   "sent": 3,
+   "price": 2936.0
+  },
+  {
+   "what": "hata · slides_edit",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 2186,
+   "sent": 1,
+   "price": 2785.0
+  },
+  {
+   "what": "hata · slides_read",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 112,
+   "sent": 4,
+   "price": 165.0
+  },
+  {
+   "what": "hata · slides_read",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 85,
+   "sent": 4,
+   "price": 125.0
+  },
+  {
+   "what": "hata · slides_read",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 67,
+   "sent": 4,
+   "price": 99.0
+  },
+  {
+   "what": "hata · slides_manage",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 73,
+   "sent": 2,
+   "price": 98.0
+  },
+  {
+   "what": "hata · slides_read",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 50,
+   "sent": 5,
+   "price": 76.0
+  },
+  {
+   "what": "hata · slides_manage",
+   "about": "Open with the customer story.",
+   "tokens": 45,
+   "sent": 3,
+   "price": 63.0
+  },
+  {
+   "what": "hata · slides_manage",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 40,
+   "sent": 1,
+   "price": 51.0
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 9195,
+ "stop_reason": "end_turn",
+ "session_id": "0d3467a6-f186-417d-8d69-05464ec21d92",
+ "total_cost_usd": 0.082801,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 14759,
+  "cache_read_input_tokens": 107250,
+  "output_tokens": 1302,
+  "output_tokens_details": {
+   "thinking_tokens": 88
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14759,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 356,
+    "cache_read_input_tokens": 31026,
+    "cache_creation_input_tokens": 1726,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1726
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1302,
+   "cacheReadInputTokens": 107250,
+   "cacheCreationInputTokens": 14759,
+   "webSearchRequests": 0,
+   "costUSD": 0.082801,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 88,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14759,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made `board.pptx` with six slides. I only looked at a rendered picture of the Numbers slide, not the other five.\n\n1. **Board update:** the title slide, with \"November 2026\" as the date. That is the date written in `brief.md`. Today is 2026-12-14, so say if you want that date instead.\n2. **Where we are:** two bullets.\n3. **Numbers:** a column chart of revenue by quarter from `numbers.csv` (Q1 10.4, Q2 12.2, Q3 13.4, Q4 15.1, in $M). It is a native PowerPoint chart, so you can edit its data in PowerPoint.\n4. **Customers:** two bullets.\n5. **Team:** one bullet.\n6. **Ask:** one bullet.\n\nThe brief's text for Numbers (\"see numbers.csv. Show it as a bar chart.\") reads as an instruction, so I left it off the slide. The slide has just the title and the chart.\n\nI used vertical bars, which is what PowerPoint calls a column chart. If you meant horizontal bars, that's a quick change.",
+ "ttft_ms": 1060,
+ "type": "result",
+ "duration_ms": 9399,
+ "uuid": "d1a0266c-a2bb-4088-b287-ebc1047b36d7",
+ "ttft_stream_ms": 737,
+ "time_to_request_ms": 140,
+ "first_content_frame_ms": 738,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

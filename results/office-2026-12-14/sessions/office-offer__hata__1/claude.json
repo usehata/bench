@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 12657,
+ "stop_reason": "end_turn",
+ "session_id": "eb678c4b-535b-4927-8afd-0d8967b7e3bd",
+ "total_cost_usd": 0.08334330000000001,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 14899,
+  "cache_read_input_tokens": 77413,
+  "output_tokens": 1599,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14899,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 311,
+    "cache_read_input_tokens": 31503,
+    "cache_creation_input_tokens": 1389,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1389
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 1599,
+   "cacheReadInputTokens": 77413,
+   "cacheCreationInputTokens": 14899,
+   "webSearchRequests": 0,
+   "costUSD": 0.08334330000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 14899,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `offer.docx` from `offer.json`. I checked the text by converting the file to plain text, but I didn't render it to look at the layout.\n\n- **Heading:** \"Offer of employment\" is a real Heading 1.\n- **Opening:** it starts \"Dear Imogen,\", followed by a short welcome paragraph.\n- **Table:** two columns with the rows Position (Senior Product Designer), Start date (12 January 2027), Salary (USD 148,000 a year) and Location (Lisbon).\n- **Signature:** the letter ends with \"Sincerely,\" and then Rafael Oyelaran, Head of People.\n- **Page:** A4, with the page number centred in the footer.\n\nI wrote the welcome wording myself, since the JSON only has the facts. It says \"We are delighted to offer you the role of Senior Product Designer\", then thanks them for the process and looks forward to welcoming them. Edit it if you want a different tone.",
+ "ttft_ms": 1807,
+ "type": "result",
+ "duration_ms": 14279,
+ "uuid": "43133d94-06da-4d8d-abee-0f08fe8ae1d2",
+ "ttft_stream_ms": 1480,
+ "time_to_request_ms": 243,
+ "first_content_frame_ms": 1480,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

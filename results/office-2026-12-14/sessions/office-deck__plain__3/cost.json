@@ -1,0 +1,125 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/2664bbb8-a7a3-43f9-955a-ce171770f358.jsonl",
+ "requests": 8,
+ "compactions": 0,
+ "context": 46501,
+ "input": 16,
+ "cache_write": 30476,
+ "cache_read": 289578,
+ "output": 2867,
+ "price": 104261.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17971,
+   "price": 39462.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 8875,
+   "price": 23707.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 11029,
+   "price": 23331.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9879.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4462.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 400,
+   "price": 2325.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 182,
+   "price": 786.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 200.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 26,
+   "price": 110.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /tmp/un/ppt/slides; for f in slide*.xml; do echo \"== $f\"; cat _rels/$f.rels | grep -o '…",
+   "tokens": 4249,
+   "sent": 5,
+   "price": 8293.0
+  },
+  {
+   "what": "Bash",
+   "about": "S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 1518,
+   "sent": 6,
+   "price": 3086.0
+  },
+  {
+   "what": "Bash",
+   "about": "git checkout deck.pptx && /tmp/venv/bin/python - <<'E'",
+   "tokens": 617,
+   "sent": 1,
+   "price": 1004.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat > /tmp/edit.py <<'E'",
+   "tokens": 534,
+   "sent": 2,
+   "price": 913.0
+  },
+  {
+   "what": "Bash",
+   "about": "for p in /usr/bin/python3 /opt/homebrew/bin/python3 python3.12 python3.11 python3.13; do e…",
+   "tokens": 153,
+   "sent": 4,
+   "price": 286.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && /usr/bin/python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q python-pptx …",
+   "tokens": 98,
+   "sent": 3,
+   "price": 176.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:pptx",
+   "tokens": 14,
+   "sent": 7,
+   "price": 31.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls",
+   "tokens": 3,
+   "sent": 7,
+   "price": 7.0
+  }
+ ]
+}

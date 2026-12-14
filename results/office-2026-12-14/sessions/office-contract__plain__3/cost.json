@@ -1,0 +1,91 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/2b585a33-e05c-4870-ae61-5d38b30cbbba.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 31617,
+ "input": 10,
+ "cache_write": 15592,
+ "cache_read": 121480,
+ "output": 1899,
+ "price": 52837.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17960,
+   "price": 28890.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 5773,
+   "price": 11772.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7237.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3269.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 224,
+   "price": 751.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 136,
+   "price": 638.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 146.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 83,
+   "price": 135.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /tmp/cx_work/x && cat word/document.xml; echo; cat word/header1.xml; echo; cat word/foo…",
+   "tokens": 4063,
+   "sent": 2,
+   "price": 5719.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/cx_work/x && unzip -q -o /Users/USER/.cache/hata-bench/copy/contract…",
+   "tokens": 270,
+   "sent": 3,
+   "price": 399.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/cx_work && cat > edit.py <<'E'",
+   "tokens": 239,
+   "sent": 1,
+   "price": 320.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls && mkdir -p /tmp/cx && cd /tmp/cx && rm -rf * && unzip -q -o /Users/USER/.cache…",
+   "tokens": 108,
+   "sent": 4,
+   "price": 167.0
+  }
+ ]
+}

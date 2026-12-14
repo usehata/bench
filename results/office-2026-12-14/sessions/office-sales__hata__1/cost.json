@@ -1,0 +1,116 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/e772689f-5127-4c7c-b7f7-ab67f2b1974c.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 37956,
+ "input": 10,
+ "cache_write": 15662,
+ "cache_read": 164647,
+ "output": 1419,
+ "price": 54894.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23782,
+   "price": 34588.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6543.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "calls": 1,
+   "tokens": 2637,
+   "price": 3709.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2955.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1637,
+   "price": 2381.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "calls": 2,
+   "tokens": 908,
+   "price": 1850.0
+  },
+  {
+   "what": "Bash",
+   "calls": 2,
+   "tokens": 522,
+   "price": 1296.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 231,
+   "price": 701.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 128,
+   "price": 557.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 124,
+   "price": 181.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 132.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · sheet_read",
+   "about": "sales.xlsx",
+   "tokens": 2627,
+   "sent": 4,
+   "price": 3662.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "about": "sales.xlsx",
+   "tokens": 493,
+   "sent": 3,
+   "price": 657.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x && grep -o '<c r=\"B[2-6]\".\\{0,160\\}' xl/worksheets/sheet2.xml | head -3; grep -o…",
+   "tokens": 297,
+   "sent": 1,
+   "price": 360.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "about": "sales.xlsx",
+   "tokens": 204,
+   "sent": 3,
+   "price": 273.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && rm -rf x && mkdir x && cd x && unzip -q -o /Users/USER/.cache/hata-benc…",
+   "tokens": 10,
+   "sent": 2,
+   "price": 13.0
+  }
+ ]
+}

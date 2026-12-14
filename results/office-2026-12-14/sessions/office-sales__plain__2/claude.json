@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 17192,
+ "stop_reason": "end_turn",
+ "session_id": "e2865e4d-ae87-4458-a33c-298cdff03c53",
+ "total_cost_usd": 0.1015489,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 16865,
+  "cache_read_input_tokens": 132389,
+  "output_tokens": 2083,
+  "output_tokens_details": {
+   "thinking_tokens": 139
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16865,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 409,
+    "cache_read_input_tokens": 31914,
+    "cache_creation_input_tokens": 974,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 974
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 2083,
+   "cacheReadInputTokens": 132389,
+   "cacheCreationInputTokens": 16865,
+   "webSearchRequests": 0,
+   "costUSD": 0.1015489,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 139,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16865,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`sales.xlsx` now has the Revenue column and the Summary sheet. Each formula cell stores its computed value as well as the formula, so your import script can read the values without Excel. The recalculation reported 125 formulas and no errors.\n\n- **Sales:** F1 is \"Revenue\". F2:F121 hold `=D{r}*E{r}`, formatted `#,##0.00`.\n- **Summary:** A1 is \"Region\" and B1 is \"Revenue\". Rows 2–5 list the regions alphabetically, and B uses `=SUMIF(Sales!$B$2:$B$121, A2, Sales!$F$2:$F$121)`. Row 6 is \"Total\", with `=SUM(B2:B5)`.\n\n| Region | Revenue |\n|---|---|\n| APAC | 57,076.10 |\n| Americas | 77,188.30 |\n| EMEA | 69,508.10 |\n| Nordics | 78,397.30 |\n| **Total** | **282,169.80** |\n\nThe workbook also contained an orphaned second worksheet file that wasn't registered in the workbook, plus leftover Word document parts. Saving with openpyxl dropped them, so the file now holds only the Sales and Summary sheets.",
+ "ttft_ms": 2007,
+ "type": "result",
+ "duration_ms": 23370,
+ "uuid": "675ce7f7-ff4d-4f4c-9939-d490df1780af",
+ "ttft_stream_ms": 1708,
+ "time_to_request_ms": 189,
+ "first_content_frame_ms": 1708,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

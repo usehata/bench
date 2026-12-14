@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 11273,
+ "stop_reason": "end_turn",
+ "session_id": "71fb2949-f0bc-4298-94fc-3a96411200f9",
+ "total_cost_usd": 0.1191628,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 23002,
+  "cache_read_input_tokens": 149248,
+  "output_tokens": 1221,
+  "output_tokens_details": {
+   "thinking_tokens": 222
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 23002,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 257,
+    "cache_read_input_tokens": 36703,
+    "cache_creation_input_tokens": 2322,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2322
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1221,
+   "cacheReadInputTokens": 149248,
+   "cacheCreationInputTokens": 23002,
+   "webSearchRequests": 0,
+   "costUSD": 0.1191628,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 222,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 23002,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made `slide-1.png` to `slide-6.png` in `/Users/USER/.cache/hata-bench/copy/`. Each is 1500×1125 pixels. I opened only slide 1 (the \"Q3 Review\" title slide) to check it. I didn't look at slides 2–6.\n\nI had PowerPoint open `deck.pptx` and save it as a PDF, so the layout and fonts are PowerPoint's own. I then converted that PDF's 6 pages to PNGs with `pdftoppm` at 150 dpi. I didn't use LibreOffice for the rendering.\n\n`/tmp/out/` held other files before I started (`s-1.png`, `r-1.png` and others). I left them alone and only wrote `deck.pdf` there.",
+ "ttft_ms": 1376,
+ "type": "result",
+ "duration_ms": 17509,
+ "uuid": "25d92152-a22a-495d-b909-6e1d9c9977f9",
+ "ttft_stream_ms": 1128,
+ "time_to_request_ms": 290,
+ "first_content_frame_ms": 1129,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

@@ -1,0 +1,128 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/0d8c0eb3-79d0-4279-891b-0060dfe62508.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 35713,
+ "input": 12,
+ "cache_write": 13419,
+ "cache_read": 152497,
+ "output": 807,
+ "price": 46135.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23771,
+   "price": 30776.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5825.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 2591,
+   "price": 2877.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2631.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1637,
+   "price": 2120.0
+  },
+  {
+   "what": "Bash",
+   "calls": 2,
+   "tokens": 332,
+   "price": 747.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 132,
+   "price": 357.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 75,
+   "price": 288.0
+  },
+  {
+   "what": "hata · slides_print",
+   "calls": 1,
+   "tokens": 84,
+   "price": 230.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 52,
+   "price": 122.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 118.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 33,
+   "price": 43.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 2.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "slide-1.png",
+   "tokens": 2562,
+   "sent": 1,
+   "price": 2764.0
+  },
+  {
+   "what": "Bash",
+   "about": "pdftoppm -png -scale-to-x 1600 -scale-to-y -1 /tmp/deckout/deck.pdf slide && ls; for f in …",
+   "tokens": 160,
+   "sent": 2,
+   "price": 181.0
+  },
+  {
+   "what": "Bash",
+   "about": "which pdftoppm magick mutool gs; python3 -c \"import fitz\" 2>&1",
+   "tokens": 37,
+   "sent": 3,
+   "price": 45.0
+  },
+  {
+   "what": "hata · slides_print",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 36,
+   "sent": 3,
+   "price": 43.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__hata__slides_print",
+   "tokens": 31,
+   "sent": 4,
+   "price": 39.0
+  }
+ ]
+}

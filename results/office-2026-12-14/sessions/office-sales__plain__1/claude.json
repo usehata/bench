@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 20045,
+ "stop_reason": "end_turn",
+ "session_id": "4761b9bf-f613-4281-92dc-a20cd507db23",
+ "total_cost_usd": 0.10119829999999999,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 16309,
+  "cache_read_input_tokens": 131623,
+  "output_tokens": 2278,
+  "output_tokens_details": {
+   "thinking_tokens": 238
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16309,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 493,
+    "cache_read_input_tokens": 31246,
+    "cache_creation_input_tokens": 1086,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1086
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 2278,
+   "cacheReadInputTokens": 131623,
+   "cacheCreationInputTokens": 16309,
+   "webSearchRequests": 0,
+   "costUSD": 0.10119829999999999,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 238,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16309,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I added the Revenue column to `sales.xlsx` and created the Summary sheet. The formulas and their computed values are both stored in the file. I recalculated it in LibreOffice, which reported 125 formulas and no errors. I also read the file back to confirm the values are stored.\n\n- **Sales!F:** F1 is \"Revenue\" and F2:F121 are `=D{r}*E{r}`, for example `=D2*E2` giving 890.5. I formatted them as `#,##0.00`.\n- **Summary:** A1 is Region and B1 is Revenue. The regions run from A2 down, with revenue in column B as `=SUMIFS(Sales!$F$2:$F$121,Sales!$B$2:$B$121,A2)`. The last row is Total, `=SUM(B2:B5)`.\n\n| Region | Revenue |\n|---|---|\n| Americas | 77,188.30 |\n| APAC | 57,076.10 |\n| EMEA | 69,508.10 |\n| Nordics | 78,397.30 |\n| Total | 282,169.80 |\n\nThe total matches the sum of the Sales revenue column. I sorted the regions case-insensitively, so Americas comes before APAC. A plain code-point sort would put APAC first. The region list is typed in, so a new region in Sales won't appear in Summary unless you add a row for it.",
+ "ttft_ms": 2256,
+ "type": "result",
+ "duration_ms": 28091,
+ "uuid": "e16dde1d-2fd1-4541-843e-7fa831c50a23",
+ "ttft_stream_ms": 2009,
+ "time_to_request_ms": 194,
+ "first_content_frame_ms": 2009,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

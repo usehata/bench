@@ -1,0 +1,118 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/f0d7a4d9-22ca-432c-99f5-708339bcafad.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 39852,
+ "input": 14,
+ "cache_write": 23827,
+ "cache_read": 212517,
+ "output": 2090,
+ "price": 79370.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17941,
+   "price": 36466.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 8405,
+   "price": 19490.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 9144.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 4229,
+   "price": 8273.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4130.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 230,
+   "price": 1013.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 98,
+   "price": 554.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 185.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 30,
+   "price": 114.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cat > /tmp/dump.py <<'E'",
+   "tokens": 3800,
+   "sent": 4,
+   "price": 6832.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && python3 dump.py /Users/USER/.cache/hata-bench/copy/budget.xlsx | awk '/…",
+   "tokens": 2422,
+   "sent": 3,
+   "price": 4166.0
+  },
+  {
+   "what": "Bash",
+   "about": "python3 -I - <<'E'",
+   "tokens": 419,
+   "sent": 5,
+   "price": 786.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 220,
+   "sent": 2,
+   "price": 362.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && python3 - <<'E'",
+   "tokens": 220,
+   "sent": 1,
+   "price": 344.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && which libreoffice soffice; python3 -c \"import openpyxl;print(openpyxl.__version_…",
+   "tokens": 129,
+   "sent": 6,
+   "price": 252.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:xlsx",
+   "tokens": 16,
+   "sent": 6,
+   "price": 32.0
+  }
+ ]
+}

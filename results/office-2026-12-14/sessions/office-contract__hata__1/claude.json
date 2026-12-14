@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 12787,
+ "stop_reason": "end_turn",
+ "session_id": "d61ef843-7c95-44c7-b8db-00d5f60fbe58",
+ "total_cost_usd": 0.0727948,
+ "usage": {
+  "input_tokens": 8,
+  "cache_creation_input_tokens": 12168,
+  "cache_read_input_tokens": 121068,
+  "output_tokens": 1200,
+  "output_tokens_details": {
+   "thinking_tokens": 162
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12168,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 345,
+    "cache_read_input_tokens": 33916,
+    "cache_creation_input_tokens": 544,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 544
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 1200,
+   "cacheReadInputTokens": 121068,
+   "cacheCreationInputTokens": 12168,
+   "webSearchRequests": 0,
+   "costUSD": 0.0727948,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 162,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 12168,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I've made all four changes in `contract.docx`. I re-read the document afterwards and the text is right. I didn't check how the new row looks in Word.\n\n- **Client name:** Brightwater Ltd is now Northgate Holdings plc in all 7 places. That covers the header, the footer, the body text and the signature line.\n- **Start date:** the work now starts on 1 June 2026.\n- **Fees table:** a new Onboarding row (quantity 1, amount 1,200.00) sits just before Total.\n- **Total:** it is now 9,650.00. That is the old 8,450.00 plus 1,200.00.\n\nThe old total counts Support as a single 750.00, not 3 × 750 = 2,250. I kept that logic, so the Total is the plain sum of the Amount column. If Support should be billed for all three months, the Total would be 11,900.00 instead. Tell me if you want that.\n\nMy first edit put the new amounts in the wrong cells, because the row numbers shifted after the insert. I fixed that straight away, and the table now reads correctly.",
+ "ttft_ms": 1929,
+ "type": "result",
+ "duration_ms": 13048,
+ "uuid": "5ce8255b-7578-4224-b121-6e1269cabfb2",
+ "ttft_stream_ms": 1739,
+ "time_to_request_ms": 211,
+ "first_content_frame_ms": 1739,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

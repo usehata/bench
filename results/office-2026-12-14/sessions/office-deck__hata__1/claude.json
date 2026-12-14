@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 16863,
+ "stop_reason": "end_turn",
+ "session_id": "574ab99c-61d0-4bc1-af9c-57a1024c920a",
+ "total_cost_usd": 0.1103448,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 18019,
+  "cache_read_input_tokens": 195048,
+  "output_tokens": 1874,
+  "output_tokens_details": {
+   "thinking_tokens": 167
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18019,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 275,
+    "cache_read_input_tokens": 37783,
+    "cache_creation_input_tokens": 2528,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2528
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 1874,
+   "cacheReadInputTokens": 195048,
+   "cacheCreationInputTokens": 18019,
+   "webSearchRequests": 0,
+   "costUSD": 0.1103448,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 167,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 18019,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 12,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I've finished all four changes to `deck.pptx`, and the deck now has 6 slides. I checked the result against the slide read-backs and previews, but I didn't open the file in PowerPoint.\n\n- **Slide 1:** The subtitle now reads \"October 2026\", and the speaker note is \"Open with the customer story.\"\n- **Revenue:** The EMEA figure for Q3 is now 4.8 instead of 4.1.\n- **Old roadmap:** I deleted the slide.\n- **Hiring:** The new slide sits right after Risks, with the three points you gave. I made it by duplicating Risks, so it has the same layout and formatting. I then replaced the title and bullets. The new slide has no speaker notes.\n\nThe slide order is now Q3 Review, Highlights, Revenue, Risks, Hiring, Next steps.",
+ "ttft_ms": 1808,
+ "type": "result",
+ "duration_ms": 17090,
+ "uuid": "211663d4-d64e-4831-beda-0d98f066e23e",
+ "ttft_stream_ms": 1525,
+ "time_to_request_ms": 154,
+ "first_content_frame_ms": 1525,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

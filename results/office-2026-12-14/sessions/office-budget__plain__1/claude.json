@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 11060,
+ "stop_reason": "end_turn",
+ "session_id": "be18064e-2447-4f90-af94-e73a67fbb755",
+ "total_cost_usd": 0.0961204,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 16891,
+  "cache_read_input_tokens": 131164,
+  "output_tokens": 1542,
+  "output_tokens_details": {
+   "thinking_tokens": 78
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16891,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 267,
+    "cache_read_input_tokens": 32165,
+    "cache_creation_input_tokens": 749,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 749
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1542,
+   "cacheReadInputTokens": 131164,
+   "cacheCreationInputTokens": 16891,
+   "webSearchRequests": 0,
+   "costUSD": 0.0961204,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 78,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 16891,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I set the discount to 15% (`Inputs!B1`) and the Nordics cost share to 58% (`Inputs!B7`). The new total profit is about **$106,459** (106,459.18), on revenue of $239,844 and a total margin of 44.39%.\n\n**APAC** now has the lowest margin, at 40.0%. The other regions are:\n\n| Region | Profit | Margin |\n|---|---|---|\n| Americas | $29,525 | 45.0% |\n| APAC | $19,406 | 40.0% |\n| EMEA | $29,541 | 50.0% |\n| Nordics | $27,988 | 42.0% |\n\nAll 140 formulas are still formulas. I recalculated the file in LibreOffice with no errors, and the computed values are now stored in `budget.xlsx` for your import.",
+ "ttft_ms": 975,
+ "type": "result",
+ "duration_ms": 17123,
+ "uuid": "05269fed-16b2-4fa1-8623-f31391052bad",
+ "ttft_stream_ms": 728,
+ "time_to_request_ms": 188,
+ "first_content_frame_ms": 728,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

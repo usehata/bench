@@ -1,0 +1,104 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/620b2007-abef-41a8-b2fb-8bc0510d06df.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 38145,
+ "input": 10,
+ "cache_write": 22120,
+ "cache_read": 139409,
+ "output": 1698,
+ "price": 66681.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17940,
+   "price": 30233.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 8919,
+   "price": 16660.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7582.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 4227,
+   "price": 6835.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3424.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 247,
+   "price": 868.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 168,
+   "price": 828.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 153.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 28,
+   "price": 97.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; cat server.js data.js; ls -R public",
+   "tokens": 3772,
+   "sent": 3,
+   "price": 5828.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app/public; cat index.html js/main.js js/sta…",
+   "tokens": 3385,
+   "sent": 2,
+   "price": 4992.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app && (PORT=4399 node server.js >/tmp/srv.l…",
+   "tokens": 488,
+   "sent": 1,
+   "price": 686.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; cat app/README.md; ls -la app",
+   "tokens": 345,
+   "sent": 4,
+   "price": 557.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:xlsx",
+   "tokens": 15,
+   "sent": 4,
+   "price": 26.0
+  }
+ ]
+}

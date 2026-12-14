@@ -1,0 +1,159 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/10814a08-4594-4d60-9d0d-ec9a909eedb1.jsonl",
+ "requests": 10,
+ "compactions": 0,
+ "context": 46765,
+ "input": 20,
+ "cache_write": 30740,
+ "cache_read": 372970,
+ "output": 5476,
+ "price": 126177.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17946,
+   "price": 42794.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 11175,
+   "price": 25739.0
+  },
+  {
+   "what": "Bash",
+   "calls": 8,
+   "tokens": 6198,
+   "price": 25578.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 10728.0
+  },
+  {
+   "what": "Read",
+   "calls": 7,
+   "tokens": 6034,
+   "price": 10653.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4845.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 681,
+   "price": 4226.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 292,
+   "price": 1279.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 217.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 26,
+   "price": 117.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 1286,
+   "sent": 5,
+   "price": 2539.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/build && cat > /tmp/build/make.js <<'EOF'",
+   "tokens": 827,
+   "sent": 8,
+   "price": 1837.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls && cat brief.md && cat numbers.csv && python3 -c \"import pptx;print(pptx.__version__)\"",
+   "tokens": 771,
+   "sent": 9,
+   "price": 1775.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/build/slide-3.jpg",
+   "tokens": 857,
+   "sent": 3,
+   "price": 1551.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/build/slide-1.jpg",
+   "tokens": 857,
+   "sent": 3,
+   "price": 1551.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/build/slide-2.jpg",
+   "tokens": 857,
+   "sent": 3,
+   "price": 1551.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/build/slide-1.jpg",
+   "tokens": 857,
+   "sent": 2,
+   "price": 1480.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/build/slide-3.jpg",
+   "tokens": 857,
+   "sent": 2,
+   "price": 1480.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/build/slide-1.jpg",
+   "tokens": 857,
+   "sent": 1,
+   "price": 1410.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/build/slide-3.jpg",
+   "tokens": 857,
+   "sent": 1,
+   "price": 1410.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/build; ls node_modules | head; npm root -g; ls $(npm root -g) | head",
+   "tokens": 126,
+   "sent": 7,
+   "price": 270.0
+  },
+  {
+   "what": "Bash",
+   "about": "S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 113,
+   "sent": 4,
+   "price": 215.0
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/8f41da34-04aa-4fa3-a049-68e04599b456.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 32617,
+ "input": 10,
+ "cache_write": 14622,
+ "cache_read": 106945,
+ "output": 1115,
+ "price": 45524.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19526,
+   "price": 28177.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6492.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2932.0
+  },
+  {
+   "what": "hata · slides_edit",
+   "calls": 1,
+   "tokens": 1854,
+   "price": 2534.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2419.0
+  },
+  {
+   "what": "hata · slides_manage",
+   "calls": 1,
+   "tokens": 289,
+   "price": 1018.0
+  },
+  {
+   "what": "Read",
+   "calls": 2,
+   "tokens": 302,
+   "price": 633.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 179,
+   "price": 563.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 138,
+   "price": 331.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 131.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 75,
+   "price": 109.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 31,
+   "price": 97.0
+  },
+  {
+   "what": "hata · slides_read",
+   "calls": 1,
+   "tokens": 44,
+   "price": 84.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 2.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · slides_edit",
+   "about": "board.pptx",
+   "tokens": 1789,
+   "sent": 1,
+   "price": 2245.0
+  },
+  {
+   "what": "Read",
+   "about": "brief.md",
+   "tokens": 204,
+   "sent": 3,
+   "price": 282.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__hata__slides_manage,mcp__hata__slides_edit,mcp__hata__slides_read",
+   "tokens": 94,
+   "sent": 3,
+   "price": 130.0
+  },
+  {
+   "what": "hata · slides_manage",
+   "about": "board.pptx",
+   "tokens": 86,
+   "sent": 2,
+   "price": 114.0
+  },
+  {
+   "what": "hata · slides_read",
+   "about": "board.pptx",
+   "tokens": 36,
+   "sent": 1,
+   "price": 46.0
+  },
+  {
+   "what": "Read",
+   "about": "numbers.csv",
+   "tokens": 30,
+   "sent": 3,
+   "price": 41.0
+  }
+ ]
+}

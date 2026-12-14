@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 8562,
+ "stop_reason": "end_turn",
+ "session_id": "0d8c0eb3-79d0-4279-891b-0060dfe62508",
+ "total_cost_usd": 0.0770197,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 13419,
+  "cache_read_input_tokens": 152497,
+  "output_tokens": 807,
+  "output_tokens_details": {
+   "thinking_tokens": 75
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13419,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 221,
+    "cache_read_input_tokens": 33087,
+    "cache_creation_input_tokens": 2624,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2624
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 807,
+   "cacheReadInputTokens": 152497,
+   "cacheCreationInputTokens": 13419,
+   "webSearchRequests": 0,
+   "costUSD": 0.0770197,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 75,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13419,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I made `slide-1.png` to `slide-6.png` in the project folder, next to `deck.pptx`. Each is 1600×1200 pixels.\n\nThey are renders from Hata's own PDF export of the deck, not screenshots from PowerPoint, so fonts and spacing may differ slightly from what PowerPoint shows. I opened only slide 1 to check it. It shows the title \"Q3 Review\" with \"September 2026\" below it. I didn't open slides 2 to 6.\n\nThe slides are 4:3, so the images are 1600×1200 rather than a widescreen shape.\n\nThe intermediate PDF is at `/tmp/deckout/deck.pdf`.",
+ "ttft_ms": 1452,
+ "type": "result",
+ "duration_ms": 10899,
+ "uuid": "197d2ac2-a6d6-4598-aaa8-30b979934876",
+ "ttft_stream_ms": 1310,
+ "time_to_request_ms": 271,
+ "first_content_frame_ms": 1311,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

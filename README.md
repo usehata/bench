@@ -26,6 +26,18 @@ Every session is kept whole: its transcript, the changes it made, what the check
 page that shows the task, every step and every answer of a tool, so a number can be checked by reading the
 work behind it.
 
+### Office tasks, 14 December 2026
+
+Ten tasks with Excel, Word and PowerPoint files, archives and PDFs, each done three times by Claude Code
+alone and with Hata: 60 sessions. Against Claude Code alone, with a 95% interval:
+
+| Way | Done | Cost | Time | Requests |
+|---|---|---|---|---|
+| Claude Code alone | 24 of 30 | $1.22 | 336 s | 64 |
+| with Hata | **30 of 30** | **−28% (−33% … −21%)** | **−60% (−73% … −41%)** | 50 |
+
+[The full report](results/office-2026-12-14/REPORT.md) · [every session, readable](results/office-2026-12-14/SESSIONS.md) · [what was run](results/office-2026-12-14/README.md)
+
 ## What is compared
 
 | Way | What the session has |
@@ -43,10 +55,26 @@ folder with the same flags, so every way finds the unchanging head of its prompt
 prompt) in the cache: without it a way pays double for that head whenever no session like it ran within
 the hour, as after a new build of its tools. `--cold` leaves the warming out.
 
+Every way has the same skills: the ones Claude Code offers on the account the sessions run under, which
+include Anthropic's own skills for documents. Claude Code alone is measured at its best out of the box, not
+stripped down: in the office tasks of 14 December its sessions called those skills 28 times, the sessions
+with Hata twice. No MCP server of the machine's own settings is loaded (`--strict-mcp-config`); each way
+adds only its own. In the published runs the skills offered to every session were these 31:
+
+> anthropic-skills: docx, xlsx, pptx, pdf, docs, google-workspace, built-in-browser, chrome-browser,
+> computer-use, deep-research, import-memory, morning, skill-creator · cowork-plugin-management:
+> cowork-plugin-customizer, create-cowork-plugin · Claude Code's own: dataviz, update-config,
+> keybindings-help, code-review, simplify, fewer-permission-prompts, claude-approvals, loop, schedule,
+> eval-builder, claude-api, workflow-authoring, run, plugin-authoring, init, security-review
+
+A session's first request in `transcript.jsonl` shows the list it was given; skills differ between
+accounts, so compare yours before comparing numbers.
+
 ## The tasks
 
 | File | Tasks | Done when |
 |---|---|---|
+| `tasks-dev.json` | 8 in two open projects: Commander.js 15.1.0 (JavaScript) and Jinja 3.1.6 (Python). In each, a bug told as its user would tell it, several bugs at once, a new feature, and a question about the code | the project's own test suite passes, with tests of the feature the session never saw; the reply names what it must |
 | `tasks-web.json` | 6 bugs of a small web app (`webapp/`), told as a user would tell them | `webcheck.mjs` opens the fixed app in Chromium and finds it right: it clicks, fills, measures the layout at 390 px, computes contrast |
 | `tasks-release.json` | 1: go through a release checklist of ten points in the same app, with eleven defects seeded | all ten points hold in Chromium |
 | `tasks-office.json` | 10: Excel, Word and PowerPoint files edited and made, archives, PDFs, a report from a page | `office/check.py` opens the result and reads it |
@@ -110,8 +138,19 @@ Hata. "Other Mac apps" is a thing Hata asks the person about, and nobody answers
 app use Accessibility. Those tasks open windows on your Mac (the small app, Numbers) and wait while the
 screen is locked: behind the lock the windows of apps come and go, for every way alike.
 
-The `orca` way needs Orca unpacked at `~/.cache/hata-bench/orca/app` (or `ORCA_CLI`) and running, and its
-agent skill at `ORCA_PLUGIN`. The `aside` way needs the `aside` command in `~/.local/bin`.
+### The other tools
+
+- **Playwright MCP** needs nothing beforehand: the session starts `npx @playwright/mcp@0.0.87 --headless
+  --isolated` itself.
+- **Orca**: download the macOS build of Orca from its releases on GitHub (`stablyai/orca`) and unpack it
+  into `~/.cache/hata-bench/orca/app`, so that `~/.cache/hata-bench/orca/app/Orca.app` exists, or point
+  `ORCA_CLI` at its `orca` command. Start the app once before a run and leave it open. The skill Orca
+  gives agents is read from `ORCA_PLUGIN` (by default the one inside the app).
+- **Aside**: install the Aside app and its command with Aside's own installer, so that
+  `~/.local/bin/aside` exists, and sign in once in the app. The bench lets sessions use its `repl` tool only.
+- **Hata**: install the current build from usehata.com and start it, or start a profile of its own for
+  the bench as above. Runs are named by the date of the build and its checksum; the build measured in a
+  published run is not offered for download, newer builds are.
 
 A run spends the tokens of your Claude subscription.
 

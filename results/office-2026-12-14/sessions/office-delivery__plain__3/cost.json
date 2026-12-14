@@ -1,0 +1,105 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/426fa019-0f44-49cd-8e50-548ff69b840a.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 28262,
+ "input": 14,
+ "cache_write": 12237,
+ "cache_read": 172328,
+ "output": 1622,
+ "price": 49831.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17962,
+   "price": 30484.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7636.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 2821,
+   "price": 6285.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3449.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 298,
+   "price": 1055.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 133,
+   "price": 616.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 154.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 89,
+   "price": 151.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "W=$(mktemp -d /tmp/deliv.XXXX) && echo $W && mkdir $W/z $W/t && cd $W && unzip -q /Users/USER…",
+   "tokens": 921,
+   "sent": 3,
+   "price": 1323.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && unzip -l delivery.zip && cat NOTES.txt | head -5",
+   "tokens": 403,
+   "sent": 6,
+   "price": 658.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/deliv.3xsB && sed -i '' 's/\"port\": 8080/\"port\": 9090/' t/config/app.json && rm t/o…",
+   "tokens": 411,
+   "sent": 2,
+   "price": 564.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/deliv.3xsB/z && rm ../new.zip && zip -qrXD ../new.zip docs data logs.tar.gz && unz…",
+   "tokens": 229,
+   "sent": 1,
+   "price": 300.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -R /tmp/w | head -30",
+   "tokens": 122,
+   "sent": 4,
+   "price": 184.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/w/z /tmp/w/t && cd /tmp/w && unzip -q /Users/USER/.cache/hata-bench/…",
+   "tokens": 64,
+   "sent": 5,
+   "price": 100.0
+  }
+ ]
+}

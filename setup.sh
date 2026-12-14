@@ -18,4 +18,6 @@ mkdir -p "$WORK/webcheck" "$WORK/venvs" "$WORK/repos"
 [ -d "$WORK/venvs/jinja" ] || python3 -m venv "$WORK/venvs/jinja"
 "$WORK/venvs/jinja/bin/pip" install -q pytest==9.2.0 trio==0.35.0 markupsafe==3.0.4
 echo "$WORK/copy/src" > "$("$WORK/venvs/jinja/bin/python" -c 'import site; print(site.getsitepackages()[0])')/jinja-of-the-task.pth"
+# Commander.js at a tag: its tests run with node --test and need nothing installed
+[ -d "$WORK/repos/commander" ] || git clone -q --depth 1 --branch v15.1.0 https://github.com/tj/commander.js "$WORK/repos/commander"
 echo "Ready: $WORK"

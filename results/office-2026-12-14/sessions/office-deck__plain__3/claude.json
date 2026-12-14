@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 27070,
+ "stop_reason": "end_turn",
+ "session_id": "2664bbb8-a7a3-43f9-955a-ce171770f358",
+ "total_cost_usd": 0.1795638,
+ "usage": {
+  "input_tokens": 16,
+  "cache_creation_input_tokens": 30476,
+  "cache_read_input_tokens": 289578,
+  "output_tokens": 2867,
+  "output_tokens_details": {
+   "thinking_tokens": 400
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 30476,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 247,
+    "cache_read_input_tokens": 45193,
+    "cache_creation_input_tokens": 1306,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1306
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 16,
+   "outputTokens": 2867,
+   "cacheReadInputTokens": 289578,
+   "cacheCreationInputTokens": 30476,
+   "webSearchRequests": 0,
+   "costUSD": 0.1795638,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 400,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 30476,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 10,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I updated `deck.pptx` in place. I read the saved file back to check the content, but I didn't render the slides or run the validator.\n\n- **Slide 1:** the subtitle now reads \"October 2026\". The speaker note is \"Open with the customer story.\" The slide had no notes before, so this is a new note.\n- **Revenue:** EMEA Q3 is now 4.8 (it was 4.1).\n- **Old roadmap:** deleted.\n- **Hiring:** added right after Risks, in the same layout as Risks. It has your three points as bullets.\n\nThe deck now runs Q3 Review, Highlights, Revenue, Risks, Hiring, Next steps.\n\nThe file was last committed in git as \"Import\", so you can diff it or restore it if needed.",
+ "ttft_ms": 2035,
+ "type": "result",
+ "duration_ms": 30898,
+ "uuid": "2a38dd2b-2878-4db9-829d-0a17a63c0d9f",
+ "ttft_stream_ms": 1703,
+ "time_to_request_ms": 238,
+ "first_content_frame_ms": 1703,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

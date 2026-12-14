@@ -1,0 +1,98 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/e999e473-50e8-4932-9cf2-fa02cd84974d.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 35312,
+ "input": 12,
+ "cache_write": 19287,
+ "cache_read": 159986,
+ "output": 1529,
+ "price": 62230.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17942,
+   "price": 30953.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 10028,
+   "price": 17565.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7762.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3506.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 240,
+   "price": 1173.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 268,
+   "price": 925.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 110,
+   "price": 190.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 157.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; cat public/index.html; ls public/js; ca…",
+   "tokens": 4632,
+   "sent": 3,
+   "price": 7032.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; cat server.js; ls public; cat public/*.…",
+   "tokens": 2049,
+   "sent": 4,
+   "price": 3253.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; cat data.js; python3 -c \"import openpyx…",
+   "tokens": 1723,
+   "sent": 2,
+   "price": 2497.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; cat app/README.md; ls -la . app",
+   "tokens": 531,
+   "sent": 5,
+   "price": 880.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; (PORT=4377 node server.js >/tmp/srv.log…",
+   "tokens": 412,
+   "sent": 1,
+   "price": 569.0
+  }
+ ]
+}

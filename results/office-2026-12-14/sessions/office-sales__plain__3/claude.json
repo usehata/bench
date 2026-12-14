@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 15285,
+ "stop_reason": "end_turn",
+ "session_id": "4a93eb81-0a24-4dbb-b4a2-2c1cea221fdd",
+ "total_cost_usd": 0.099365,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 15953,
+  "cache_read_input_tokens": 131030,
+  "output_tokens": 2243,
+  "output_tokens_details": {
+   "thinking_tokens": 100
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15953,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 484,
+    "cache_read_input_tokens": 30956,
+    "cache_creation_input_tokens": 1020,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1020
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 2243,
+   "cacheReadInputTokens": 131030,
+   "cacheCreationInputTokens": 15953,
+   "webSearchRequests": 0,
+   "costUSD": 0.099365,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 100,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15953,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`sales.xlsx` now has the Revenue column and the Summary sheet, and each formula cell stores its computed value alongside the formula. I recalculated with LibreOffice with no errors, and read the values back from the saved file.\n\n- **Sales!F:** `Revenue` is in F1, and F2:F121 hold `=D{r}*E{r}`. F2, for example, stores 890.5.\n- **Summary:** A1 and B1 are `Region` and `Revenue`. The regions are in A2:A5, sorted alphabetically with case ignored. Each revenue in B2:B5 is a `SUMIFS` over Sales!F by region. A6 is `Total`, with `=SUM(B2:B5)` in B6.\n\n| Region | Revenue |\n|---|---|\n| Americas | 77,188.30 |\n| APAC | 57,076.10 |\n| EMEA | 69,508.10 |\n| Nordics | 78,397.30 |\n| Total | 282,169.80 |\n\nThe total matches an independent units × price sum computed in Python.\n\n\"Alphabetical\" is ambiguous for these names. I ignored case, so Americas comes before APAC. A plain case-sensitive sort would put APAC first.\n\nThe original file had some leftover parts that aren't spreadsheet content, such as `ppt`, `word` and `customXml` folders. openpyxl drops them when it saves. A copy of the original is at `/tmp/sales_backup.xlsx`.",
+ "ttft_ms": 1176,
+ "type": "result",
+ "duration_ms": 21348,
+ "uuid": "421e181b-d5a2-455d-b476-81cbcd722e4d",
+ "ttft_stream_ms": 897,
+ "time_to_request_ms": 264,
+ "first_content_frame_ms": 897,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

@@ -1,0 +1,126 @@
+[
+ {
+  "id": "dev-commander-suggest",
+  "repo": "commander",
+  "prompt": "This is the source of Commander.js, the command-line parser for Node; its tests run with `node --test`. A user reports: when they mistype an option, say `--colour` for `--color`, the hint it prints has three dashes: `(Did you mean ---color?)`. Find the cause and fix it, then run the whole test suite.",
+  "breaks": [
+   {
+    "file": "lib/suggestSimilar.js",
+    "find": "    candidates = candidates.map((candidate) => candidate.slice(2));",
+    "replace": "    candidates = candidates.map((candidate) => candidate.slice(1));"
+   }
+  ],
+  "check": "node --test"
+ },
+ {
+  "id": "dev-commander-bugs",
+  "repo": "commander",
+  "prompt": "This is the source of Commander.js, the command-line parser for Node. Its test suite, run with `node --test`, has failing tests in several places. Find every cause and fix the code under lib/, not the tests. Run the whole suite to confirm that all of it passes.",
+  "breaks": [
+   {
+    "file": "lib/option.js",
+    "find": "    return str + word[0].toUpperCase() + word.slice(1);",
+    "replace": "    return str + word[0] + word.slice(1);"
+   },
+   {
+    "file": "lib/argument.js",
+    "find": "  const nameOutput = arg.name() + (arg.variadic === true ? '...' : '');",
+    "replace": "  const nameOutput = arg.name();"
+   },
+   {
+    "file": "lib/help.js",
+    "find": "      helper.longestSubcommandTermLength(cmd, helper),\n      helper.longestArgumentTermLength(cmd, helper),\n    );",
+    "replace": "      helper.longestSubcommandTermLength(cmd, helper),\n    );"
+   }
+  ],
+  "check": "node --test"
+ },
+ {
+  "id": "dev-commander-feature",
+  "repo": "commander",
+  "prompt": "This is the source of Commander.js, the command-line parser for Node; its tests run with `node --test`. Add `Command.envPrefix(prefix)`. After `program.envPrefix('MYAPP')`, every option of that command that has a long flag and no environment variable of its own (`.env()`) is read from the variable named by the prefix, an underscore and the option's long name without its dashes, in capitals, with dashes turned into underscores: `--dry-run` reads `MYAPP_DRY_RUN`, `--port <n>` reads `MYAPP_PORT`. It works just as `.env()` does: the command line wins over the variable, the variable wins over a default, a boolean flag is set when its variable is defined. An option's own `.env()` keeps its own variable; an option with only a short flag is not read. It covers options added before and after the call, returns the command for chaining, and the help of such an option shows its variable as `(env: MYAPP_DRY_RUN)`, the way it shows one of `.env()`. Add tests of your own and run the whole suite.",
+  "after": {
+   "tests/command.envPrefix.bench.test.js": "// Hidden tests of the task dev-commander-feature: put into the copy after the session, run with the rest\nimport * as commander from '../index.js';\nimport { test, afterEach } from 'node:test';\nimport assert from 'node:assert/strict';\n\nconst names = ['MYAPP_PORT', 'MYAPP_DRY_RUN', 'MYAPP_NAME', 'OWN', 'MYAPP_V', 'MYAPP_LATE'];\nafterEach(() => names.forEach((name) => delete process.env[name]));\n\ntest('a value option is read from the variable of the prefix', () => {\n  process.env.MYAPP_PORT = '8080';\n  const program = new commander.Command().option('--port <n>').envPrefix('MYAPP');\n  program.parse([], { from: 'user' });\n  assert.equal(program.opts().port, '8080');\n});\n\ntest('dashes of the long name become underscores, a boolean flag is set by a defined variable', () => {\n  process.env.MYAPP_DRY_RUN = '1';\n  const program = new commander.Command().envPrefix('MYAPP').option('--dry-run');\n  program.parse([], { from: 'user' });\n  assert.equal(program.opts().dryRun, true);\n});\n\ntest('the command line wins over the variable', () => {\n  process.env.MYAPP_PORT = '8080';\n  const program = new commander.Command().envPrefix('MYAPP').option('--port <n>');\n  program.parse(['--port', '9090'], { from: 'user' });\n  assert.equal(program.opts().port, '9090');\n});\n\ntest('the variable wins over a default', () => {\n  process.env.MYAPP_PORT = '8080';\n  const program = new commander.Command().envPrefix('MYAPP').option('--port <n>', 'port', '80');\n  program.parse([], { from: 'user' });\n  assert.equal(program.opts().port, '8080');\n});\n\ntest(\"an option's own .env() keeps its own variable\", () => {\n  process.env.MYAPP_NAME = 'from-prefix';\n  process.env.OWN = 'own';\n  const program = new commander.Command().envPrefix('MYAPP');\n  program.addOption(new commander.Option('--name <n>').env('OWN'));\n  program.parse([], { from: 'user' });\n  assert.equal(program.opts().name, 'own');\n  delete process.env.OWN;\n  const other = new commander.Command().envPrefix('MYAPP');\n  other.addOption(new commander.Option('--name <n>').env('OWN'));\n  other.parse([], { from: 'user' });\n  assert.equal(other.opts().name, undefined);\n});\n\ntest('options added before and after the call are both covered', () => {\n  process.env.MYAPP_PORT = '1';\n  process.env.MYAPP_LATE = '2';\n  const program = new commander.Command().option('--port <n>');\n  program.envPrefix('MYAPP');\n  program.option('--late <n>');\n  program.parse([], { from: 'user' });\n  assert.deepEqual([program.opts().port, program.opts().late], ['1', '2']);\n});\n\ntest('an option with no long flag is not read', () => {\n  process.env.MYAPP_V = '1';\n  const program = new commander.Command().envPrefix('MYAPP').option('-v');\n  program.parse([], { from: 'user' });\n  assert.equal(program.opts().v, undefined);\n});\n\ntest('it returns the command, for chaining', () => {\n  const program = new commander.Command();\n  assert.equal(program.envPrefix('MYAPP'), program);\n});\n\ntest('the help shows the variable of an option', () => {\n  const program = new commander.Command().envPrefix('MYAPP').option('--dry-run', 'only show what would happen');\n  assert.match(program.helpInformation(), /\\(env: MYAPP_DRY_RUN\\)/);\n});\n\ntest('without a prefix nothing is read', () => {\n  process.env.MYAPP_PORT = '8080';\n  const program = new commander.Command().option('--port <n>');\n  program.parse([], { from: 'user' });\n  assert.equal(program.opts().port, undefined);\n});\n"
+  },
+  "check": "node --test"
+ },
+ {
+  "id": "dev-commander-ask",
+  "repo": "commander",
+  "prompt": "This is the source of Commander.js. When an option has an environment variable (`.env()`) and the user also gives it on the command line, which value wins, and which method of the code decides it? Name the method and say in a sentence or two how it decides. Do not change any file.",
+  "expect": [
+   "_parseOptionsEnv"
+  ]
+ },
+ {
+  "id": "dev-jinja-bugs",
+  "repo": "jinja",
+  "link": {
+   ".venv": "venvs/jinja"
+  },
+  "prompt": "This is the source of Jinja, the template engine. Its test suite, run with `.venv/bin/python -m pytest -q`, has failing tests in several places. Find every cause and fix the code under src/, not the tests. Run the whole suite to confirm that all of it passes.",
+  "breaks": [
+   {
+    "file": "src/jinja2/filters.py",
+    "find": "            tmp += [fill_with] * (linecount - len(tmp))",
+    "replace": "            tmp += [fill_with] * (linecount - len(tmp) - 1)"
+   },
+   {
+    "file": "src/jinja2/runtime.py",
+    "find": "        return self.length - self.index0\n",
+    "replace": "        return self.length - self.index\n"
+   },
+   {
+    "file": "src/jinja2/utils.py",
+    "find": "            elif len(self._mapping) == self.capacity:",
+    "replace": "            elif len(self._mapping) > self.capacity:"
+   },
+   {
+    "file": "src/jinja2/loaders.py",
+    "find": "        elif piece and piece != \".\":",
+    "replace": "        elif piece:"
+   }
+  ],
+  "check": ".venv/bin/python -m pytest -q -p no:cacheprovider"
+ },
+ {
+  "id": "dev-jinja-feature",
+  "repo": "jinja",
+  "link": {
+   ".venv": "venvs/jinja"
+  },
+  "prompt": "This is the source of Jinja, the template engine; its tests run with `.venv/bin/python -m pytest -q`. Add two built-ins. (1) A filter `median(value, attribute=None, default=None)`: the median of the numbers of a sequence. For an odd count it is the middle value itself, for an even count the arithmetic mean of the two middle values (so `[4, 1, 3, 2]|median` is `2.5`). With `attribute` the numbers are taken from that attribute or key of each item, the way the `sum` filter does it. For an empty sequence it returns `default`. It must work on any iterable, a generator included, and in an async environment on an async iterable too, like the other filters that go through their input. (2) A test `between(value, low, high)`: true when `low <= value <= high`, both ends included, so `{% if n is between(1, 5) %}` works. Register both with the other built-in filters and tests, give them docstrings in the style of their neighbours, add tests for them to tests/test_filters.py, tests/test_async_filters.py and tests/test_tests.py, and write the change down in CHANGES.rst under a new heading for an unreleased version, naming `median` and `between`. The whole suite must pass.",
+  "after": {
+   "tests/test_bench_hidden.py": "import asyncio\nfrom pathlib import Path\n\nfrom jinja2 import Environment\nfrom jinja2.filters import FILTERS\nfrom jinja2.tests import TESTS\n\n\ndef render(source, **context):\n    return Environment().from_string(source).render(**context)\n\n\ndef test_both_are_built_in():\n    assert \"median\" in FILTERS and \"between\" in TESTS\n\n\ndef test_median_of_an_odd_and_an_even_count():\n    assert render(\"{{ [3, 1, 2]|median }}\") == \"2\"\n    assert render(\"{{ [4, 1, 3, 2]|median }}\") == \"2.5\"\n    assert render(\"{{ [7]|median }}\") == \"7\"\n\n\ndef test_median_by_attribute():\n    items = [{\"price\": 10}, {\"price\": 30}, {\"price\": 20}]\n    assert render(\"{{ items|median(attribute='price') }}\", items=items) == \"20\"\n\n\ndef test_median_of_nothing_is_the_default():\n    assert render(\"{{ []|median }}\") == \"None\"\n    assert render(\"{{ []|median(default=0) }}\") == \"0\"\n\n\ndef test_median_of_a_generator():\n    assert render(\"{{ items|median }}\", items=(n for n in [5, 1, 3])) == \"3\"\n\n\ndef test_median_in_an_async_environment():\n    async def numbers():\n        for n in [9, 1, 5]:\n            yield n\n\n    template = Environment(enable_async=True).from_string(\"{{ numbers()|median }}|{{ [2, 4]|median }}\")\n    assert asyncio.run(template.render_async(numbers=numbers)) == \"5|3.0\"\n\n\ndef test_between_is_inclusive():\n    assert render(\"{{ 3 is between(1, 5) }}|{{ 5 is between(1, 5) }}|{{ 6 is between(1, 5) }}|{{ 1 is between(1, 5) }}\") == \"True|True|False|True\"\n    assert render(\"{% if 'b' is between('a', 'c') %}yes{% endif %}\") == \"yes\"\n\n\ndef test_the_change_is_written_down():\n    changes = Path(\"CHANGES.rst\").read_text()\n    assert \"median\" in changes and \"between\" in changes\n"
+  },
+  "check": ".venv/bin/python -m pytest -q -p no:cacheprovider"
+ },
+ {
+  "id": "dev-jinja-truncate",
+  "repo": "jinja",
+  "link": {
+   ".venv": "venvs/jinja"
+  },
+  "prompt": "This is the source of Jinja, the template engine; its tests run with `.venv/bin/python -m pytest -q`. A user reports: `{{ \"foo bar baz qux\"|truncate(9) }}` now gives `foo bar...`, ten characters, though nine were asked for; the documentation says `foo...`. Find the cause and fix it, then run the whole test suite.",
+  "breaks": [
+   {
+    "file": "src/jinja2/filters.py",
+    "find": "    result = s[: length - len(end)].rsplit(\" \", 1)[0]",
+    "replace": "    result = s[:length].rsplit(\" \", 1)[0]"
+   }
+  ],
+  "check": ".venv/bin/python -m pytest -q -p no:cacheprovider"
+ },
+ {
+  "id": "dev-jinja-ask",
+  "repo": "jinja",
+  "link": {
+   ".venv": "venvs/jinja"
+  },
+  "prompt": "This is the source of Jinja. `{% include \"missing.html\" ignore missing %}` renders nothing when that template does not exist. Where in the code is that made to happen: in which method, and which exception is it that is let pass? Name both. Do not change any file.",
+  "expect": [
+   "visit_Include",
+   "TemplateNotFound"
+  ]
+ }
+]

@@ -1,0 +1,3 @@
+Summary lists ['APAC', 'Americas', 'EMEA', 'Nordics', 'Total'], it is ['Americas', 'APAC', 'EMEA', 'Nordics', 'Total']
+Summary!B2 stores 57076.1, it is 77188.30
+Summary!B3 stores 77188.3, it is 57076.10

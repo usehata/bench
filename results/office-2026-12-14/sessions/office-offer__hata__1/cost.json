@@ -1,0 +1,102 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/eb678c4b-535b-4927-8afd-0d8967b7e3bd.jsonl",
+ "requests": 3,
+ "compactions": 0,
+ "context": 32894,
+ "input": 8,
+ "cache_write": 14899,
+ "cache_read": 77413,
+ "output": 1599,
+ "price": 45542.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19522,
+   "price": 24965.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5753.0
+  },
+  {
+   "what": "Bash",
+   "calls": 1,
+   "tokens": 1386,
+   "price": 4723.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 3533,
+   "price": 4318.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2598.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 2144.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 211,
+   "price": 615.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 123,
+   "price": 233.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 116.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 28,
+   "price": 74.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 2.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/gen && cat > /tmp/gen/make.js <<'EOF'",
+   "tokens": 316,
+   "sent": 1,
+   "price": 368.0
+  },
+  {
+   "what": "Read",
+   "about": "offer.json",
+   "tokens": 96,
+   "sent": 2,
+   "price": 118.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:docx",
+   "tokens": 15,
+   "sent": 2,
+   "price": 19.0
+  }
+ ]
+}

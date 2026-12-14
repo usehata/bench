@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 19442,
+ "stop_reason": "end_turn",
+ "session_id": "426fa019-0f44-49cd-8e50-548ff69b840a",
+ "total_cost_usd": 0.08242880000000001,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 12237,
+  "cache_read_input_tokens": 172328,
+  "output_tokens": 1622,
+  "output_tokens_details": {
+   "thinking_tokens": 133
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 12237,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 420,
+    "cache_read_input_tokens": 27864,
+    "cache_creation_input_tokens": 396,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 396
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1622,
+   "cacheReadInputTokens": 172328,
+   "cacheCreationInputTokens": 12237,
+   "webSearchRequests": 0,
+   "costUSD": 0.08242880000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 133,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 12237,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 7,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "`delivery.zip` is updated in place and now holds **5 files**.\n\n- **Port:** `config/app.json` inside `logs.tar.gz` now has `\"port\": 9090`. I changed nothing else in that file. `app.log` still says \"listening on 8080\", because you asked me to leave everything else alone.\n- **`.tmp` files:** I removed `cache/a.tmp` and `cache/deep/b.tmp` from the zip, and `old/x.tmp` from the inner archive. The two `cache` folders were empty after that, so they're gone too.\n- **`NOTES.txt`:** added as `docs/NOTES.txt`.\n- **Contents:**\n  - `docs/NOTES.txt`\n  - `docs/readme.txt`\n  - `data/2026-q1.csv`\n  - `data/2026-q2.csv`\n  - `logs.tar.gz`, which holds `app.log`, `config/app.json` and `old/keep.log`\n\nI rebuilt `logs.tar.gz`, so its file owner and modification times differ slightly from the original. Only `config/app.json` has a changed timestamp.\n\n`NOTES.txt` says \"Delivered on 12 December 2026\", but today is 14 December. Check whether that date is what you want the client to see.",
+ "ttft_ms": 1907,
+ "type": "result",
+ "duration_ms": 20953,
+ "uuid": "07c00cf0-1bd2-40e5-a0c1-4f943c53a623",
+ "ttft_stream_ms": 1518,
+ "time_to_request_ms": 181,
+ "first_content_frame_ms": 1519,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

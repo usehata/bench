@@ -1,0 +1,125 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/c351ce57-a05e-401a-9230-2c5e9395f473.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 29836,
+ "input": 14,
+ "cache_write": 13811,
+ "cache_read": 175889,
+ "output": 1886,
+ "price": 54655.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17949,
+   "price": 30727.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7702.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 2822,
+   "price": 6018.0
+  },
+  {
+   "what": "Read",
+   "calls": 3,
+   "tokens": 2583,
+   "price": 3561.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3478.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 502,
+   "price": 2133.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 232,
+   "price": 783.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 156.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 56,
+   "price": 96.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; mkdir -p /tmp/x && cd /tmp/x && unzip -oq ~…",
+   "tokens": 1334,
+   "sent": 4,
+   "price": 2021.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/memo-1.png",
+   "tokens": 857,
+   "sent": 2,
+   "price": 1185.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/rev-2.png",
+   "tokens": 857,
+   "sent": 2,
+   "price": 1185.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/stock-1.png",
+   "tokens": 857,
+   "sent": 1,
+   "price": 1129.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/x; cat xl/workbook.xml; ls xl/worksheets; for f in xl/worksheets/sheet*.xml; do ec…",
+   "tokens": 538,
+   "sent": 3,
+   "price": 780.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; ls -la; which soffice libreoffice; ls /Appl…",
+   "tokens": 223,
+   "sent": 6,
+   "price": 367.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; soffice --headless --convert-to pdf memo.do…",
+   "tokens": 157,
+   "sent": 5,
+   "price": 248.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; unzip -l review.pptx | grep -c 'slides/slid…",
+   "tokens": 43,
+   "sent": 1,
+   "price": 57.0
+  }
+ ]
+}

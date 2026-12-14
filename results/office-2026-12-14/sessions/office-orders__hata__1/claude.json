@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 13878,
+ "stop_reason": "end_turn",
+ "session_id": "44abe7d9-446d-4773-9ad2-8a9155592666",
+ "total_cost_usd": 0.10766680000000001,
+ "usage": {
+  "input_tokens": 14,
+  "cache_creation_input_tokens": 18367,
+  "cache_read_input_tokens": 176708,
+  "output_tokens": 1650,
+  "output_tokens_details": {
+   "thinking_tokens": 210
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 18367,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 330,
+    "cache_read_input_tokens": 35416,
+    "cache_creation_input_tokens": 944,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 944
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1650,
+   "cacheReadInputTokens": 176708,
+   "cacheCreationInputTokens": 18367,
+   "webSearchRequests": 0,
+   "costUSD": 0.10766680000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 210,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 18367,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 9,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I've made `orders.xlsx` in the project folder. It has a header row, the 18 orders in the page's order (newest first, #1018 down to #1001), and a final Total row.\n\n- **Customer:** orders #1008 and #1003 have no customer, so they say Guest.\n- **Total row:** it holds `=SUM(D2:D19)`, which comes to 3,170.90.\n- **Cross-check:** that is 203.00 more than the page's own summary line (2,967.90). The page leaves out cancelled orders (#1011 and #1006, 139 + 64), and I included them because you asked for the sum of all totals. Without them the sum matches the page.\n- **Order numbers:** they are written as the page shows them, like `#1018`.\n\nI started the app temporarily to read the page, and I've stopped it again.",
+ "ttft_ms": 1400,
+ "type": "result",
+ "duration_ms": 16678,
+ "uuid": "85864e73-73d1-490e-a654-976994637992",
+ "ttft_stream_ms": 1117,
+ "time_to_request_ms": 292,
+ "first_content_frame_ms": 1118,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

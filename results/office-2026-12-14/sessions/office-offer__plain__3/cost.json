@@ -1,0 +1,90 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/6238ccc5-7381-4deb-add6-172901dcf44c.jsonl",
+ "requests": 3,
+ "compactions": 0,
+ "context": 29878,
+ "input": 6,
+ "cache_write": 13853,
+ "cache_read": 69033,
+ "output": 1743,
+ "price": 43330.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17949,
+   "price": 23653.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5929.0
+  },
+  {
+   "what": "Bash",
+   "calls": 1,
+   "tokens": 1532,
+   "price": 5464.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 3617,
+   "price": 4556.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2678.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 202,
+   "price": 607.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 126,
+   "price": 246.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 120.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 28,
+   "price": 78.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/gen && cat > /tmp/gen/make.js <<'EOF'",
+   "tokens": 321,
+   "sent": 1,
+   "price": 386.0
+  },
+  {
+   "what": "Read",
+   "about": "offer.json",
+   "tokens": 98,
+   "sent": 2,
+   "price": 124.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:docx",
+   "tokens": 15,
+   "sent": 2,
+   "price": 20.0
+  }
+ ]
+}

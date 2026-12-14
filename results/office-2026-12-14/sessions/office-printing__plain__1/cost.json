@@ -1,0 +1,132 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/c5047853-ac70-4b5b-a74c-51929fba9bc4.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 29076,
+ "input": 14,
+ "cache_write": 13051,
+ "cache_read": 173310,
+ "output": 2016,
+ "price": 53527.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17948,
+   "price": 31464.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7887.0
+  },
+  {
+   "what": "Bash",
+   "calls": 6,
+   "tokens": 1509,
+   "price": 4106.0
+  },
+  {
+   "what": "Read",
+   "calls": 3,
+   "tokens": 2719,
+   "price": 3969.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3562.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 285,
+   "price": 1379.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 254,
+   "price": 902.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 160.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 56,
+   "price": 99.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "/tmp/out/s-1.png",
+   "tokens": 992,
+   "sent": 3,
+   "price": 1472.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/out/m-1.png",
+   "tokens": 857,
+   "sent": 2,
+   "price": 1214.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/out/r-2.png",
+   "tokens": 857,
+   "sent": 2,
+   "price": 1214.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la && which soffice libreoffice; ls /Applications | grep -i -E \"office|libre\"",
+   "tokens": 223,
+   "sent": 6,
+   "price": 376.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/out && soffice --headless --convert-to pdf --outdir /tmp/out memo.docx revie…",
+   "tokens": 204,
+   "sent": 5,
+   "price": 331.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/stockx && cd /tmp/stockx && unzip -q -o /Users/USER/.cache/hata-benc…",
+   "tokens": 193,
+   "sent": 3,
+   "price": 287.0
+  },
+  {
+   "what": "Bash",
+   "about": "for f in memo review stock; do echo $f; pdfinfo $f.pdf | grep Pages; pdftotext $f.pdf - | …",
+   "tokens": 160,
+   "sent": 1,
+   "price": 216.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/out && pdftoppm -r 50 -png stock.pdf s && pdftoppm -r 50 -png memo.pdf m && pdftop…",
+   "tokens": 100,
+   "sent": 4,
+   "price": 156.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && mkdir -p stockc && python3 -c \"",
+   "tokens": 102,
+   "sent": 2,
+   "price": 145.0
+  }
+ ]
+}

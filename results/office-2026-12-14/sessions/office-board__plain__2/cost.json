@@ -1,0 +1,159 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/12cdbf8b-0e63-4746-b819-88d27467af38.jsonl",
+ "requests": 11,
+ "compactions": 0,
+ "context": 45757,
+ "input": 22,
+ "cache_write": 29732,
+ "cache_read": 415691,
+ "output": 5363,
+ "price": 127870.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17949,
+   "price": 44200.0
+  },
+  {
+   "what": "Bash",
+   "calls": 8,
+   "tokens": 6348,
+   "price": 27408.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 11045,
+   "price": 26302.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 11079.0
+  },
+  {
+   "what": "Read",
+   "calls": 5,
+   "tokens": 4305,
+   "price": 7804.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5004.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 651,
+   "price": 4036.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 358,
+   "price": 1696.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 224.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 26,
+   "price": 118.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/build && cat > /tmp/build/make.js <<'EOF'",
+   "tokens": 2018,
+   "sent": 9,
+   "price": 4639.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/qa2/q-3.jpg",
+   "tokens": 857,
+   "sent": 4,
+   "price": 1618.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/qa2/q-1.jpg",
+   "tokens": 857,
+   "sent": 4,
+   "price": 1618.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/qa2/q-2.jpg",
+   "tokens": 857,
+   "sent": 4,
+   "price": 1618.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/qa3/t-1.jpg",
+   "tokens": 857,
+   "sent": 1,
+   "price": 1407.0
+  },
+  {
+   "what": "Read",
+   "about": "/tmp/qa3/t-3.jpg",
+   "tokens": 857,
+   "sent": 1,
+   "price": 1407.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/build && P=$(node -e \"console.log(require.resolve('pptxgenjs'))\" 2>/dev/null || (l…",
+   "tokens": 179,
+   "sent": 8,
+   "price": 399.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/build && node -e \"console.log(require.resolve('pptxgenjs'))\"; ls /tmp/build",
+   "tokens": 186,
+   "sent": 6,
+   "price": 383.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls && cat brief.md && cat numbers.csv",
+   "tokens": 157,
+   "sent": 10,
+   "price": 376.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/build && D=/Users/USER/.cache/hata-bench/copy && NODE_PATH=/tmp/build/node…",
+   "tokens": 185,
+   "sent": 5,
+   "price": 364.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/build && sed -i \"s/type: 'title', /type: 'title', align: 'left', /; s/type: 'body'…",
+   "tokens": 185,
+   "sent": 3,
+   "price": 334.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -d /tmp/qa/node_modules/pptxgenjs \"$(npm root -g)/pptxgenjs\" 2>&1",
+   "tokens": 89,
+   "sent": 7,
+   "price": 191.0
+  }
+ ]
+}

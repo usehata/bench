@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 11291,
+ "stop_reason": "end_turn",
+ "session_id": "ae20b25e-5ae0-45bc-a6f4-ce5b80417eae",
+ "total_cost_usd": 0.09338570000000002,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 15654,
+  "cache_read_input_tokens": 164797,
+  "output_tokens": 1427,
+  "output_tokens_details": {
+   "thinking_tokens": 22
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 15654,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 439,
+    "cache_read_input_tokens": 37536,
+    "cache_creation_input_tokens": 410,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 410
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 1427,
+   "cacheReadInputTokens": 164797,
+   "cacheCreationInputTokens": 15654,
+   "webSearchRequests": 0,
+   "costUSD": 0.09338570000000002,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 22,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 15654,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 6,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I added the Revenue column to the Sales sheet and the new Summary sheet to `sales.xlsx`, and the computed values are stored in the file next to the formulas. I checked the saved XML, and the formula cells I looked at (F121 on Sales, B2, B4 and B5 on Summary) each hold both the formula and its value. I didn't open the file in Excel.\n\n- **Sales:** F1 is \"Revenue\" and F2:F121 each hold `=D2*E2` down to `=D121*E121`.\n- **Summary:** A1 is Region and B1 is Revenue. The regions run alphabetically, with each revenue a `SUMIF` over the Sales sheet's Region and Revenue columns.\n\n| Region | Revenue |\n|---|---|\n| Americas | 77,188.30 |\n| APAC | 57,076.10 |\n| EMEA | 69,508.10 |\n| Nordics | 78,397.30 |\n| Total (`=SUM(B2:B5)`) | 282,169.80 |\n\nI put Americas first because I sorted case-insensitively, which gives Americas, APAC, EMEA, Nordics. A plain case-sensitive sort would put APAC first.\n\nSome stored values carry floating-point tails, for example EMEA is saved as 69508.09999999999. Your import script may need to round them.",
+ "ttft_ms": 1319,
+ "type": "result",
+ "duration_ms": 12691,
+ "uuid": "cdeba98c-d1b9-44c7-a108-072cb56a19f6",
+ "ttft_stream_ms": 1039,
+ "time_to_request_ms": 258,
+ "first_content_frame_ms": 1039,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

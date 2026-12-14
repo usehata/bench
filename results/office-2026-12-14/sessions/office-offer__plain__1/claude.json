@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 12734,
+ "stop_reason": "end_turn",
+ "session_id": "11140ade-d343-4bf3-a561-8fba07315270",
+ "total_cost_usd": 0.0793519,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 13837,
+  "cache_read_input_tokens": 69019,
+  "output_tokens": 1709,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13837,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 271,
+    "cache_read_input_tokens": 28334,
+    "cache_creation_input_tokens": 1526,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1526
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 1709,
+   "cacheReadInputTokens": 69019,
+   "cacheCreationInputTokens": 13837,
+   "webSearchRequests": 0,
+   "costUSD": 0.0793519,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13837,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `offer.docx` from `offer.json`. I converted it to PDF to check it: it's one A4 page, and the text reads as intended. I didn't look at a rendered image of the page, so the footer's page number is unchecked.\n\n- **Heading:** \"Offer of employment\" uses the Heading 1 style.\n- **Opening:** \"Dear Imogen,\" followed by a short welcome paragraph that names the Senior Product Designer role.\n- **Table:** two columns with Position, Start date, Salary and Location, each with its value from the JSON.\n- **Sign-off:** \"Sincerely,\" then Rafael Oyelaran, with Head of People on the line below.\n- **Footer:** the page number is centred.\n\nThe welcome wording and the \"Sincerely,\" closing are mine, since the JSON doesn't supply them.",
+ "ttft_ms": 1788,
+ "type": "result",
+ "duration_ms": 16860,
+ "uuid": "71fc367f-b143-456b-b5e4-8aa13a40ea00",
+ "ttft_stream_ms": 1497,
+ "time_to_request_ms": 179,
+ "first_content_frame_ms": 1497,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

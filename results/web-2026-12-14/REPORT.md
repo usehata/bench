@@ -2,7 +2,7 @@
 
 ## tasks-web.json: 6 tasks, 3 runs of each a way
 
-Model `claude-sonnet-5-5`, Claude Code 2.1.346, Hata at `3593b7b` (binary sha256 `2973a6ddde99`), @playwright/mcp@0.0.87, Orca 1.4.308, Aside 2.26.1210.2014, macOS 27.0.1 on Apple M2 Pro. Started 2026-12-14 14:04:50 +0200. Evidence: `results/web-2026-12-14/sessions/`.
+Model `claude-sonnet-5-5`, Claude Code 2.1.346, Hata, the build of 14 December 2026 (binary sha256 `2973a6ddde99`), @playwright/mcp@0.0.87, Orca 1.4.308, Aside 2.26.1210.2014, macOS 27.0.1 on Apple M2 Pro. Started 2026-12-14 14:04:50 +0200. Evidence: `web-2026-12-14/`.
 
 | Way | Done | Cost | against alone (95%) | Time | against alone (95%) | Requests | Price in tokens |
 |---|---|---|---|---|---|---|---|
@@ -13,6 +13,15 @@ Model `claude-sonnet-5-5`, Claude Code 2.1.346, Hata at `3593b7b` (binary sha256
 | with Hata | 18 of 18 (100%) | $0.57 | -20% (-25% … -15%) | 100 s | -47% (-54% … -40%) | 34 | 333k |
 
 Cost, time and requests are the sums over the tasks of each task's average. The cost is what Claude Code itself reports for the session (`total_cost_usd`); the price in tokens is Hata's own count of the same session (see the manifest for its weights). The interval is a bootstrap over the runs of each task: an interval that holds zero is a difference this run cannot tell from chance.
+
+| Way | Cost: p | better in | without any one task | Time: p | better in | without any one task |
+|---|---|---|---|---|---|---|
+| with Playwright MCP | 0.041 | 1 of 6 tasks | +6% … +14% | 0.045 | 4 of 6 tasks | -27% … -12% |
+| with Orca | 0.166 | 3 of 6 tasks | +4% … +10% | 0.337 | 1 of 6 tasks | +7% … +18% |
+| with Aside | 0.508 | 1 of 6 tasks | +2% … +5% | 0.611 | 4 of 6 tasks | -9% … +0% |
+| with Hata | 0.003 | 5 of 6 tasks | -24% … -11% | 0.015 | 6 of 6 tasks | -52% … -35% |
+
+How firm each difference is. **p** is how often a difference at least as large comes out when, within each task, the sessions of the way and of Claude Code alone are shuffled between the two, 5000 times: the chance of it, were the way no different. **Better in** counts the tasks whose average was lower. **Without any one task** is the difference recomputed with each task left out in turn, the smallest and the largest: a difference that one task makes does not survive it. With 4 ways and two measures compared, a p under 0.006 holds even counted strictly (Bonferroni). Every finding is about these tasks: other tasks may differ.
 
 | Way | Requests | Price in tokens | The conversation read again | New text in the context | What the model wrote |
 |---|---|---|---|---|---|

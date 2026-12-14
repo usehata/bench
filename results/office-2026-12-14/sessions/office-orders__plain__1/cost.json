@@ -1,0 +1,84 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/319e8fd2-270f-4211-a794-54ad113d866e.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 32994,
+ "input": 8,
+ "cache_write": 16969,
+ "cache_read": 97968,
+ "output": 1348,
+ "price": 50483.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17939,
+   "price": 26281.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 7996,
+   "price": 12937.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 6591.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2977.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 254,
+   "price": 810.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 133,
+   "price": 593.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 110,
+   "price": 161.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 133.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; cat server.js public/js/api.js public/j…",
+   "tokens": 6947,
+   "sent": 2,
+   "price": 9293.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; cat app/README.md; ls -R app | grep -v node…",
+   "tokens": 342,
+   "sent": 3,
+   "price": 480.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; mkdir -p /tmp/gen; cat > /tmp/gen/dump.mjs …",
+   "tokens": 3,
+   "sent": 1,
+   "price": 4.0
+  }
+ ]
+}

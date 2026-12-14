@@ -6,7 +6,7 @@
 Every number in it can be traced to the sessions it comes from: each run folder holds, for every session,
 the transcript, what the session changed, what the check answered, and what Claude Code said it cost.
 """
-import json, random, statistics, sys
+import json, random, statistics, sys, time
 from collections import defaultdict
 from pathlib import Path
 
@@ -70,6 +70,40 @@ def parts(cells, ways, tasks):
     return out
 
 
+def permuted(cells, way, tasks, key, rounds=5000):
+    """How often a difference at least this large comes out when, within every task, the sessions of the
+    way and of Claude Code alone are shuffled between the two: the chance of it, were the way no different"""
+    seen = total(cells, way, tasks, key) / total(cells, BASE, tasks, key) - 1
+    rng = random.Random(1)
+    beyond = 0
+    for _ in range(rounds):
+        mine = theirs = 0.0
+        for task in tasks:
+            values = [row.get(key) or 0 for row in cells[task, way] + cells[task, BASE]]
+            rng.shuffle(values)
+            n = len(cells[task, way])
+            mine, theirs = mine + mean(values[:n]), theirs + mean(values[n:])
+        beyond += abs(mine / theirs - 1) >= abs(seen) - 1e-12
+    return beyond / rounds
+
+
+def firmness(cells, ways, tasks):
+    """How firm each difference is: its chance under shuffling, in how many tasks the way did better, and
+    the difference again with each task left out in turn"""
+    if BASE not in ways or len(tasks) < 2:
+        return []
+    out = ["| Way | Cost: p | better in | without any one task | Time: p | better in | without any one task |", "|---|---|---|---|---|---|---|"]
+    for way in [w for w in ways if w != BASE]:
+        line = [NAMES.get(way, way)]
+        for key in ("dollars", "seconds"):
+            better = sum(mean([r[key] for r in cells[t, way]]) < mean([r[key] for r in cells[t, BASE]]) for t in tasks)
+            left = [total(cells, way, rest, key) / total(cells, BASE, rest, key) - 1 for rest in ([x for x in tasks if x != t] for t in tasks)]
+            line += [f"{permuted(cells, way, tasks, key):.3f}", f"{better} of {len(tasks)} tasks", f"{percent(min(left))} … {percent(max(left))}"]
+        out.append("| " + " | ".join(line) + " |")
+    out += ["", f"How firm each difference is. **p** is how often a difference at least as large comes out when, within each task, the sessions of the way and of Claude Code alone are shuffled between the two, {5000} times: the chance of it, were the way no different. **Better in** counts the tasks whose average was lower. **Without any one task** is the difference recomputed with each task left out in turn, the smallest and the largest: a difference that one task makes does not survive it. With {len(ways) - 1} ways and two measures compared, a p under {0.05 / (2 * (len(ways) - 1)):.3f} holds even counted strictly (Bonferroni). Every finding is about these tasks: other tasks may differ.", ""]
+    return out
+
+
 def percent(value):
     return f"{value * 100:+.0f}%"
 
@@ -88,7 +122,8 @@ def section(folder):
     tasks = [task for task in about["tasks"] if all(cells[task, way] for way in ways)]
     runs = min(len(cells[task, way]) for task in tasks for way in ways) if tasks else 0
     out = [f"## {about['tasks_file']}: {len(tasks)} tasks, {runs} runs of each a way", ""]
-    hata = f"{about.get('hata_version') or 'Hata'}" + (f" at `{about['hata_commit'][:7]}`" if about.get("hata_commit") else "") + (" with uncommitted changes" if about.get("hata_uncommitted") else "") + f" (binary sha256 `{about.get('hata_binary_sha256', '')[:12]}`)"
+    built = time.strftime("%-d %B %Y", time.strptime(about["started"][:10], "%Y-%m-%d"))
+    hata = f"Hata, the build of {built}" + (" with uncommitted changes" if about.get("hata_uncommitted") else "") + f" (binary sha256 `{about.get('hata_binary_sha256', '')[:12]}`)"
     others = [about.get("playwright_mcp", "")] + [f"{name} {about[key]}" for name, key in (("Orca", "orca_cli"), ("Aside", "aside_cli")) if about.get(key) and key.split("_")[0] in " ".join(about["ways"])]
     out += [f"Model `{about['model']}`, Claude Code {about['claude_code'].split(' ')[0]}, {hata}, " + ", ".join(o for o in others if o) + f", macOS {about['macos']} on {about['machine']}. Started {about['started']}. Evidence: `{folder.name}/`.", ""]
     out += ["| Way | Done | Cost | against alone (95%) | Time | against alone (95%) | Requests | Price in tokens |", "|---|---|---|---|---|---|---|---|"]
@@ -107,6 +142,7 @@ def section(folder):
         line += [f"{total(cells, way, tasks, 'requests'):.0f}", f"{total(cells, way, tasks, 'price') / 1000:.0f}k"]
         out.append("| " + " | ".join(line) + " |")
     out += ["", "Cost, time and requests are the sums over the tasks of each task's average. The cost is what Claude Code itself reports for the session (`total_cost_usd`); the price in tokens is Hata's own count of the same session (see the manifest for its weights). The interval is a bootstrap over the runs of each task: an interval that holds zero is a difference this run cannot tell from chance.", ""]
+    out += firmness(cells, ways, tasks)
     out += parts(cells, ways, tasks)
     out += ["| Task | " + " | ".join(NAMES.get(way, way) for way in ways) + " |", "|---|" + "---|" * len(ways)]
     for task in tasks:

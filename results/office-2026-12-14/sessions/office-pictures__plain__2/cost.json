@@ -1,0 +1,110 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/71fb2949-f0bc-4298-94fc-3a96411200f9.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 39027,
+ "input": 10,
+ "cache_write": 23002,
+ "cache_read": 149248,
+ "output": 1221,
+ "price": 67044.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17946,
+   "price": 30328.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 10989,
+   "price": 17799.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7603.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3434.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 2309,
+   "price": 3348.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 661,
+   "price": 2296.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 222,
+   "price": 1123.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 214,
+   "price": 870.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 154.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 26,
+   "price": 89.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "slide-1.png",
+   "tokens": 2283,
+   "sent": 1,
+   "price": 3216.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/out && ls -l deck.pdf && pdfinfo deck.pdf | grep -E \"Pages|Page size\" && cd /Users…",
+   "tokens": 167,
+   "sent": 2,
+   "price": 247.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/out && osascript -e 'tell application \"Microsoft PowerPoint\"",
+   "tokens": 81,
+   "sent": 3,
+   "price": 125.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls; which soffice libreoffice pdftoppm; ls /Applications | grep -i -E \"powerpoint|libre\"",
+   "tokens": 47,
+   "sent": 4,
+   "price": 76.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:pptx",
+   "tokens": 14,
+   "sent": 4,
+   "price": 24.0
+  }
+ ]
+}

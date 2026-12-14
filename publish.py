@@ -44,9 +44,12 @@ def cleaned(value, ids):
         if len(APPS.findall(value)) >= 12:
             return APPS_LEFT_OUT
         for one in ids:
-            value = value.replace(one, ZERO)
+            # Whole, or cut short in a summary ("1a2b3c4d-5e6f-…")
+            value = re.sub(re.escape(one[:8]) + r"[0-9a-f-]*", ZERO, value)
         home = str(Path.home())
-        return value.replace(home, "/Users/USER").replace(home.replace("/", "-"), "-Users-USER")
+        value = value.replace(home, "/Users/USER").replace(home.replace("/", "-"), "-Users-USER")
+        # A summary cut short inside the home folder's name: "/Users/na…"
+        return re.sub(r"/Users/[^/\s\"…]+(?=…)", "/Users/USER", value)
     return value
 
 
@@ -114,7 +117,7 @@ def page(folder, row, task):
                 step += 1
                 name = block["name"].replace("mcp__", "").replace("__", " · ")
                 given = block["input"]
-                shown = given.get("command") if isinstance(given, dict) and set(given) <= {"command", "description", "timeout"} else json.dumps(given, indent=1, ensure_ascii=False)
+                shown = given["command"] if isinstance(given, dict) and "command" in given and set(given) <= {"command", "description", "timeout"} else json.dumps(given, indent=1, ensure_ascii=False)
                 out += [f"**{step}. {name}**", "", fenced(short(shown, 1500)), ""]
             elif kind == "tool_result":
                 said = answer_text(block.get("content"))

@@ -1,0 +1,122 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/e3219869-371c-4c91-820c-5d2c26ead482.jsonl",
+ "requests": 4,
+ "compactions": 0,
+ "context": 33510,
+ "input": 10,
+ "cache_write": 11216,
+ "cache_read": 120436,
+ "output": 745,
+ "price": 38211.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23770,
+   "price": 27182.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 5145.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 2324.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1637,
+   "price": 1872.0
+  },
+  {
+   "what": "Bash",
+   "calls": 3,
+   "tokens": 285,
+   "price": 675.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 108,
+   "price": 269.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 64,
+   "price": 226.0
+  },
+  {
+   "what": "hata · slides_print",
+   "calls": 1,
+   "tokens": 84,
+   "price": 208.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 86,
+   "price": 166.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 104.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 33,
+   "price": 38.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 2.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__hata__slides_print,mcp__hata__run",
+   "tokens": 58,
+   "sent": 3,
+   "price": 64.0
+  },
+  {
+   "what": "Bash",
+   "about": "pdftoppm -png -scale-to-x 1600 -scale-to-y -1 /tmp/deckout/deck.pdf /tmp/deckout/s && for …",
+   "tokens": 56,
+   "sent": 1,
+   "price": 56.0
+  },
+  {
+   "what": "Bash",
+   "about": "which pdftoppm magick gs mutool",
+   "tokens": 43,
+   "sent": 2,
+   "price": 45.0
+  },
+  {
+   "what": "hata · slides_print",
+   "about": "/Users/USER/.cache/hata-bench/copy/deck.pptx",
+   "tokens": 36,
+   "sent": 2,
+   "price": 38.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls; which soffice libreoffice",
+   "tokens": 34,
+   "sent": 3,
+   "price": 38.0
+  }
+ ]
+}

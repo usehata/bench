@@ -1,0 +1,104 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/4761b9bf-f613-4281-92dc-a20cd507db23.jsonl",
+ "requests": 5,
+ "compactions": 0,
+ "context": 32334,
+ "input": 10,
+ "cache_write": 16309,
+ "cache_read": 131623,
+ "output": 2278,
+ "price": 57180.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17958,
+   "price": 29431.0
+  },
+  {
+   "what": "Bash",
+   "calls": 4,
+   "tokens": 2831,
+   "price": 8181.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7373.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 4232,
+   "price": 6657.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3330.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 238,
+   "price": 1088.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 257,
+   "price": 877.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 149.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 28,
+   "price": 94.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "ls /Users/USER/.claude-accounts/account-1/skills/synced/*/xlsx/scripts; python3 -c…",
+   "tokens": 1241,
+   "sent": 3,
+   "price": 1865.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && cat > /tmp/build.py <<'E'",
+   "tokens": 197,
+   "sent": 1,
+   "price": 270.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp && python3 -c \"",
+   "tokens": 126,
+   "sent": 2,
+   "price": 181.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls && python3 -I -c \"",
+   "tokens": 80,
+   "sent": 4,
+   "price": 127.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:xlsx",
+   "tokens": 15,
+   "sent": 4,
+   "price": 25.0
+  }
+ ]
+}

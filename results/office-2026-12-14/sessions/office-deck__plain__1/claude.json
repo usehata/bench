@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 39570,
+ "stop_reason": "end_turn",
+ "session_id": "b71b5a8d-dd9b-4a9b-a402-8c3f04d95f7d",
+ "total_cost_usd": 0.2737189,
+ "usage": {
+  "input_tokens": 20,
+  "cache_creation_input_tokens": 41741,
+  "cache_read_input_tokens": 440249,
+  "output_tokens": 6269,
+  "output_tokens_details": {
+   "thinking_tokens": 620
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 41741,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 375,
+    "cache_read_input_tokens": 57600,
+    "cache_creation_input_tokens": 164,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 164
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 6269,
+   "cacheReadInputTokens": 440249,
+   "cacheCreationInputTokens": 41741,
+   "webSearchRequests": 0,
+   "costUSD": 0.2737189,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 620,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 41741,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 12,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I've made all five changes to `deck.pptx`. It now has 6 slides: Q3 Review, Highlights, Revenue, Risks, Hiring, Next steps.\n\n- **Slide 1:** The subtitle now reads \"October 2026\". The speaker note is \"Open with the customer story.\" The deck had no notes before, so I added the notes parts by hand.\n- **Revenue:** The EMEA Q3 figure is now 4.8.\n- **Old roadmap:** Deleted, and its orphaned files removed.\n- **Hiring:** New slide right after Risks, built from a copy of the Risks slide so it uses the same layout. It has the three bullets you gave.\n\n**Checks:** The repo's validator and python-pptx wouldn't run, because the installed lxml is x86_64 and this machine is arm64. Instead I confirmed that every XML part parses, that the slide text matches what you asked for, and that LibreOffice converts the deck to a 6-page PDF. I didn't open the rendered pages or open the file in PowerPoint, so the notes and the new slide haven't been checked visually there.\n\nThe file is modified but not committed.",
+ "ttft_ms": 1034,
+ "type": "result",
+ "duration_ms": 45865,
+ "uuid": "883c6cc9-4d49-4d17-a647-cc94676dcc5f",
+ "ttft_stream_ms": 786,
+ "time_to_request_ms": 265,
+ "first_content_frame_ms": 787,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

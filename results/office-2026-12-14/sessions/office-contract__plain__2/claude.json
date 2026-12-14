@@ -1,0 +1,110 @@
+{
+ "duration_api_ms": 20281,
+ "stop_reason": "end_turn",
+ "session_id": "d929f417-cb12-4b1c-861a-1de07054931b",
+ "total_cost_usd": 0.11634440000000001,
+ "usage": {
+  "input_tokens": 12,
+  "cache_creation_input_tokens": 19396,
+  "cache_read_input_tokens": 162064,
+  "output_tokens": 2253,
+  "output_tokens_details": {
+   "thinking_tokens": 267
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 19396,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 414,
+    "cache_read_input_tokens": 33386,
+    "cache_creation_input_tokens": 2033,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 2033
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 2253,
+   "cacheReadInputTokens": 162064,
+   "cacheCreationInputTokens": 19396,
+   "webSearchRequests": 0,
+   "costUSD": 0.11634440000000001,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 267,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 19396,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_014LQHiBZEmUfTFnzSMCwpie",
+   "tool_input": {
+    "command": "ls -la && mkdir -p /tmp/cx && cd /tmp/cx && rm -rf * && unzip -o -q /Users/USER/.cache/hata-bench/copy/contract.docx && ls -R ."
+   }
+  }
+ ],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 8,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I've finished editing `contract.docx` and I'm now checking the result. These are the changes:\n\n- **Client name:** Brightwater Ltd is now Northgate Holdings plc in every place it appeared. That covers the intro, the services paragraph (still bold), the term and payment clauses, the signature line, the header and the footer.\n- **Start date:** the work now starts on 1 June 2026.\n- **Fees table:** I added an Onboarding row (quantity 1, amount 1,200.00) before Total. It uses the same cell formatting as the other rows.\n- **Total:** the Total is now 9,650.00.\n\nI changed only the text, so all other formatting is as it was. A text dump of the saved file shows the new name, date and row. A search found no remaining \"Bright…\" in the extracted XML. I didn't render the file to PDF or run the XSD validator.\n\n**Check the Total.** The old total of 8,450.00 only adds up if the Support amount (750.00 × quantity 3) is counted once, not three times (3,200 + 4,500 + 750). I kept that convention and added 1,200 to get 9,650.00. If 750.00 is a per-month price, the Total should be 9,950.00 and the existing figure was already wrong. Tell me if you want that.",
+ "ttft_ms": 1674,
+ "type": "result",
+ "duration_ms": 22257,
+ "uuid": "62c041bb-aa52-4ba1-9654-b9fd76b20d27",
+ "ttft_stream_ms": 1373,
+ "time_to_request_ms": 192,
+ "first_content_frame_ms": 1373,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}

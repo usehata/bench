@@ -1,0 +1,149 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/34a46359-a2d8-4c90-96d6-710aa0375580.jsonl",
+ "requests": 7,
+ "compactions": 0,
+ "context": 39641,
+ "input": 16,
+ "cache_write": 21646,
+ "cache_read": 224566,
+ "output": 1915,
+ "price": 75340.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 19514,
+   "price": 37931.0
+  },
+  {
+   "what": "Bash",
+   "calls": 5,
+   "tokens": 8224,
+   "price": 16099.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 8745.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3950.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1676,
+   "price": 3258.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "calls": 1,
+   "tokens": 496,
+   "price": 2338.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 284,
+   "price": 1109.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 146,
+   "price": 784.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 1,
+   "tokens": 216,
+   "price": 644.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 110,
+   "price": 214.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 177.0
+  },
+  {
+   "what": "hata · running_list",
+   "calls": 1,
+   "tokens": 47,
+   "price": 90.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd app; ls public; cat server.js | head -80; head -30 data.js; wc -l data.js",
+   "tokens": 3369,
+   "sent": 5,
+   "price": 6046.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; ls public/js; cat public/js/*.js | head…",
+   "tokens": 2948,
+   "sent": 4,
+   "price": 5069.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy/app; cat public/js/table.js; curl -s localho…",
+   "tokens": 799,
+   "sent": 3,
+   "price": 1315.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /Users/USER/.cache/hata-bench/copy; curl -s localhost:4310/api/orders | node -e…",
+   "tokens": 378,
+   "sent": 2,
+   "price": 593.0
+  },
+  {
+   "what": "Bash",
+   "about": "cat app/README.md; ls app",
+   "tokens": 244,
+   "sent": 6,
+   "price": 456.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__hata__sheet_write,mcp__hata__running_list,mcp__hata__browser_open,mcp__hata__b…",
+   "tokens": 152,
+   "sent": 6,
+   "price": 285.0
+  },
+  {
+   "what": "hata · sheet_write",
+   "about": "/Users/USER/.cache/hata-bench/copy/orders.xlsx",
+   "tokens": 69,
+   "sent": 1,
+   "price": 103.0
+  },
+  {
+   "what": "hata · running_list",
+   "about": "",
+   "tokens": 47,
+   "sent": 5,
+   "price": 85.0
+  }
+ ]
+}

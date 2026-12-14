@@ -1,0 +1,139 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/b71b5a8d-dd9b-4a9b-a402-8c3f04d95f7d.jsonl",
+ "requests": 10,
+ "compactions": 0,
+ "context": 57766,
+ "input": 20,
+ "cache_write": 41741,
+ "cache_read": 440249,
+ "output": 6269,
+ "price": 158872.0,
+ "rows": [
+  {
+   "what": "Bash",
+   "calls": 9,
+   "tokens": 18248,
+   "price": 59612.0
+  },
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17971,
+   "price": 46704.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 11410,
+   "price": 28641.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 11692.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 5281.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 620,
+   "price": 4132.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 455,
+   "price": 2444.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 236.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 28,
+   "price": 130.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Bash",
+   "about": "cd /tmp/deckx && cat ppt/presentation.xml | head -50; cat ppt/_rels/presentation.xml.rels;…",
+   "tokens": 7215,
+   "sent": 8,
+   "price": 17459.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/deckx && cat '[Content_Types].xml'; echo; cat ppt/slides/_rels/slide7.xml.rels; S=…",
+   "tokens": 2619,
+   "sent": 7,
+   "price": 6103.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/deck2/u && python3 -I - <<'E'",
+   "tokens": 1057,
+   "sent": 3,
+   "price": 2084.0
+  },
+  {
+   "what": "Bash",
+   "about": "S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 875,
+   "sent": 4,
+   "price": 1803.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls && mkdir -p /tmp/deckx && cd /tmp/deckx && unzip -o -q /Users/USER/.cache/hata-…",
+   "tokens": 708,
+   "sent": 9,
+   "price": 1777.0
+  },
+  {
+   "what": "Bash",
+   "about": "unzip -l deck.pptx | grep -E \"slides/|notes\"; ls -la /tmp/deckx/ppt/slides",
+   "tokens": 663,
+   "sent": 6,
+   "price": 1485.0
+  },
+  {
+   "what": "Bash",
+   "about": "S=/Users/USER/.claude-accounts/account-1/skills/synced/00000000-0000-0000-0000-000000000000…",
+   "tokens": 619,
+   "sent": 5,
+   "price": 1332.0
+  },
+  {
+   "what": "Bash",
+   "about": "cd /tmp/deck2 && python3 -I - <<'E'",
+   "tokens": 356,
+   "sent": 2,
+   "price": 670.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:pptx",
+   "tokens": 15,
+   "sent": 9,
+   "price": 38.0
+  },
+  {
+   "what": "Bash",
+   "about": "cp /tmp/deck2/final.pptx /Users/USER/.cache/hata-bench/copy/deck.pptx && cd /Users…",
+   "tokens": 6,
+   "sent": 1,
+   "price": 11.0
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/a3261a20-9335-4db1-8d1e-848de9c5df54.jsonl",
+ "requests": 9,
+ "compactions": 0,
+ "context": 43100,
+ "input": 20,
+ "cache_write": 27075,
+ "cache_read": 308156,
+ "output": 2196,
+ "price": 95966.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 17948,
+   "price": 40673.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 11110,
+   "price": 24260.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 10195.0
+  },
+  {
+   "what": "Bash",
+   "calls": 7,
+   "tokens": 1518,
+   "price": 6079.0
+  },
+  {
+   "what": "Read",
+   "calls": 1,
+   "tokens": 3018,
+   "price": 5449.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 4605.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 484,
+   "price": 2877.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 302,
+   "price": 1505.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 206.0
+  },
+  {
+   "what": "Skill",
+   "calls": 1,
+   "tokens": 26,
+   "price": 112.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 3.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "Read",
+   "about": "/tmp/ppexp/screen.png",
+   "tokens": 3000,
+   "sent": 3,
+   "price": 5341.0
+  },
+  {
+   "what": "Bash",
+   "about": "rm -f /tmp/ppexp/screen.png; cd /tmp/ppexp && soffice --headless --convert-to pdf --outdir…",
+   "tokens": 382,
+   "sent": 2,
+   "price": 649.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls -la; which soffice libreoffice pdftoppm; ls /Applications | grep -i -E \"powerpoint|keyn…",
+   "tokens": 145,
+   "sent": 8,
+   "price": 317.0
+  },
+  {
+   "what": "Bash",
+   "about": "mkdir -p /tmp/ppexp && osascript <<'EOF'",
+   "tokens": 85,
+   "sent": 7,
+   "price": 179.0
+  },
+  {
+   "what": "Bash",
+   "about": "with_timeout() { :; }; osascript -e 'with timeout of 120 seconds",
+   "tokens": 44,
+   "sent": 5,
+   "price": 86.0
+  },
+  {
+   "what": "Bash",
+   "about": "osascript -e 'with timeout of 15 seconds",
+   "tokens": 49,
+   "sent": 1,
+   "price": 80.0
+  },
+  {
+   "what": "Skill",
+   "about": "anthropic-skills:pptx",
+   "tokens": 14,
+   "sent": 8,
+   "price": 32.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls /tmp/ppexp; pgrep -l -i powerpoint; osascript -e 'tell application \"Microsoft PowerPoin…",
+   "tokens": 15,
+   "sent": 6,
+   "price": 31.0
+  },
+  {
+   "what": "Bash",
+   "about": "screencapture -x /tmp/ppexp/screen.png; ls /tmp/ppexp",
+   "tokens": 5,
+   "sent": 4,
+   "price": 9.0
+  }
+ ]
+}

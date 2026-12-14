@@ -1,0 +1,181 @@
+{
+ "log": "/Users/USER/.claude-accounts/account-1/projects/-Users-USER--cache-hata-bench-copy/5713dd2e-9764-4d65-9b3e-8fe734427ddc.jsonl",
+ "requests": 6,
+ "compactions": 0,
+ "context": 39389,
+ "input": 16,
+ "cache_write": 17095,
+ "cache_read": 198293,
+ "output": 1316,
+ "price": 60615.0,
+ "rows": [
+  {
+   "what": "Tool definitions and the rest",
+   "calls": 0,
+   "tokens": 23775,
+   "price": 38018.0
+  },
+  {
+   "what": "List of skills",
+   "calls": 0,
+   "tokens": 4499,
+   "price": 7194.0
+  },
+  {
+   "what": "hata · sheet_print",
+   "calls": 2,
+   "tokens": 4335,
+   "price": 6168.0
+  },
+  {
+   "what": "System prompt",
+   "calls": 0,
+   "tokens": 2032,
+   "price": 3249.0
+  },
+  {
+   "what": "Hata's briefing and tool names",
+   "calls": 0,
+   "tokens": 1637,
+   "price": 2618.0
+  },
+  {
+   "what": "Thinking",
+   "calls": 0,
+   "tokens": 166,
+   "price": 764.0
+  },
+  {
+   "what": "Claude's replies",
+   "calls": 0,
+   "tokens": 207,
+   "price": 759.0
+  },
+  {
+   "what": "ToolSearch",
+   "calls": 2,
+   "tokens": 187,
+   "price": 487.0
+  },
+  {
+   "what": "Bash",
+   "calls": 2,
+   "tokens": 106,
+   "price": 398.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "calls": 1,
+   "tokens": 94,
+   "price": 215.0
+  },
+  {
+   "what": "hata · sheet_format",
+   "calls": 1,
+   "tokens": 61,
+   "price": 185.0
+  },
+  {
+   "what": "hata · slides_print",
+   "calls": 1,
+   "tokens": 61,
+   "price": 168.0
+  },
+  {
+   "what": "hata · doc_print",
+   "calls": 1,
+   "tokens": 53,
+   "price": 153.0
+  },
+  {
+   "what": "Names of tools not loaded yet",
+   "calls": 0,
+   "tokens": 91,
+   "price": 146.0
+  },
+  {
+   "what": "Messages and reminders",
+   "calls": 0,
+   "tokens": 56,
+   "price": 90.0
+  },
+  {
+   "what": "Context written to the cache again",
+   "calls": 0,
+   "tokens": 0,
+   "price": 5.0
+  }
+ ],
+ "heaviest": [
+  {
+   "what": "hata · sheet_print",
+   "about": "/Users/USER/.cache/hata-bench/copy/stock.xlsx",
+   "tokens": 2318,
+   "sent": 4,
+   "price": 3410.0
+  },
+  {
+   "what": "hata · sheet_print",
+   "about": "/tmp/stock_print.xlsx",
+   "tokens": 1965,
+   "sent": 1,
+   "price": 2514.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__hata__doc_print,mcp__hata__slides_print,mcp__hata__sheet_print",
+   "tokens": 92,
+   "sent": 5,
+   "price": 142.0
+  },
+  {
+   "what": "hata · sheet_read",
+   "about": "/Users/USER/.cache/hata-bench/copy/stock.xlsx",
+   "tokens": 71,
+   "sent": 4,
+   "price": 105.0
+  },
+  {
+   "what": "hata · slides_print",
+   "about": "/Users/USER/.cache/hata-bench/copy/review.pptx",
+   "tokens": 38,
+   "sent": 4,
+   "price": 57.0
+  },
+  {
+   "what": "hata · doc_print",
+   "about": "/Users/USER/.cache/hata-bench/copy/memo.docx",
+   "tokens": 30,
+   "sent": 4,
+   "price": 45.0
+  },
+  {
+   "what": "ToolSearch",
+   "about": "select:mcp__hata__sheet_format",
+   "tokens": 31,
+   "sent": 3,
+   "price": 44.0
+  },
+  {
+   "what": "hata · sheet_format",
+   "about": "/tmp/stock_print.xlsx",
+   "tokens": 29,
+   "sent": 2,
+   "price": 40.0
+  },
+  {
+   "what": "Bash",
+   "about": "ls /Users/USER/.cache/hata-bench/copy",
+   "tokens": 16,
+   "sent": 5,
+   "price": 25.0
+  },
+  {
+   "what": "Bash",
+   "about": "cp /Users/USER/.cache/hata-bench/copy/stock.xlsx /tmp/stock_print.xlsx",
+   "tokens": 15,
+   "sent": 3,
+   "price": 22.0
+  }
+ ]
+}

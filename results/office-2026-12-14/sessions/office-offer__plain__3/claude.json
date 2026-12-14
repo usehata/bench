@@ -1,0 +1,102 @@
+{
+ "duration_api_ms": 11130,
+ "stop_reason": "end_turn",
+ "session_id": "6238ccc5-7381-4deb-add6-172901dcf44c",
+ "total_cost_usd": 0.0797573,
+ "usage": {
+  "input_tokens": 6,
+  "cache_creation_input_tokens": 13853,
+  "cache_read_input_tokens": 69033,
+  "output_tokens": 1743,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 13853,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 311,
+    "cache_read_input_tokens": 28343,
+    "cache_creation_input_tokens": 1533,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1533
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "modelUsage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 1743,
+   "cacheReadInputTokens": 69033,
+   "cacheCreationInputTokens": 13853,
+   "webSearchRequests": 0,
+   "costUSD": 0.0797573,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "thinkingTokens": 0,
+   "cacheCreationEphemeral5mInputTokens": 0,
+   "cacheCreationEphemeral1hInputTokens": 13853,
+   "canonicalModel": "claude-sonnet-5-5",
+   "provider": "firstParty",
+   "costBasis": "list"
+  }
+ },
+ "permission_denials": [],
+ "terminal_reason": "completed",
+ "fast_mode_state": "off",
+ "fast_mode_disabled_reason": "sdk_opt_in_required",
+ "subagent_stats": {
+  "spawned": 0,
+  "requested": {
+   "background": 0,
+   "foreground": 0,
+   "unset": 0
+  },
+  "started_in_background": 0,
+  "max_depth": 0,
+  "spawned_by_subagents": 0,
+  "completed": 0,
+  "failed": 0,
+  "killed": {
+   "parent": 0,
+   "user": 0,
+   "system": 0
+  },
+  "refused": {
+   "depth_limit": 0,
+   "concurrency_limit": 0,
+   "budget": 0
+  },
+  "by_type": {}
+ },
+ "safety_stops": 0,
+ "is_error": false,
+ "num_turns": 5,
+ "subtype": "success",
+ "api_error_status": null,
+ "result": "I wrote `offer.docx` from `offer.json`. I checked the text and page size by converting it to PDF. I didn't look at a rendered image of the page.\n\n- **Heading:** \"Offer of employment\" is a real Heading 1.\n- **Opening:** \"Dear Imogen,\" followed by a short welcome paragraph. I wrote that paragraph myself, since the JSON has no welcome text.\n- **Table:** two columns with the rows Position (Senior Product Designer), Start date (12 January 2027), Salary (USD 148,000 a year) and Location (Lisbon).\n- **Closing:** a one-line \"We look forward to welcoming you.\", \"Sincerely,\", then Rafael Oyelaran and Head of People on separate lines.\n- **Page:** A4, one page, with the page number centred in the footer.\n\nThe script that generates it is `/tmp/gen/make.js`. It takes the JSON path and the output path as arguments.",
+ "ttft_ms": 1109,
+ "type": "result",
+ "duration_ms": 15161,
+ "uuid": "c93b3ea3-ca7a-43bb-9448-e6f2442e2cae",
+ "ttft_stream_ms": 820,
+ "time_to_request_ms": 262,
+ "first_content_frame_ms": 820,
+ "queued_turn_count": 0,
+ "result_index": 0,
+ "credential_expires_at": "2026-12-25T07:36:26.338Z"
+}
