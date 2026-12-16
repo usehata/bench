@@ -8,8 +8,10 @@ What is taken out, in every file kept:
 - the ids of the Anthropic account and organisation the sessions ran under (they become zeros);
 - the home folder and the account name (run.py does this already; done again here);
 - a list of the Mac's own applications, when a session printed one (looking for a browser, say): the
-  tool's answer is replaced by a line that says it was left out.
-Nothing else is changed: the prompts, the tool calls, the answers of tools, the replies, the costs stay as
+  tool's answer is replaced by a line that says it was left out;
+- the system prompt and the definitions of tools that Claude Code logs with every request: the names of the
+  tools stay, their descriptions and schemas are replaced by a line that says they were left out.
+Nothing else is changed: the task, the tool calls, the answers of tools, the replies, the costs stay as
 they were. The files are written anew only where something was taken out.
 """
 import json, os, re, shutil, sys
@@ -19,6 +21,11 @@ HERE = Path(__file__).resolve().parent
 ZERO = "00000000-0000-0000-0000-000000000000"
 APPS = re.compile(r"[\w][\w .+&'()-]*\.app\b")
 APPS_LEFT_OUT = "[A list of the applications of the Mac the bench ran on is left out here.]"
+LEFT_OUT = ("[Left out of the published copy: the system prompt and the definitions of tools. "
+            "The calls of tools and their answers are kept.]")
+PROMPT_MARKS = ("You are running inside Hata", "The tools of Hata", "__SYSTEM_PROMPT_DYNAMIC_BOUNDARY__",
+                "You are Claude Code", "MCP Server Instructions", "<function>{")
+PROMPT_KEYS = {"systemPrompt", "cliPrefix", "system"}
 NAMES = {"plain": "Claude Code alone", "hata": "with Hata", "playwright": "with Playwright MCP",
          "orca": "with Orca", "aside": "with Aside"}
 
@@ -53,14 +60,37 @@ def cleaned(value, ids):
     return value
 
 
+def without_prompts(value):
+    """A line of a transcript without the system prompt and the definitions of tools"""
+    if isinstance(value, dict):
+        if "input_schema" in value or "inputSchema" in value or (
+                "name" in value and "description" in value and len(value) <= 6):
+            return {"name": value.get("name"), "left_out": LEFT_OUT}
+        return {k: (LEFT_OUT if k in PROMPT_KEYS and isinstance(v, (list, str)) else without_prompts(v))
+                for k, v in value.items()}
+    if isinstance(value, list):
+        return [without_prompts(v) for v in value]
+    if isinstance(value, str) and any(mark in value for mark in PROMPT_MARKS):
+        return LEFT_OUT
+    return value
+
+
+def row_without_prompts(row):
+    if isinstance(row, dict) and row.get("type") == "api-request-blob" and (row.get("message") or {}).get("role") == "system":
+        row = {**row, "message": {**row["message"], "content": LEFT_OUT}}
+    return without_prompts(row)
+
+
 def clean_file(path, ids):
     text = path.read_text(errors="replace")
     if path.suffix == ".jsonl":
         def one(line):
             # A line the log wrote that is not quite JSON (an escape it does not know) is cleaned as text
             try:
-                return json.dumps(cleaned(json.loads(line), ids), ensure_ascii=False)
+                return json.dumps(cleaned(row_without_prompts(json.loads(line)), ids), ensure_ascii=False)
             except ValueError:
+                if any(mark in line for mark in PROMPT_MARKS) or "input_schema" in line:
+                    return json.dumps({"type": "left-out", "note": LEFT_OUT})
                 return cleaned(line, ids)
         new = "\n".join(one(line) for line in text.splitlines() if line.strip()) + "\n"
     elif path.suffix == ".json":
@@ -109,7 +139,7 @@ def page(folder, row, task):
     out = [f"# `{row['task']}` {way}, run {row['run']}", "",
            f"**{'Done' if row['passed'] else 'Not done'}** · ${row['dollars']:.3f} as Claude Code reports it · "
            f"{row['seconds']} s · {row['requests']} requests · price in tokens {row['price'] / 1000:.0f}k", "",
-           "The files of this session: [transcript.jsonl](transcript.jsonl) (the whole session as Claude Code logged it), "
+           "The files of this session: [transcript.jsonl](transcript.jsonl) (the session as Claude Code logged it, without the system prompt and the definitions of tools), "
            "[claude.json](claude.json), [cost.json](cost.json), [changes.patch](changes.patch), [check.txt](check.txt).", "",
            "## The task", "", fenced(task["prompt"]), "", "## What it did", ""]
     step = 0

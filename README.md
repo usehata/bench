@@ -22,9 +22,10 @@ every one of them passed its check. Against Claude Code alone, with a 95% interv
 
 [The full report](results/web-2026-12-14/REPORT.md) · [every session, readable](results/web-2026-12-14/SESSIONS.md) · [what was run](results/web-2026-12-14/README.md)
 
-Every session is kept whole: its transcript, the changes it made, what the check said, its cost. Each has a
+Every session is kept: its transcript, the changes it made, what the check said, its cost. Each has a
 page that shows the task, every step and every answer of a tool, so a number can be checked by reading the
-work behind it.
+work behind it. One thing is left out of the published transcripts: the system prompt and the definitions
+of tools that Claude Code logs with every request. The names of the tools, every call and every answer stay.
 
 ### Office tasks, 14 December 2026
 
@@ -134,7 +135,7 @@ Every run is a folder of `results/`:
     rows.json                         one row a session: done or not, cost, tokens, time, tool calls
     REPORT.md                         what report.py made of it
     sessions/<task>__<way>__<run>/
-        transcript.jsonl              the whole session as Claude Code logged it
+        transcript.jsonl              the session as Claude Code logged it, without the system prompt and tool definitions
         claude.json                   what `claude -p` answered, with its own cost and usage
         changes.patch                 what the session changed in its folder
         files/                        the files it made or changed that are not text (.xlsx, .pdf…)

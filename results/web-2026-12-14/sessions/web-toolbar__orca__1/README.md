@@ -2,7 +2,7 @@
 
 **Done** · $0.111 as Claude Code reports it · 29 s · 9 requests · price in tokens 68k
 
-The files of this session: [transcript.jsonl](transcript.jsonl) (the whole session as Claude Code logged it), [claude.json](claude.json), [cost.json](cost.json), [changes.patch](changes.patch), [check.txt](check.txt).
+The files of this session: [transcript.jsonl](transcript.jsonl) (the session as Claude Code logged it, without the system prompt and the definitions of tools), [claude.json](claude.json), [cost.json](cost.json), [changes.patch](changes.patch), [check.txt](check.txt).
 
 ## The task
 
