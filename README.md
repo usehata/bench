@@ -191,6 +191,11 @@ A run spends the tokens of your Claude subscription.
   patches are kept so that this can be looked at.
 - Time includes the model's own speed at that hour, which varies from run to run.
 
+## Authors
+
+Serhii Matsur and Oleksii Rumiantsev, who make [Hata](https://www.usehata.com). Found a mistake in a task,
+a check or a number? Open an issue.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
